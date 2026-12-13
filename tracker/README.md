@@ -2,7 +2,7 @@
 Standing rule from DK Malik (13 Dec 2026): keep track of dated events in posts (apply start on a future date, admit card / result / answer key "Soon", exam dates etc.), check the official source when due, and update the post.
 
 Each run:
-1. In the quicksarkari.com wp-admin tab, run scan.js (fetch it from raw.githubusercontent.com/kumardev224/quicksarkari-files/main/tracker/scan.js and eval it). It lists posts from the last 45 days with "(Soon)" link rows and events dated from 2 days ago to 3 days ahead.
+1. In the quicksarkari.com wp-admin tab, run scan.js (fetch it from raw.githubusercontent.com/kumardev224/quicksarkari-files/main/tracker/scan.js and eval it). It lists posts from the last 45 days with "(Soon)" link rows and events (apply start, admit card, exam, result etc.) dated today to 2 days ahead.
 2. For every item whose event is due (date today or past, or apply start today) and for "Soon" rows: open the official page (prefer the post's Official Website link), check whether the link/notice is out.
 3. If out: update the post by the fixed format rules (intro rewrite, qs-ov, banner, overview, dates, Important Links order, title for the new stage, category move after apply closes, featured image for stage change). Real update = REST POST (date changes) + Telegram tg-notify. Small link fill-ins (e.g. apply link now live) = qs_conv save (keeps date) + Telegram only if it is a real update (apply started, admit card/result out).
 4. Report to the user: per post — link, title, what changed. Nothing due -> send nothing.
