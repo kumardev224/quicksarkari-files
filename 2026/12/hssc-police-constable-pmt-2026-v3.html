@@ -122,7 +122,7 @@ document.getElementById('f').addEventListener('submit',function(e){
   resize();
 });
 var _lh=0;function resize(){try{var w=document.querySelector('.wrap')||document.body;var h=Math.ceil(w.getBoundingClientRect().bottom+window.scrollY)+12;if(h!==_lh){_lh=h;parent.postMessage({type:'hsscPmtHeight',h:h},'*');}}catch(e){}}
-window.addEventListener('load',resize);window.addEventListener('message',function(e){if(e.data&&e.data.type==='hsscPmtPing')resize();});[300,1000,2500,5000].forEach(function(t){setTimeout(resize,t);});
+window.addEventListener('load',resize);window.addEventListener('message',function(e){if(e.data&&e.data.type==='hsscPmtPing'){_lh=0;resize();}});[300,1000,2500,5000].forEach(function(t){setTimeout(resize,t);});
 </script>
 </body>
 </html>
