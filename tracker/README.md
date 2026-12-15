@@ -1,4 +1,4 @@
-# QuickSarkari event tracker (daily check)
+# QuickSarkari event tracker (three checks a day: 10:20, 14:20, 18:20 IST)
 Standing rule from DK Malik (13 Dec 2026): keep track of dated events in posts (apply start on a future date, admit card / result / answer key "Soon", exam dates etc.), check the official source when due, and update the post.
 
 Each run:
