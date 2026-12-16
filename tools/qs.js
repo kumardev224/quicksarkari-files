@@ -1,0 +1,140 @@
+// QuickSarkari post helper — load in the quicksarkari.com wp-admin tab:
+//   eval(await fetch('https://raw.githubusercontent.com/kumardev224/quicksarkari-files/main/tools/qs.js?'+Date.now()).then(r=>r.text()))
+// Gives window.QS with: lint(content,title,opts), save(id,content,{small}), tg(text), paras(keyword)
+// Every rule here comes from DK Malik's standing instructions. Run lint before EVERY save, tg check before EVERY alert.
+(function () {
+  const N = () => ({ 'X-WP-Nonce': window._n });
+  const strip = s => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+  const QS = {};
+
+  // ---------- content rules ----------
+  QS.lint = function (c, title, o = {}) {
+    // o.kind: 'new-job' | 'update' | 'result' | 'admit' ; o.cats: [ids]
+    const E = [];
+    const d = new DOMParser().parseFromString(c, 'text/html');
+    const grp = c.indexOf('<!-- wp:group');
+    const before = grp > 0 ? c.slice(0, grp) : '';
+    const paras = (before.match(/<p[\s>]/g) || []).length;
+    if (paras !== 1) E.push('Intro must be ONE paragraph before the qs-sj group (found ' + paras + ').');
+    if (!/qs-sj/.test(c)) E.push('Post is not in the qs-sj group layout.');
+    if (!/className":"qs-ov"/.test(c)) E.push('Top summary table (qs-ov) missing.');
+    if (!/className":"qs-banner"/.test(c)) E.push('Banner (qs-banner) missing.');
+    if (/className":"qs-two"/.test(c)) E.push('Old qs-two date/fee box still present — convert to Event/Date + Category/Fee tables.');
+    if (/^\s*-{3,}\s*$/m.test(strip(c)) || /<hr/i.test(c)) E.push('Separator line (---/<hr>) not allowed.');
+    if (/Also Read/i.test(c)) E.push('"Also Read" links must be removed.');
+    // overview official website plain text
+    d.querySelectorAll('figure.qs-kv tr').forEach(tr => {
+      const t = tr.cells[0] && strip(tr.cells[0].innerHTML);
+      if (t === 'Official Website' && tr.cells[1] && tr.cells[1].querySelector('a')) E.push('Overview "Official Website" must be plain text, not a link.');
+    });
+    // important dates: no notice-release rows
+    const dt = [...d.querySelectorAll('figure.qs-kv')].find(f => /Event/.test(f.querySelector('thead') ? f.querySelector('thead').textContent : ''));
+    if (dt) dt.querySelectorAll('tbody tr').forEach(tr => {
+      const ev = strip(tr.cells[0].innerHTML);
+      if (/(notice|press note|corrigendum|schedule released|released\b|extension notice|court order|circular)/i.test(ev) && !/admit|result|answer key|exam city|apply/i.test(ev.replace(/notice/i,'')))
+        E.push('Important Dates row "' + ev + '" is a notice-release date — remove it (only real events).');
+      if (/\(Out\)/i.test(ev)) E.push('Important Dates row "' + ev + '" — per-paper "(Out)" rows go only in Important Links.');
+      const v = tr.cells[1] ? strip(tr.cells[1].innerHTML) : '';
+      if (/^(january|february|march|april|may|june|july|august|september|october|november|december)\s+\d{4}$/i.test(v)) E.push('Vague date "' + v + '" — use an exact date.');
+    });
+    // vacancy section must exist (never delete) and Post Name cells clean
+    if (!/Age Limit, Vacancy Details, and Qualification/.test(c) && o.kind !== 'result-nojob') E.push('Vacancy section "Age Limit, Vacancy Details, and Qualification" missing — never delete it.');
+    const vt = [...d.querySelectorAll('figure.qs-tbl')].find(f => /Post Name/.test(f.textContent.slice(0, 60)));
+    if (vt) {
+      const rows = [...vt.querySelectorAll('tbody tr')];
+      rows.forEach(tr => {
+        const pn = strip(tr.cells[0].innerHTML);
+        if (pn !== 'Total' && /(level\s*\d|post code|\(\d{3,}|advt|pay|grade\s*[a-z0-9]|\d{4,})/i.test(pn)) E.push('Post Name cell has extras: "' + pn + '" — name only.');
+        const vc = tr.cells[1] ? strip(tr.cells[1].innerHTML) : '';
+        if (/[A-Za-z]/.test(vc) && !/^(various|-|notify later)$/i.test(vc)) E.push('Vacancy cell must be a number only: "' + vc + '".');
+      });
+      const real = rows.filter(tr => strip(tr.cells[0].innerHTML) !== 'Total');
+      if (real.length === 1 && rows.length > 1) E.push('Single post — remove the Total row.');
+    }
+    // important links
+    const lk = d.querySelector('figure.qs-links');
+    if (!lk) E.push('Important Links table missing.');
+    else {
+      const rows = [...lk.querySelectorAll('tr')].map(tr => strip(tr.innerHTML));
+      const n = rows.length;
+      if (!(/WhatsApp/i.test(rows[n - 2] || '') && /Telegram/i.test(rows[n - 1] || ''))) E.push('Important Links must END with WhatsApp then Telegram join rows.');
+      if (lk.querySelector('thead')) E.push('Important Links must have no header row.');
+      lk.querySelectorAll('a').forEach(a => { if (/^(download|click here)$/i.test(a.textContent.trim())) E.push('Link text "' + a.textContent.trim() + '" — use Notification / organisation name etc.'); });
+      const ia = rows.findIndex(r => /apply online/i.test(r)); const inn = rows.findIndex(r => /notification/i.test(r));
+      if (ia >= 0 && inn >= 0 && ia < inn) E.push('Apply Online link must come after the Notification row.');
+    }
+    // spaces around slash in visible text
+    const vis = strip(c.replace(/<a [^>]*>[\s\S]*?<\/a>/g, ' ').replace(/https?:\/\/\S+/g, ' '));
+    const sl = vis.match(/[A-Za-z\)]\/[A-Za-z\(]/g);
+    if (sl && sl.length) E.push('Put spaces around "/" (found ' + sl.slice(0, 5).join(' ') + ').');
+    // title
+    if (title) {
+      const L = title.length;
+      if (L < 80 || L > 102) E.push('Title length ' + L + ' (aim 85–100).');
+      if (o.kind === 'new-job') {
+        if (!/Notification Out/i.test(title)) E.push('New job title must say "Notification Out".');
+        if (!/Apply Online/i.test(title)) E.push('New job title must include "Apply Online".');
+      }
+    }
+    if (o.cats) {
+      if (o.cats.includes(15)) E.push('Trending News (15) is excluded from Daily Updates — do not use it for update posts.');
+      if (o.cats.includes(23) && o.cats.length > 1) E.push('Deputation posts go ONLY in Deputation (23).');
+    }
+    return E;
+  };
+
+  // ---------- saving ----------
+  // small:true  -> date-preserving save (snippet 36 qs_conv), for link fill-ins / typo / format fixes
+  // small:false -> normal REST save (changes "Updated" time) — only for real updates (new stage, new result, date change)
+  QS.save = async function (id, content, { small = false, title, extra } = {}) {
+    if (small) {
+      if (title || extra) throw new Error('Small save cannot change title/categories (would bump date). Use REST for real updates.');
+      const cur = (await fetch('/wp-json/wp/v2/posts/' + id + '?context=edit&_fields=content', { headers: N() }).then(r => r.json())).content.raw;
+      const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(cur));
+      const sha = [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
+      const r = await fetch('/wp-admin/admin-ajax.php', { method: 'POST', body: new URLSearchParams({ action: 'qs_conv', op: 'save', id, content, sha, _n: window._n }) }).then(r => r.json());
+      if (!r.success) throw new Error('qs_conv save failed: ' + JSON.stringify(r));
+    } else {
+      const body = Object.assign({ content }, title ? { title } : {}, extra || {});
+      const r = await fetch('/wp-json/wp/v2/posts/' + id, { method: 'POST', headers: Object.assign({ 'Content-Type': 'application/json' }, N()), body: JSON.stringify(body) }).then(r => r.json());
+      if (!r.id) throw new Error('REST save failed: ' + JSON.stringify(r).slice(0, 300));
+    }
+    const link = (await fetch('/wp-json/wp/v2/posts/' + id + '?_fields=link,modified', { headers: N() }).then(r => r.json()));
+    const hh = await fetch(link.link + '?nc=' + Date.now()).then(r => r.text());
+    const pu = new DOMParser().parseFromString(hh, 'text/html').querySelector('a[href*="qs_cache_purge_this"]');
+    if (pu) await fetch(pu.href);
+    return link;
+  };
+
+  // ---------- Paras exam page lookup ----------
+  // parasmocktest.com/exams pages (checked 16 Dec 2026 — re-check the /exams page when a new exam may have been added)
+  QS.parasSlugs = ['hssc','allahabad-high-court','bhel','bsf-constable-tradesman','cat','cisf','computer','concor','ctet','dsssb','gims-greater-noida','hartron-deo','haryana-gk','htet','isro','mp-high-court-assistant-grade-iii','ncl','ncrtc','punjab-haryana-high-court-clerk','rrb-ntpc-graduate','rrb-ntpc-undergraduate','rrb-station-master','rpsc-ras','rrb-je','rrb-paramedical','rrb-technician','rssb','skau-kurukshetra','ssc-chsl','ssc-cpo','ssc-je','supreme-court-of-india','typing-test','up-police','upessc-prt','uppsc-pcs','upsssc'];
+  QS.paras = function (kw) {
+    const k = kw.toLowerCase().replace(/[^a-z0-9 ]/g, ' ');
+    const hit = QS.parasSlugs.filter(s => s.split('-').every(w => k.includes(w)));
+    hit.sort((a, b) => b.length - a.length);
+    return hit.length ? 'https://parasmocktest.com/exams/' + hit[0] : 'https://parasmocktest.com/';
+  };
+
+  // ---------- Telegram alert ----------
+  QS.tgCheck = function (text) {
+    const E = [];
+    if (/<[a-z\/][^>]*>/i.test(text)) E.push('Plain text only (no HTML tags).');
+    const first = text.split('\n')[0];
+    if (!/^✅ .+ 👇$/.test(first)) E.push('First line must be "✅ … Check Now 👇" teaser.');
+    if (/\d{1,2}(\.|\/|-)\d{1,2}(\.|\/|-)\d{2,4}|\b\d{1,2} (jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)/i.test(first)) E.push('Teaser must not give dates.');
+    if (/\b\d{2,}\b/.test(first.replace(/\b(19|20)\d{2}\b/g, '').replace(/\d{2}\/\d{4}/g, ''))) E.push('Teaser should not reveal numbers (posts / candidates) — keep it a teaser.');
+    if (!/🔗 https:\/\/quicksarkari\.com\//.test(text)) E.push('Post link (🔗 https://quicksarkari.com/…) missing.');
+    if (!/parasmocktest\.com/.test(text)) E.push('Paras link missing (exam page if one exists, else app link).');
+    if (/utm_/i.test(text)) E.push('No UTM tags.');
+    return E;
+  };
+  QS.tg = async function (text) {
+    const E = QS.tgCheck(text);
+    if (E.length) throw new Error('TG check failed: ' + E.join(' | '));
+    return fetch('/wp-json/qs/v1/tg-notify', { method: 'POST', headers: Object.assign({ 'Content-Type': 'application/json' }, N()), body: JSON.stringify({ text }) }).then(r => r.json());
+  };
+
+  window.QS = QS;
+  return 'QS loaded';
+})();
