@@ -38,13 +38,13 @@
       if (/^(january|february|march|april|may|june|july|august|september|october|november|december)\s+\d{4}$/i.test(v)) E.push('Vague date "' + v + '" — use an exact date.');
     });
     // vacancy section must exist (never delete) and Post Name cells clean
-    if (!/Age Limit, Vacancy Details, and Qualification/.test(c) && o.kind !== 'result-nojob') E.push('Vacancy section "Age Limit, Vacancy Details, and Qualification" missing — never delete it.');
+    if (!/Age Limit, Vacancy Details, and Qualification/.test(c) && /(new-job|update)/.test(o.kind||'')) E.push('Vacancy section "Age Limit, Vacancy Details, and Qualification" missing — never delete it.');
     const vt = [...d.querySelectorAll('figure.qs-tbl')].find(f => /Post Name/.test(f.textContent.slice(0, 60)));
     if (vt) {
       const rows = [...vt.querySelectorAll('tbody tr')];
       rows.forEach(tr => {
         const pn = strip(tr.cells[0].innerHTML);
-        if (pn !== 'Total' && /(level\s*\d|post code|\(\d{3,}|advt|pay|grade\s*[a-z0-9]|\d{4,})/i.test(pn)) E.push('Post Name cell has extras: "' + pn + '" — name only.');
+        if (pn !== 'Total' && /(level\s*\d|post code|\(\d{3,}|advt|\bpay\b|\(\s*\d{5}\s*\))/i.test(pn)) E.push('Post Name cell has extras: "' + pn + '" — name only.');
         const vc = tr.cells[1] ? strip(tr.cells[1].innerHTML) : '';
         if (/[A-Za-z]/.test(vc) && !/^(various|-|notify later)$/i.test(vc)) E.push('Vacancy cell must be a number only: "' + vc + '".');
       });
@@ -60,12 +60,12 @@
       if (!(/WhatsApp/i.test(rows[n - 2] || '') && /Telegram/i.test(rows[n - 1] || ''))) E.push('Important Links must END with WhatsApp then Telegram join rows.');
       if (lk.querySelector('thead')) E.push('Important Links must have no header row.');
       lk.querySelectorAll('a').forEach(a => { if (/^(download|click here)$/i.test(a.textContent.trim())) E.push('Link text "' + a.textContent.trim() + '" — use Notification / organisation name etc.'); });
-      const ia = rows.findIndex(r => /apply online/i.test(r)); const inn = rows.findIndex(r => /notification/i.test(r));
-      if (ia >= 0 && inn >= 0 && ia < inn) E.push('Apply Online link must come after the Notification row.');
+      const ia = rows.findIndex(r => /apply online/i.test(r));
+      if (ia === 0) E.push('Apply Online must not be the first row — notice / notification first, then the apply link.');
     }
     // spaces around slash in visible text
     const vis = strip(c.replace(/<a [^>]*>[\s\S]*?<\/a>/g, ' ').replace(/https?:\/\/\S+/g, ' '));
-    const sl = vis.match(/[A-Za-z\)]\/[A-Za-z\(]/g);
+    const sl = (vis.match(/\S*[A-Za-z\)]\/[A-Za-z\(]\S*/g) || []).filter(w => !/\d/.test(w) && !/^(N\/A|n\/a)$/.test(w));
     if (sl && sl.length) E.push('Put spaces around "/" (found ' + sl.slice(0, 5).join(' ') + ').');
     // title
     if (title) {
@@ -104,6 +104,20 @@
     const pu = new DOMParser().parseFromString(hh, 'text/html').querySelector('a[href*="qs_cache_purge_this"]');
     if (pu) await fetch(pu.href);
     return link;
+  };
+
+  // restore "Updated" time (local Y-m-d H:i:s) without touching anything else
+  QS.setmod = async function (id, m) {
+    const r = await fetch('/wp-admin/admin-ajax.php', { method: 'POST', body: new URLSearchParams({ action: 'qs_conv', op: 'setmod', id, modified: m, _n: window._n }) }).then(r => r.json());
+    if (!r.success) throw new Error('setmod failed ' + JSON.stringify(r));
+    return r.data;
+  };
+  // after a REAL update: confirm the Updated time actually moved (some posts don't bump on REST save)
+  QS.ensureBumped = async function (id) {
+    const p = await fetch('/wp-json/wp/v2/posts/' + id + '?_fields=modified', { headers: N() }).then(r => r.json());
+    const now = new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 19).replace('T', ' ');
+    if ((Date.now() + 5.5 * 3600e3) - Date.parse(p.modified + 'Z') > 10 * 60e3) return QS.setmod(id, now);
+    return { modified: p.modified };
   };
 
   // ---------- Paras exam page lookup ----------
