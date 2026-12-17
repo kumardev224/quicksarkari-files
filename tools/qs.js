@@ -133,9 +133,17 @@
 
   // Find existing posts by TITLE (WP search ranks content matches first — always use this before writing a new post)
   QS.find = async function (q) {
-    const r = await fetch('/wp-json/wp/v2/posts?search=' + encodeURIComponent(q) + '&per_page=100&status=publish,draft,future,private&context=edit&_fields=id,title,link,date,status', { headers: N() }).then(r => r.json());
+    if (!window._qsIdx) {
+      const all = [];
+      for (let pg = 1; pg < 60; pg++) {
+        const r = await fetch('/wp-json/wp/v2/posts?per_page=100&page=' + pg + '&status=publish,draft,future,private&context=edit&_fields=id,title,link,date,status', { headers: N() });
+        if (!r.ok) break; const j = await r.json(); if (!j.length) break; all.push(...j);
+        if (j.length < 100) break;
+      }
+      window._qsIdx = all;
+    }
     const w = q.toLowerCase().split(/\s+/).filter(Boolean);
-    return r.filter(p => w.every(x => p.title.raw.toLowerCase().includes(x))).map(p => p.id + ' ' + p.status + ' ' + p.date.slice(0, 10) + ' ' + p.title.raw + ' ' + p.link);
+    return window._qsIdx.filter(p => w.every(x => (p.title.raw + ' ' + p.link).toLowerCase().includes(x))).map(p => p.id + ' ' + p.status + ' ' + p.date.slice(0, 10) + ' ' + p.title.raw + ' ' + p.link);
   };
 
   // ---------- Telegram alert ----------
