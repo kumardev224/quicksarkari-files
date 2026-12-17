@@ -190,7 +190,7 @@
       // HARD BLOCK (user rule, repeated many times): no "Also Read / Also Check" links in any post we save.
       try {
         if (/\/wp-json\/wp\/v2\/posts/.test(String(u)) && o && o.method === 'POST' && typeof o.body === 'string' && /Also\s*(Read|Check)/i.test(o.body)) throw new Error('BLOCKED: remove "Also Read / Also Check" links before saving (user rule).');
-        if (/admin-ajax\.php/.test(String(u)) && o && o.body && /Also\s*(Read|Check)/i.test(String(o.body))) throw new Error('BLOCKED: remove "Also Read / Also Check" links before saving (user rule).');
+        if (/admin-ajax\.php/.test(String(u)) && o && o.body && /Also(\s|\+|%20)*(Read|Check)/i.test(String(o.body))) throw new Error('BLOCKED: remove "Also Read / Also Check" links before saving (user rule).');
       } catch (e) { if (/BLOCKED/.test(e.message)) throw e; }
       const res = await of(u, o);
       try {
