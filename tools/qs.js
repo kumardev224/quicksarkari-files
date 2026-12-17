@@ -153,7 +153,7 @@
     const first = text.split('\n')[0];
     if (!/^✅ .+ 👇$/.test(first)) E.push('First line must be "✅ … Check Now 👇" teaser.');
     if (/\d{1,2}(\.|\/|-)\d{1,2}(\.|\/|-)\d{2,4}|\b\d{1,2} (jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)/i.test(first)) E.push('Teaser must not give dates.');
-    if (/\b\d{2,}\b/.test(first.replace(/\b(19|20)\d{2}\b/g, '').replace(/\d{2}\/\d{4}/g, ''))) E.push('Teaser should not reveal numbers (posts / candidates) — keep it a teaser.');
+    if (/\b\d{2,}\b/.test(first.replace(/\d{1,2}\/\d{4}/g, '').replace(/\b(19|20)\d{2}\b/g, ''))) E.push('Teaser should not reveal numbers (posts / candidates) — keep it a teaser.');
     if (!/🔗 https:\/\/quicksarkari\.com\//.test(text)) E.push('Post link (🔗 https://quicksarkari.com/…) missing.');
     if ((text.match(/🔗 https:\/\/quicksarkari\.com\//g) || []).length > 1 && !(opts && opts.combined)) E.push('One post per Telegram message — send a separate alert for each post (combined only when the user asks).');
     if (!/parasmocktest\.com/.test(text)) E.push('Paras link missing (exam page if one exists, else app link).');
