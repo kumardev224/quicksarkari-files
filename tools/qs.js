@@ -58,7 +58,7 @@
       const rows = [...lk.querySelectorAll('tr')].map(tr => strip(tr.innerHTML));
       const n = rows.length;
       if (!(/WhatsApp/i.test(rows[n - 2] || '') && /Telegram/i.test(rows[n - 1] || ''))) E.push('Important Links must END with WhatsApp then Telegram join rows.');
-      if (/answer key/i.test(title || '') && !/rank-calculator/.test(content)) E.push('Answer key post: add the Marks Calculator row (https://quicksarkari.com/rank-calculator/) in Important Links.');
+      if (/answer key/i.test(title || '') && !/rank-calculator/.test(c)) E.push('Answer key post: add the Marks Calculator row (https://quicksarkari.com/rank-calculator/) in Important Links.');
       if (lk.querySelector('thead')) E.push('Important Links must have no header row.');
       lk.querySelectorAll('a').forEach(a => { if (/^(download|click here)$/i.test(a.textContent.trim())) E.push('Link text "' + a.textContent.trim() + '" — use Notification / organisation name etc.'); });
       const ia = rows.findIndex(r => /apply online/i.test(r));
