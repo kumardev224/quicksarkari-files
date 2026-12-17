@@ -11,3 +11,4 @@ Each run:
 - Load tools/qs.js and send ONLY via `QS.tg(QS.tgMsg(teaser, postUrl, parasLabel, parasUrl))`.
 - Fixed layout: teaser line ("✅ … Check Now 👇", no dates/numbers), EMPTY line, "🔗 post link", EMPTY line, "✅ <Exam> Mock Tests 👇" (or "✅ Free Mock Tests 👇"), "🔗 paras link".
 - One separate message per post; combined messages only when the user asks.
+- Job post alerts: include the number of posts in the teaser when vacancies are about 50 or more, e.g. "✅ NMDC Junior Engineer Recruitment 2026 (208 Posts) Short Notice OUT. Check Now 👇". (User rule 17 Dec.)
