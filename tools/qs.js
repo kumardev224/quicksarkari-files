@@ -143,7 +143,13 @@
     if ((text.match(/🔗 https:\/\/quicksarkari\.com\//g) || []).length > 1 && !(opts && opts.combined)) E.push('One post per Telegram message — send a separate alert for each post (combined only when the user asks).');
     if (!/parasmocktest\.com/.test(text)) E.push('Paras link missing (exam page if one exists, else app link).');
     if (/utm_/i.test(text)) E.push('No UTM tags.');
+    const L = text.split('\n');
+    if (!(L[1] === '' && /^🔗 https:\/\//.test(L[2] || ''))) E.push('Fixed layout: line 1 teaser, line 2 EMPTY, line 3 "🔗 <post link>", then empty line, "✅ <Exam> Mock Tests 👇", "🔗 <paras link>". Use QS.tgMsg().');
     return E;
+  };
+  // Fixed alert layout (user rule 17 Dec): teaser, blank line, post link, blank line, paras label, paras link.
+  QS.tgMsg = function (teaser, postUrl, parasLabel, parasUrl) {
+    return teaser + '\n\n🔗 ' + postUrl + '\n\n✅ ' + (parasLabel || 'Free Mock Tests') + ' 👇\n🔗 ' + (parasUrl || 'https://parasmocktest.com/');
   };
   QS.tg = async function (text) {
     const E = QS.tgCheck(text);
