@@ -173,6 +173,35 @@
     return fetch('/wp-json/qs/v1/tg-notify', { method: 'POST', headers: Object.assign({ 'Content-Type': 'application/json' }, N()), body: JSON.stringify({ text }) }).then(r => r.json());
   };
 
+
+  // Category change = ALWAYS set Rank Math primary category too (Daily Updates page badge uses it). User rule 17 Dec.
+  QS.setCats = async function (id, cats) {
+    const H = Object.assign({ 'Content-Type': 'application/json' }, N());
+    await fetch('/wp-json/wp/v2/posts/' + id, { method: 'POST', headers: H, body: JSON.stringify({ categories: cats }) });
+    const r = await fetch('/wp-json/rankmath/v1/updateMeta', { method: 'POST', headers: H, body: JSON.stringify({ objectID: +id, objectType: 'post', meta: { rank_math_primary_category: cats[0] } }) });
+    if (!r.ok) throw new Error('primary category not set for ' + id);
+    return cats[0];
+  };
+  // Auto-guard: any REST post save that sends "categories" also sets the primary category (first in list).
+  if (!window._qsFetchWrapped) {
+    const of = window.fetch.bind(window);
+    window.fetch = async function (u, o) {
+      const res = await of(u, o);
+      try {
+        const m = String(u).match(/\/wp-json\/wp\/v2\/posts(?:\/(\d+))?\/?$/);
+        if (m && o && o.method === 'POST' && o.body && typeof o.body === 'string' && res.ok) {
+          const b = JSON.parse(o.body);
+          if (Array.isArray(b.categories) && b.categories.length) {
+            const j = await res.clone().json();
+            await of('/wp-json/rankmath/v1/updateMeta', { method: 'POST', headers: Object.assign({ 'Content-Type': 'application/json' }, N()), body: JSON.stringify({ objectID: j.id, objectType: 'post', meta: { rank_math_primary_category: b.categories[0] } }) });
+          }
+        }
+      } catch (e) { console.warn('primary-cat guard', e); }
+      return res;
+    };
+    window._qsFetchWrapped = true;
+  }
+
   window.QS = QS;
   return 'QS loaded';
 })();
