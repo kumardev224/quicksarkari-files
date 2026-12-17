@@ -11,6 +11,7 @@
   QS.lint = function (c, title, o = {}) {
     // o.kind: 'new-job' | 'update' | 'result' | 'admit' ; o.cats: [ids]
     const E = [];
+    if (/Also\s*(Read|Check)/i.test(c||'')) E.push('Remove all "Also Read / Also Check" links (user rule — never keep them when updating).');
     const d = new DOMParser().parseFromString(c, 'text/html');
     const grp = c.indexOf('<!-- wp:group');
     const before = grp > 0 ? c.slice(0, grp) : '';
@@ -186,6 +187,11 @@
   if (!window._qsFetchWrapped) {
     const of = window.fetch.bind(window);
     window.fetch = async function (u, o) {
+      // HARD BLOCK (user rule, repeated many times): no "Also Read / Also Check" links in any post we save.
+      try {
+        if (/\/wp-json\/wp\/v2\/posts/.test(String(u)) && o && o.method === 'POST' && typeof o.body === 'string' && /Also\s*(Read|Check)/i.test(o.body)) throw new Error('BLOCKED: remove "Also Read / Also Check" links before saving (user rule).');
+        if (/admin-ajax\.php/.test(String(u)) && o && o.body && /Also\s*(Read|Check)/i.test(String(o.body))) throw new Error('BLOCKED: remove "Also Read / Also Check" links before saving (user rule).');
+      } catch (e) { if (/BLOCKED/.test(e.message)) throw e; }
       const res = await of(u, o);
       try {
         const m = String(u).match(/\/wp-json\/wp\/v2\/posts(?:\/(\d+))?\/?$/);
