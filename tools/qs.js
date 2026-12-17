@@ -131,6 +131,13 @@
     return hit.length ? 'https://parasmocktest.com/exams/' + hit[0] : 'https://parasmocktest.com/';
   };
 
+  // Find existing posts by TITLE (WP search ranks content matches first — always use this before writing a new post)
+  QS.find = async function (q) {
+    const r = await fetch('/wp-json/wp/v2/posts?search=' + encodeURIComponent(q) + '&per_page=100&status=publish,draft,future,private&context=edit&_fields=id,title,link,date,status', { headers: N() }).then(r => r.json());
+    const w = q.toLowerCase().split(/\s+/).filter(Boolean);
+    return r.filter(p => w.every(x => p.title.raw.toLowerCase().includes(x))).map(p => p.id + ' ' + p.status + ' ' + p.date.slice(0, 10) + ' ' + p.title.raw + ' ' + p.link);
+  };
+
   // ---------- Telegram alert ----------
   QS.tgCheck = function (text, opts) {
     const E = [];
