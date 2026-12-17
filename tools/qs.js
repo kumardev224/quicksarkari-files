@@ -151,9 +151,10 @@
     const E = [];
     if (/<[a-z\/][^>]*>/i.test(text)) E.push('Plain text only (no HTML tags).');
     const first = text.split('\n')[0];
-    if (!/^✅ .+ 👇$/.test(first)) E.push('First line must be "✅ … Check Now 👇" teaser.');
+    if (!/^✅ .+ 👇$/.test(first)) E.push('First line must be a "✅ … 👇" teaser.');
     if (/\d{1,2}(\.|\/|-)\d{1,2}(\.|\/|-)\d{2,4}|\b\d{1,2} (jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)/i.test(first)) E.push('Teaser must not give dates.');
     if (/\b\d{2,}\b/.test(first.replace(/\d{1,2}\/\d{4}/g, '').replace(/\b\d[\d,]* (Posts?|Vacanc(y|ies)|Seats?|पद)\b/gi, '').replace(/\b(19|20)\d{2}\b/g, ''))) E.push('Teaser should not reveal numbers other than "N Posts" (post count is wanted when vacancies are about 50 or more).');
+    text.split('\n').forEach(l => { if (/^✅ /.test(l) && /Check Now 👇$/i.test(l)) E.push('Do not end teasers with the static "Check Now 👇" — use a context ending: "Download Link Here 👇", "Download PDF 👇", "Apply Link Here 👇", "Result Link Here 👇", etc. (user rule 17 Dec).'); });
     if (!/🔗 https:\/\/quicksarkari\.com\//.test(text)) E.push('Post link (🔗 https://quicksarkari.com/…) missing.');
     if ((text.match(/🔗 https:\/\/quicksarkari\.com\//g) || []).length > 1 && !(opts && opts.combined)) E.push('One post per Telegram message — send a separate alert for each post (combined only when the user asks).');
     if (!/parasmocktest\.com/.test(text)) E.push('Paras link missing (exam page if one exists, else app link).');

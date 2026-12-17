@@ -12,3 +12,4 @@ Each run:
 - Fixed layout: teaser line ("✅ … Check Now 👇", no dates/numbers), EMPTY line, "🔗 post link", EMPTY line, "✅ <Exam> Mock Tests 👇" (or "✅ Free Mock Tests 👇"), "🔗 paras link".
 - One separate message per post; combined messages only when the user asks.
 - Job post alerts: include the number of posts in the teaser when vacancies are about 50 or more, e.g. "✅ NMDC Junior Engineer Recruitment 2026 (208 Posts) Short Notice OUT. Check Now 👇". (User rule 17 Dec.)
+- Teaser ending must match the update, not a fixed "Check Now 👇": admit card → "Download Link Here 👇"; notification out → "Download PDF 👇"; apply online started → "Apply Link Here 👇"; result → "Result Link Here 👇"; answer key → "Answer Key Link Here 👇"; news/notice → "Read Details 👇". Simple, sober wording. (User rule 17 Dec.)
