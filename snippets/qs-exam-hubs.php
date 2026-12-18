@@ -431,15 +431,30 @@ add_action( 'set_object_terms', function ( $object_id, $terms, $tt_ids, $taxonom
 	}
 }, 20, 4 );
 
-/* ---------- Breadcrumbs on hub pages ---------- */
+/* ---------- Breadcrumbs on hub pages (own HTML; Rank Math prints none on pages) ---------- */
 add_action( 'generate_before_entry_title', function () {
-	if ( ! is_page() || ! function_exists( 'rank_math_the_breadcrumbs' ) ) {
+	if ( ! is_page() ) {
 		return;
 	}
-	$id = get_queried_object_id();
-	if ( get_post_meta( $id, 'qs_hub_term', true ) || is_page( 'exams' ) ) {
-		echo '<div class="qs-crumbs">';
-		rank_math_the_breadcrumbs();
-		echo '</div>';
+	$id   = get_queried_object_id();
+	$slug = (string) get_post_meta( $id, 'qs_hub_term', true );
+	if ( ! $slug && ! is_page( 'exams' ) ) {
+		return;
 	}
+	$parts = array( '<a href="' . esc_url( home_url( '/' ) ) . '">Home</a>' );
+	$parts[] = '<a href="' . esc_url( home_url( '/exams/' ) ) . '">Exams</a>';
+	$term = $slug ? get_term_by( 'slug', $slug, 'post_tag' ) : null;
+	if ( $term && 'exam' === get_term_meta( $term->term_id, 'qs_kind', true ) ) {
+		$bc = qs_eh_board_crumb( (string) get_term_meta( $term->term_id, 'qs_board', true ) );
+		if ( $bc ) {
+			$parts[] = '<a href="' . esc_url( $bc[1] ) . '">' . esc_html( $bc[0] ) . '</a>';
+		}
+		$parts[] = '<span>' . esc_html( $term->name ) . '</span>';
+	} elseif ( $term ) {
+		$parts[] = '<span>' . esc_html( trim( preg_replace( '/\s*\(Board\)$/', '', $term->name ) ) ) . '</span>';
+	} else {
+		array_pop( $parts );
+		$parts[] = '<span>All Exams</span>';
+	}
+	echo '<div class="qs-crumbs"><nav aria-label="breadcrumbs">' . implode( '<span class="separator">&rsaquo;</span>', $parts ) . '</nav></div>';
 } );
