@@ -50,3 +50,7 @@ Each run:
 - Telegram link rule: before sending an alert for a NEW post, check the returned link has no "-2" style suffix (slug clash with an older post). If it does, set a clean distinct slug first, then send the alert with the final URL.
 
 - Important Links order rule (user told many times): the notice/circular PDF row always goes ABOVE the admit card / result / answer key / apply link row it relates to (Mock Test row may stay first).
+
+- 39708 JKSSB SI Telecom / Constable Telecom & Photographer admit card post: SI admit card live 20.12 (exam 23.12), Constable Telecom 24.12 (exam 27.12), Photographer 27.12 (exam 30.12) - add direct links when live.
+- 39706 KEA AO AAO (RPC 1082 + KK 304): apply till 31.12, fee 01.01.2027; exam KK 23.01.2027, RPC 24.01.2027, Kannada 25.01.2027.
+- 39704 RRB NTPC Graduate Final Result (CEN 06/2025) zone-wise: only Chennai done 18.12; add other RRBs from rrb.indianrailways.gov.in getdata?cennum=06/2025&loc=<zone> (download via browser base64 chunks; .org fetch is blocked by RRB WAF).
