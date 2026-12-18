@@ -282,6 +282,7 @@ add_action( 'wp_head', function () {
 		. 'a.qs-eh-card{display:flex;flex-direction:column;gap:2px;padding:10px 12px;background:#fff;border:1px solid #E1E7EF;border-top:3px solid #F26B1D;border-radius:10px;text-decoration:none!important;color:#052B51!important}'
 		. 'a.qs-eh-card b{font-size:14.5px}a.qs-eh-card span{font-size:12px;color:#F26B1D}'
 		. '.qs-eh-grp{margin:0 0 6px}.qs-eh-grp-h{font-weight:800;color:#052B51;font-size:16px;margin-top:10px}.qs-eh-grp-h a{font-size:12.5px;font-weight:700;color:#F26B1D;text-decoration:none;margin-left:6px}'
+		. '.page .qs-crumbs{font-size:12.5px;color:#6B7280;margin:0 0 6px}.page .qs-crumbs a{color:#052B51;text-decoration:none}.page .qs-crumbs .separator{margin:0 4px;color:#9CA3AF}'
 		. '.qs-eh-empty{color:#6B7280;font-style:italic}'
 		. '.qs-eh-kv table{width:100%;border-collapse:collapse;margin:0}.qs-eh-kv td{border:1px solid #E1E7EF;padding:8px 10px;font-size:14.5px;vertical-align:top;line-height:1.45}.qs-eh-kv td:first-child{width:34%;font-weight:700;color:#052B51;background:#F5F8FC}'
 		. '@media(max-width:600px){.qs-eh-chip{font-size:12px;padding:3px 8px}.qs-eh-rt{font-size:13.5px}.qs-eh-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}'
@@ -429,3 +430,16 @@ add_action( 'set_object_terms', function ( $object_id, $terms, $tt_ids, $taxonom
 		qs_eh_purge_for( $object_id );
 	}
 }, 20, 4 );
+
+/* ---------- Breadcrumbs on hub pages ---------- */
+add_action( 'generate_before_entry_title', function () {
+	if ( ! is_page() || ! function_exists( 'rank_math_the_breadcrumbs' ) ) {
+		return;
+	}
+	$id = get_queried_object_id();
+	if ( get_post_meta( $id, 'qs_hub_term', true ) || is_page( 'exams' ) ) {
+		echo '<div class="qs-crumbs">';
+		rank_math_the_breadcrumbs();
+		echo '</div>';
+	}
+} );
