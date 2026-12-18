@@ -22,3 +22,9 @@ Each run:
 - Never re-slug an old post or put a different stage into it (no result inside a *-recruitment / *-answer-key URL).
 - Link stages: add a red "<Stage> (New)" row at the TOP of the old post's Important Links (small save, keep modified date); in the new post link the earlier stages.
 - Hub-and-spoke model being built on top of this (exam hubs + stage spokes).
+
+## Hub-and-spoke (live 18.12.2026)
+- Exam hubs (pages): /exams/ index; board hubs /ssc/ /rrb/ /upsc/ /upsssc/ /hssc/ /ibps/ /sbi/ /dsssb/ /psssb/ /rssb/; 25 exam hubs (/ssc-cgl/, /hssc-cet/, /up-lekhpal/, /htet-exam/, /ctet-exam/ ...). Code: Code Snippets #59 (snippets/qs-exam-hubs.php).
+- Spokes = posts. Each post gets its exam tag + board tag. AFTER EVERY publish/update run `await QS.autoTag(id, title)` (no modified-date change). Strip, hub lists, breadcrumbs and cache purge are automatic.
+- New recurring exam (2+ stage posts) not matched: create tag via /wp/v2/tags with meta {qs_kind:'exam', qs_board:'<group>'}, add its regex to QS.examRx; big exams also get a hub page (copy an existing hub's layout, set page meta qs_hub_term and tag meta qs_hub).
+- Tag archives redirect to hubs (noindex otherwise); tags are hidden in post footers.
