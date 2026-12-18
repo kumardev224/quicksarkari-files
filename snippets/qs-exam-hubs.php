@@ -285,6 +285,7 @@ add_action( 'wp_head', function () {
 		. '.page .qs-crumbs{font-size:12.5px;color:#6B7280;margin:0 0 6px}.page .qs-crumbs a{color:#052B51;text-decoration:none}.page .qs-crumbs .separator{margin:0 4px;color:#9CA3AF}'
 		. '.qs-eh-empty{color:#6B7280;font-style:italic}'
 		. '.qs-eh-kv table{width:100%;border-collapse:collapse;margin:0}.qs-eh-kv td{border:1px solid #E1E7EF;padding:8px 10px;font-size:14.5px;vertical-align:top;line-height:1.45}.qs-eh-kv td:first-child{width:34%;font-weight:700;color:#052B51;background:#F5F8FC}'
+		. '@media(max-width:700px){.qs-eh-pill{order:1}.qs-eh-date{order:2;margin-left:auto}.qs-eh-rt{order:3;flex-basis:100%}}'
 		. '@media(max-width:600px){.qs-eh-chip{font-size:12px;padding:3px 8px}.qs-eh-rt{font-size:13.5px}.qs-eh-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}'
 		. '</style>';
 }, 30 );
