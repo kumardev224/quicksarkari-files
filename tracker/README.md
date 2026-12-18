@@ -44,3 +44,5 @@ Each run:
 - KVS NVS final result post 22719: has a 'Final Result Status' section (between <!-- qs-status-start/end --> markers). User wants it updated after EVERY new KVS NVS result: move posts Declared/Pending, recompute totals (66 posts total). As of 18.12.2026: 43 declared, 23 pending.
 - 39662 Punjab District Court Clerk (SSSC 37C/SSSC/PB/2026, 1270): mock test link 28.12.2026, admit card 06.01.2027 (sssc.gov.in / digialm portal), CBT 13-16.01.2027 — fill admit card link when out.
 - Telegram: always pass QS.paras(<post keyword>) into QS.tgMsg (both label + url) — 18.12 the Punjab District Court Clerk alert went out with Free Mock Tests although parasmocktest.com/exams/punjab-haryana-high-court-clerk exists (user corrected). Check parasmocktest.com/exams when unsure.
+
+- 39671 RRB Section Controller CBT Result (CEN 03/2026): zone-wise table, static title. Add other RRB rows (Result & Cutoff PDF, Shortlisted) as they come; Mumbai done 18.12. Score card link live 19.12.2026 5 PM; CBAT 27.01.2027.
