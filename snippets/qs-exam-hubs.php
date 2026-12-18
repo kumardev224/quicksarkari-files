@@ -283,6 +283,7 @@ add_action( 'wp_head', function () {
 		. 'a.qs-eh-card b{font-size:14.5px}a.qs-eh-card span{font-size:12px;color:#F26B1D}'
 		. '.qs-eh-grp{margin:0 0 6px}.qs-eh-grp-h{font-weight:800;color:#052B51;font-size:16px;margin-top:10px}.qs-eh-grp-h a{font-size:12.5px;font-weight:700;color:#F26B1D;text-decoration:none;margin-left:6px}'
 		. '.qs-eh-empty{color:#6B7280;font-style:italic}'
+		. '.qs-eh-kv table{width:100%;border-collapse:collapse;margin:0}.qs-eh-kv td{border:1px solid #E1E7EF;padding:8px 10px;font-size:14.5px;vertical-align:top;line-height:1.45}.qs-eh-kv td:first-child{width:34%;font-weight:700;color:#052B51;background:#F5F8FC}'
 		. '@media(max-width:600px){.qs-eh-chip{font-size:12px;padding:3px 8px}.qs-eh-rt{font-size:13.5px}.qs-eh-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}'
 		. '</style>';
 }, 30 );
