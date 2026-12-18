@@ -94,7 +94,7 @@ function qs_eh_posts( $term_id, $limit = 100, $exclude = 0 ) {
 		'post_status'         => 'publish',
 		'posts_per_page'      => $limit,
 		'tag_id'              => (int) $term_id,
-		'orderby'             => 'date',
+		'orderby'             => 'modified',
 		'order'               => 'DESC',
 		'ignore_sticky_posts' => true,
 		'no_found_rows'       => true,
@@ -135,7 +135,7 @@ add_filter( 'the_content', function ( $content ) {
 		return $content;
 	}
 	$items = array_merge( array( get_post( $pid ) ), $others );
-	usort( $items, function ( $a, $b ) { return strcmp( $b->post_date, $a->post_date ); } );
+	usort( $items, function ( $a, $b ) { return strcmp( $b->post_modified, $a->post_modified ); } );
 
 	$h  = '<div class="qs-eh-strip"><div class="qs-eh-head"><span class="qs-eh-title">' . esc_html( $term->name ) . ': All Updates</span>';
 	if ( $hub ) {
