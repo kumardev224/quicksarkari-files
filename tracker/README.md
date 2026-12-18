@@ -46,3 +46,5 @@ Each run:
 - Telegram: always pass QS.paras(<post keyword>) into QS.tgMsg (both label + url) — 18.12 the Punjab District Court Clerk alert went out with Free Mock Tests although parasmocktest.com/exams/punjab-haryana-high-court-clerk exists (user corrected). Check parasmocktest.com/exams when unsure.
 
 - 39671 RRB Section Controller CBT Result (CEN 03/2026): zone-wise table, static title. Add other RRB rows (Result & Cutoff PDF, Shortlisted) as they come; Mumbai done 18.12. Score card link live 19.12.2026 5 PM; CBAT 27.01.2027.
+
+- Telegram link rule: before sending an alert for a NEW post, check the returned link has no "-2" style suffix (slug clash with an older post). If it does, set a clean distinct slug first, then send the alert with the final URL.
