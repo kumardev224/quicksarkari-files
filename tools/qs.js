@@ -147,6 +147,9 @@
   QS.parasSlugs = ['hssc','allahabad-high-court','bhel','bsf-constable-tradesman','cat','cisf','computer','concor','ctet','dsssb','gims-greater-noida','hartron-deo','haryana-gk','htet','isro','mp-high-court-assistant-grade-iii','ncl','ncrtc','punjab-haryana-high-court-clerk','rrb-ntpc-graduate','rrb-ntpc-undergraduate','rrb-station-master','rpsc-ras','rrb-je','rrb-paramedical','rrb-technician','rssb','skau-kurukshetra','ssc-chsl','ssc-cpo','ssc-je','supreme-court-of-india','typing-test','up-police','upessc-prt','uppsc-pcs','upsssc'];
   QS.paras = function (kw) {
     const k = kw.toLowerCase().replace(/[^a-z0-9 ]/g, ' ');
+    // aliases: exams whose post keyword doesn't contain every word of the paras slug
+    const alias = [[/\bsssc\b|(punjab|haryana).{0,40}(district|subordinate) court.{0,20}clerk|(district|subordinate) court.{0,40}(punjab|haryana)/, 'punjab-haryana-high-court-clerk']];
+    for (const [rx, sl] of alias) if (rx.test(k)) return 'https://parasmocktest.com/exams/' + sl;
     const hit = QS.parasSlugs.filter(s => s.split('-').every(w => k.includes(w)));
     hit.sort((a, b) => b.length - a.length);
     return hit.length ? 'https://parasmocktest.com/exams/' + hit[0] : 'https://parasmocktest.com/';
