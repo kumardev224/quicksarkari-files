@@ -15,3 +15,10 @@ Each run:
 - Teaser ending must match the update, not a fixed "Check Now 👇": admit card → "Download Link Here 👇"; notification out → "Download PDF 👇"; apply online started → "Apply Link Here 👇"; result → "Result Link Here 👇"; answer key → "Answer Key Link Here 👇"; news/notice → "Read Details 👇". Simple, sober wording. (User rule 17 Dec.)
 - Category change → ALWAYS set the Rank Math primary category to the new main category (the Daily Updates page badge reads it). qs.js now does this automatically for any REST post save that sends "categories" (first category = primary); QS.setCats(id,[cats]) for category-only changes. (User rule 17 Dec.)
 - NEVER keep "Also Read / Also Check" links in any post — remove them on every update (also the intro must be ONE paragraph). qs.js now refuses any save that still contains them. (User rule, repeated; 17 Dec.)
+
+## Stage system (standing rule, 18.12.2026 — Adda247/Testbook method)
+- Every new stage = a FRESH new post with its own URL: {exam}-{stage}-{year}, e.g. ssc-cgl-notification-2026, ssc-cgl-admit-card-2026, ssc-cgl-answer-key-2026, ssc-cgl-result-2026, ssc-cgl-final-result-2026 (add tier/phase/advt when needed).
+- Same stage changes (date extension, corrigendum, city slip, zone-wise/part results) = update the same post.
+- Never re-slug an old post or put a different stage into it (no result inside a *-recruitment / *-answer-key URL).
+- Link stages: add a red "<Stage> (New)" row at the TOP of the old post's Important Links (small save, keep modified date); in the new post link the earlier stages.
+- Hub-and-spoke model being built on top of this (exam hubs + stage spokes).
