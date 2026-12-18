@@ -106,6 +106,18 @@ function qs_eh_posts( $term_id, $limit = 100, $exclude = 0 ) {
 	return $q->posts;
 }
 
+function qs_eh_short( $p, $exam ) {
+	$t = wp_strip_all_tags( html_entity_decode( get_the_title( $p ), ENT_QUOTES, 'UTF-8' ) );
+	$t = trim( preg_replace( '/^' . preg_quote( $exam, '/' ) . '\\s*/i', '', $t ) );
+	$t = preg_split( '/[:,;|(]| - | – |\\s(?:for|For|FOR)\\s/u', $t )[0];
+	$t = trim( preg_replace( '/\\b(OUT|Out|Released|Declared|Notification|Download|Link|Here|Now)\\b/u', '', $t ) );
+	$t = trim( preg_replace( '/\\s+/', ' ', $t ) );
+	if ( mb_strlen( $t ) > 38 ) {
+		$t = rtrim( mb_substr( $t, 0, 36 ) ) . '…';
+	}
+	return '' !== $t ? $t : $exam;
+}
+
 /* ---------- Stage strip on posts ---------- */
 add_filter( 'the_content', function ( $content ) {
 	if ( ! is_singular( 'post' ) || ! in_the_loop() || ! is_main_query() ) {
@@ -130,9 +142,19 @@ add_filter( 'the_content', function ( $content ) {
 		$h .= '<a class="qs-eh-all" href="' . esc_url( get_permalink( $hub ) ) . '">View All &rarr;</a>';
 	}
 	$h .= '</div><div class="qs-eh-chips">';
+	$lab = array();
+	$cnt = array();
 	foreach ( $items as $p ) {
-		$s   = qs_eh_stage( $p );
-		$txt = esc_html( $s['label'] . ' ' . $s['year'] );
+		$s                = qs_eh_stage( $p );
+		$lab[ $p->ID ]    = $s['label'] . ' ' . $s['year'];
+		$cnt[ $lab[ $p->ID ] ] = ( $cnt[ $lab[ $p->ID ] ] ?? 0 ) + 1;
+	}
+	foreach ( $items as $p ) {
+		$l = $lab[ $p->ID ];
+		if ( $cnt[ $l ] > 1 ) {
+			$l = qs_eh_short( $p, $term->name );
+		}
+		$txt = esc_html( $l );
 		if ( (int) $p->ID === (int) $pid ) {
 			$h .= '<span class="qs-eh-chip is-cur">' . $txt . '</span>';
 		} else {
@@ -185,7 +207,7 @@ add_shortcode( 'qs_exam_hub', function ( $atts ) {
 } );
 
 add_shortcode( 'qs_board_hub', function ( $atts ) {
-	$a     = shortcode_atts( array( 'board' => '', 'limit' => 25 ), $atts );
+	$a     = shortcode_atts( array( 'board' => '', 'limit' => 300 ), $atts );
 	$board = get_term_by( 'slug', sanitize_title( $a['board'] ), 'post_tag' );
 	if ( ! $board ) {
 		return '';
@@ -211,8 +233,8 @@ add_shortcode( 'qs_board_hub', function ( $atts ) {
 	if ( $cards ) {
 		$h .= '<div class="qs-eh-cards">' . $cards . '</div>';
 	}
-	$h .= '<h2 class="qs-eh-h">Latest ' . esc_html( preg_replace( '/\s*\(Board\)$/', '', $board->name ) ) . ' Updates</h2>';
-	$h .= qs_eh_list_html( qs_eh_posts( $board->term_id, (int) $a['limit'] ), false );
+	$h .= '<h2 class="qs-eh-h">All ' . esc_html( preg_replace( '/\s*\(Board\)$/', '', $board->name ) ) . ' Updates</h2>';
+	$h .= qs_eh_list_html( qs_eh_posts( $board->term_id, (int) $a['limit'] ), true );
 	return $h;
 } );
 
