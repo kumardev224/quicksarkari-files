@@ -35,3 +35,7 @@ Each run:
 - Layout (same as /up-police-constable-syllabus-exam-pattern-selection-pro/): one intro paragraph, Overview table, Selection Process, Exam Pattern table (+ marking/negative/normalisation), Minimum Qualifying Marks, PST/PET (if any), subject-wise Syllabus, Important Links (official notification PDF on .org, recruitment post, exam hub, Paras mock tests, WhatsApp, Telegram).
 - Tag it with the exam + board tags (QS.autoTag). The hub shows it in a pinned blue box and every post of that exam gets a pinned "Syllabus & Pattern" chip automatically.
 - Interlink: add a "Syllabus & Exam Pattern" row in the notification post's Important Links (small save) and link the notification from the syllabus post.
+
+## Featured image style (user choice 18.12.2026)
+- Use the "rich v2" poster: tools/fi2/rich2.py render(dict(photo, pos, icon, pill, t1, t2, rib, rib2, chips=[(emoji,label,value)x3], seal=(top,big,small), band=[...])) — cream left panel, full-bleed Pexels photo on the right half (fetch via browser from images.pexels.com, upload as stg_ media to quicksarkari.com, curl into workspace), Hindi second heading line, crimson + yellow ribbons, 3 icon chips, orange starburst seal, navy band, logo + QR box. Fonts: Poppins + Mukta (~/.fonts from google/fonts repo) + Noto Color Emoji. 1280x720 WebP.
+- The user rejected the cut-out "thumbnail / backdrop / breaking-news" experiments (A/B/C).
