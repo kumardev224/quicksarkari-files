@@ -431,8 +431,8 @@ add_action( 'set_object_terms', function ( $object_id, $terms, $tt_ids, $taxonom
 	}
 }, 20, 4 );
 
-/* ---------- Breadcrumbs on hub pages (own HTML; Rank Math prints none on pages) ---------- */
-add_action( 'generate_before_entry_title', function () {
+/* ---------- Breadcrumbs on hub pages (own HTML; GP pages use generate_before_page_title) ---------- */
+add_action( 'generate_before_page_title', function () {
 	if ( ! is_page() ) {
 		return;
 	}
