@@ -55,4 +55,4 @@ Each run:
 - 39706 KEA AO AAO (RPC 1082 + KK 304): apply till 31.12, fee 01.01.2027; exam KK 23.01.2027, RPC 24.01.2027, Kannada 25.01.2027.
 - 39704 RRB NTPC Graduate Final Result (CEN 06/2025) zone-wise: only Chennai done 18.12; add other RRBs from rrb.indianrailways.gov.in getdata?cennum=06/2025&loc=<zone> (download via browser base64 chunks; .org fetch is blocked by RRB WAF).
 
-- URL rule (user 18.12): when correcting/updating a post, keep the existing URL (slug) and only update the content - do not re-slug even a same-day post.
+- URL guideline (user 18.12): use judgement, not fixed rules. Usually keep the existing URL and just update content (e.g. FRTA vs final result is a small difference - no need to re-slug); change a URL only when it would be clearly wrong or misleading.
