@@ -48,6 +48,10 @@ function qs_eh_hub_id( $term ) {
 
 function qs_eh_stage( $p ) {
 	$t = wp_strip_all_tags( html_entity_decode( get_the_title( $p ), ENT_QUOTES, 'UTF-8' ) );
+	if ( has_category( 8, $p ) ) {
+		$year = preg_match( '/\b(20\d\d)\b/', $t, $y ) ? $y[1] : get_the_date( 'Y', $p );
+		return array( 'label' => 'Syllabus & Pattern', 'year' => $year );
+	}
 	$rules = array(
 		'/final\s+(result|merit|select)|select(ion)?\s+list|select\s+panel/i' => 'Final Result',
 		'/\bresults?\b|merit\s+list|shortlist/i'                       => 'Result',
@@ -118,6 +122,21 @@ function qs_eh_short( $p, $exam ) {
 	return '' !== $t ? $t : $exam;
 }
 
+function qs_eh_syllabus_post( $term_id ) {
+	$q = new WP_Query( array(
+		'post_type'           => 'post',
+		'post_status'         => 'publish',
+		'posts_per_page'      => 1,
+		'tag_id'              => (int) $term_id,
+		'cat'                 => 8,
+		'orderby'             => 'date',
+		'order'               => 'DESC',
+		'ignore_sticky_posts' => true,
+		'no_found_rows'       => true,
+	) );
+	return $q->posts ? $q->posts[0] : null;
+}
+
 /* ---------- Stage strip on posts ---------- */
 add_filter( 'the_content', function ( $content ) {
 	if ( ! is_singular( 'post' ) || ! in_the_loop() || ! is_main_query() ) {
@@ -135,6 +154,10 @@ add_filter( 'the_content', function ( $content ) {
 		return $content;
 	}
 	$items = array_merge( array( get_post( $pid ) ), $others );
+	$syl   = qs_eh_syllabus_post( $term->term_id );
+	if ( $syl && ! in_array( (int) $syl->ID, array_map( function ( $x ) { return (int) $x->ID; }, $items ), true ) ) {
+		$items[] = $syl;
+	}
 	usort( $items, function ( $a, $b ) { return strcmp( $b->post_modified, $a->post_modified ); } );
 
 	$h  = '<div class="qs-eh-strip"><div class="qs-eh-head"><span class="qs-eh-title">' . esc_html( $term->name ) . ': All Updates</span>';
@@ -203,7 +226,12 @@ add_shortcode( 'qs_exam_hub', function ( $atts ) {
 	if ( ! $term ) {
 		return '';
 	}
-	return qs_eh_list_html( qs_eh_posts( $term->term_id, (int) $a['limit'] ), true );
+	$box = '';
+	$syl = qs_eh_syllabus_post( $term->term_id );
+	if ( $syl ) {
+		$box = '<a class="qs-eh-syl" href="' . esc_url( get_permalink( $syl ) ) . '"><b>' . esc_html( $term->name ) . ' Selection Process, Exam Pattern &amp; Syllabus</b><span>' . esc_html( wp_strip_all_tags( html_entity_decode( get_the_title( $syl ), ENT_QUOTES, 'UTF-8' ) ) ) . ' &rarr;</span></a>';
+	}
+	return $box . qs_eh_list_html( qs_eh_posts( $term->term_id, (int) $a['limit'] ), true );
 } );
 
 add_shortcode( 'qs_board_hub', function ( $atts ) {
@@ -305,6 +333,7 @@ add_action( 'wp_head', function () {
 		. 'a.qs-eh-card b{font-size:14.5px}a.qs-eh-card span{font-size:12px;color:#F26B1D}'
 		. '.qs-eh-grp{margin:0 0 6px}.qs-eh-grp-h{font-weight:800;color:#052B51;font-size:16px;margin-top:10px}.qs-eh-grp-h a{font-size:12.5px;font-weight:700;color:#F26B1D;text-decoration:none;margin-left:6px}'
 		. '.page .qs-crumbs{font-size:12.5px;color:#6B7280;margin:0 0 6px}.page .qs-crumbs a{color:#052B51;text-decoration:none}.page .qs-crumbs .separator{margin:0 4px;color:#9CA3AF}'
+		. 'a.qs-eh-syl{display:flex;flex-direction:column;gap:2px;margin:8px 0 12px;padding:10px 12px;background:#EEF4FF;border:1px solid #C7D7F5;border-left:4px solid #2563EB;border-radius:10px;text-decoration:none!important;color:#052B51!important}a.qs-eh-syl b{font-size:14.5px}a.qs-eh-syl span{font-size:13px;color:#2563EB}'
 		. '.qs-eh-empty{color:#6B7280;font-style:italic}'
 		. '.qs-eh-kv table{width:100%;border-collapse:collapse;margin:0}.qs-eh-kv td{border:1px solid #E1E7EF;padding:8px 10px;font-size:14.5px;vertical-align:top;line-height:1.45}.qs-eh-kv td:first-child{width:34%;font-weight:700;color:#052B51;background:#F5F8FC}'
 		. '@media(max-width:700px){.qs-eh-pill{order:1}.qs-eh-date{order:2;margin-left:auto}.qs-eh-rt{order:3;flex-basis:100%}}'

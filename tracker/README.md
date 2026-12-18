@@ -28,3 +28,10 @@ Each run:
 - Spokes = posts. Each post gets its exam tag + board tag. AFTER EVERY publish/update run `await QS.autoTag(id, title)` (no modified-date change). Strip, hub lists, breadcrumbs and cache purge are automatic.
 - New recurring exam (2+ stage posts) not matched: create tag via /wp/v2/tags with meta {qs_kind:'exam', qs_board:'<group>'}, add its regex to QS.examRx; big exams also get a hub page (copy an existing hub's layout, set page meta qs_hub_term and tag meta qs_hub).
 - Tag archives redirect to hubs (noindex otherwise); tags are hidden in post footers.
+
+## Selection Process + Exam Pattern + Syllabus posts (standing rule 18.12.2026)
+- Every MAJOR recruitment needs ONE combined post: "<Exam> Syllabus <year> and Exam Pattern: Selection Process ..." in category 8 (Syllabus), slug <exam>-syllabus-exam-pattern-selection-process[-year if needed].
+- When a new notification of a major recruitment is published, write this post in the same session (facts ONLY from the official notification / official syllabus PDF; never from another exam or memory).
+- Layout (same as /up-police-constable-syllabus-exam-pattern-selection-pro/): one intro paragraph, Overview table, Selection Process, Exam Pattern table (+ marking/negative/normalisation), Minimum Qualifying Marks, PST/PET (if any), subject-wise Syllabus, Important Links (official notification PDF on .org, recruitment post, exam hub, Paras mock tests, WhatsApp, Telegram).
+- Tag it with the exam + board tags (QS.autoTag). The hub shows it in a pinned blue box and every post of that exam gets a pinned "Syllabus & Pattern" chip automatically.
+- Interlink: add a "Syllabus & Exam Pattern" row in the notification post's Important Links (small save) and link the notification from the syllabus post.
