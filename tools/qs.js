@@ -196,6 +196,11 @@
   QS.tg = async function (text, opts) {
     const E = QS.tgCheck(text, opts);
     if (E.length) throw new Error('TG check failed: ' + E.join(' | '));
+    // Every quicksarkari.com link in the alert must open (user rule 19 Dec: a wrong KVS link went out 3 times).
+    for (const u of (text.match(/https:\/\/quicksarkari\.com\/[^\s]*/g) || [])) {
+      const r = await fetch(u.replace('https://quicksarkari.com', ''), { credentials: 'omit', redirect: 'follow' });
+      if (r.status !== 200) throw new Error('TG link check failed (' + r.status + '): ' + u);
+    }
     return fetch('/wp-json/qs/v1/tg-notify', { method: 'POST', headers: Object.assign({ 'Content-Type': 'application/json' }, N()), body: JSON.stringify({ text }) }).then(r => r.json());
   };
 
