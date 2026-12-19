@@ -9,7 +9,7 @@ Each run:
 
 ## Telegram alert rules (user, 17 Dec 2026 — do not change)
 - Load tools/qs.js and send ONLY via `QS.tg(QS.tgMsg(teaser, postUrl, parasLabel, parasUrl))`.
-- Fixed layout: teaser line ("✅ … Check Now 👇", no dates/numbers), EMPTY line, "🔗 post link", EMPTY line, "✅ <Exam> Mock Tests 👇" (or "✅ Free Mock Tests 👇"), "🔗 paras link".
+- Fixed layout: teaser line ("✅ … Check Now 👇", no dates/numbers), EMPTY line, "🔗 post link", EMPTY line, "✅ <Exam> Mock Tests 👇" (or "✅ All Exams Mock Tests 👇"), "🔗 paras link".
 - One separate message per post; combined messages only when the user asks.
 - Job post alerts: include the number of posts in the teaser when vacancies are about 50 or more, e.g. "✅ NMDC Junior Engineer Recruitment 2026 (208 Posts) Short Notice OUT. Check Now 👇". (User rule 17 Dec.)
 - Teaser ending must match the update, not a fixed "Check Now 👇": admit card → "Download Link Here 👇"; notification out → "Download PDF 👇"; apply online started → "Apply Link Here 👇"; result → "Result Link Here 👇"; answer key → "Answer Key Link Here 👇"; news/notice → "Read Details 👇". Simple, sober wording. (User rule 17 Dec.)
@@ -57,3 +57,5 @@ Each run:
 - 39704 RRB NTPC Graduate Final Result (CEN 06/2025) zone-wise: only Chennai done 18.12; add other RRBs from rrb.indianrailways.gov.in getdata?cennum=06/2025&loc=<zone> (download via browser base64 chunks; .org fetch is blocked by RRB WAF).
 
 - URL guideline (user 18.12): use judgement, not fixed rules. Usually keep the existing URL and just update content (e.g. FRTA vs final result is a small difference - no need to re-slug); change a URL only when it would be clearly wrong or misleading.
+
+- 19.12.2026 user rule: Telegram fallback Paras label is "All Exams Mock Tests" (not "Free Mock Tests").
