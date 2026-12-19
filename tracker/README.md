@@ -59,3 +59,4 @@ Each run:
 - URL guideline (user 18.12): use judgement, not fixed rules. Usually keep the existing URL and just update content (e.g. FRTA vs final result is a small difference - no need to re-slug); change a URL only when it would be clearly wrong or misleading.
 
 - 19.12.2026 user rule: Telegram fallback Paras label is "All Exams Mock Tests" (not "Free Mock Tests").
+- qs.js latest (19.12, All Exams Mock Tests label): https://raw.githubusercontent.com/kumardev224/quicksarkari-files/dd6f530c107fc0c643d126687a652895ac1f756d/tools/qs.js
