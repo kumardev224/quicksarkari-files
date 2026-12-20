@@ -42,14 +42,14 @@ class QSSS_Events {
 	/** Just after midnight: re-save pages that show date-based lists so page caches start fresh. */
 	public static function daily_refresh() {
 		global $wpdb;
-		// 20 Dec 2026: page list cached 12 h (no full-text scan on every save) and pages are
+		// 20 Dec 2026: page list remembered 12 h (no full-text scan on every save), and the pages are
 		// purged from LiteSpeed instead of re-saved (a re-save set off more purges and hooks).
 		$ids = get_transient( 'qsss_list_pages' );
 		if ( ! is_array( $ids ) ) {
-			$ids = $wpdb->get_col( "SELECT ID FROM {$wpdb->posts} WHERE post_status='publish' AND post_type IN ('post','page') AND ( post_content LIKE '%[qs\\_upcoming\\_events%' OR post_content LIKE '%[qs\\_exam\\_calendar%' OR post_content LIKE '%[qs\\_active\\_jobs%' ) LIMIT 10" );
-			set_transient( 'qsss_list_pages', array_map( 'intval', (array) $ids ), 12 * HOUR_IN_SECONDS );
+			$ids = array_map( 'intval', (array) $wpdb->get_col( "SELECT ID FROM {$wpdb->posts} WHERE post_status='publish' AND post_type IN ('post','page') AND ( post_content LIKE '%[qs\\_upcoming\\_events%' OR post_content LIKE '%[qs\\_exam\\_calendar%' OR post_content LIKE '%[qs\\_active\\_jobs%' ) LIMIT 10" ) );
+			set_transient( 'qsss_list_pages', $ids, 12 * HOUR_IN_SECONDS );
 		}
-		foreach ( (array) $ids as $id ) { clean_post_cache( (int) $id ); do_action( 'qsss_purge_page', (int) $id ); do_action( 'litespeed_purge_post', (int) $id ); }
+		foreach ( $ids as $id ) { clean_post_cache( (int) $id ); do_action( 'qsss_purge_page', (int) $id ); do_action( 'litespeed_purge_post', (int) $id ); }
 	}
 
 	/** "Refresh now": re-read the latest posts, rebuild the lists and clear cached copies of the pages. */

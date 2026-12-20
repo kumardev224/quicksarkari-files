@@ -16,19 +16,21 @@ class QSSS_Indexer {
 
 	private static $rebuild_queued = false;
 	private static $purge_queued   = false;
+	private static $changed        = array(); // post IDs changed in this request (20 Dec 2026: per-post update)
 
 	public static function init() {
 		add_action( 'save_post_post', array( __CLASS__, 'on_save' ), 50, 2 );
 		add_action( 'transition_post_status', array( __CLASS__, 'on_transition' ), 50, 3 );
-		add_action( 'trashed_post', array( __CLASS__, 'queue_purge' ) );
-		add_action( 'deleted_post', array( __CLASS__, 'queue_purge' ) );
+		add_action( 'trashed_post', array( __CLASS__, 'queue_purge' ), 10, 1 );
+		add_action( 'deleted_post', array( __CLASS__, 'queue_purge' ), 10, 1 );
 		add_action( 'set_object_terms', array( __CLASS__, 'on_terms' ), 50, 4 );
 		add_action( 'updated_post_meta', array( __CLASS__, 'on_meta' ), 50, 3 );
 		add_action( 'added_post_meta', array( __CLASS__, 'on_meta' ), 50, 3 );
 		add_action( 'deleted_post_meta', array( __CLASS__, 'on_meta' ), 50, 3 );
 		add_action( 'shutdown', array( __CLASS__, 'maybe_build_on_shutdown' ) );
 		add_action( self::CRON, array( __CLASS__, 'cron_build' ) );
-		add_action( 'qsss_deferred_build', array( __CLASS__, 'deferred_build' ) );
+		add_action( 'qsss_after_build', array( __CLASS__, 'after_build' ) );
+		add_action( 'init', array( __CLASS__, 'daily_schedule' ) );
 		add_action( 'rest_api_init', array( __CLASS__, 'rest' ) );
 	}
 
@@ -101,6 +103,7 @@ class QSSS_Indexer {
 
 	public static function on_save( $post_id, $post ) {
 		if ( wp_is_post_revision( $post_id ) || wp_is_post_autosave( $post_id ) ) { return; }
+		self::$changed[ (int) $post_id ] = 1;
 		if ( 'publish' === $post->post_status ) {
 			self::extract_and_store( $post );
 			self::$purge_queued = true; // published / updated post: refresh the list pages too
@@ -111,6 +114,7 @@ class QSSS_Indexer {
 	public static function on_transition( $new, $old, $post ) {
 		if ( 'post' !== $post->post_type || $new === $old ) { return; }
 		if ( 'publish' === $new || 'publish' === $old ) {
+			self::$changed[ (int) $post->ID ] = 1;
 			if ( 'publish' === $new ) { self::extract_and_store( $post ); }
 			self::$purge_queued = true;
 			self::queue_build();
@@ -118,56 +122,124 @@ class QSSS_Indexer {
 	}
 
 	public static function on_terms( $object_id, $terms, $tt_ids, $taxonomy ) {
-		if ( 'category' === $taxonomy && 'post' === get_post_type( $object_id ) ) { self::queue_build(); }
+		if ( 'category' === $taxonomy && 'post' === get_post_type( $object_id ) ) { self::$changed[ (int) $object_id ] = 1; self::queue_build(); }
 	}
 
 	public static function on_meta( $meta_ids, $object_id, $meta_key ) {
 		$s = self::settings();
-		if ( $s['hide_meta'] && $meta_key === $s['hide_meta'] ) { self::queue_build(); }
+		if ( $s['hide_meta'] && $meta_key === $s['hide_meta'] ) { self::$changed[ (int) $object_id ] = 1; self::queue_build(); }
 	}
 
 	public static function queue_build() { self::$rebuild_queued = true; }
 
-	public static function queue_purge() { self::$purge_queued = true; self::$rebuild_queued = true; }
+	public static function queue_purge( $post_id = 0 ) { if ( $post_id ) { self::$changed[ (int) $post_id ] = 1; } self::$purge_queued = true; self::$rebuild_queued = true; }
 
 	public static function maybe_build_on_shutdown() {
-		if ( self::$rebuild_queued ) {
-			self::$rebuild_queued = false;
-			// Throttle (20 Dec 2026): at most one full rebuild per 3 minutes. Saves inside that
-			// window share one deferred rebuild, so bulk edits don't rebuild the index per post.
-			if ( get_transient( 'qsss_build_lock' ) ) {
-				if ( self::$purge_queued ) { update_option( 'qsss_purge_pending', 1, false ); }
-				if ( ! wp_next_scheduled( 'qsss_deferred_build' ) ) {
-					wp_schedule_single_event( time() + 180, 'qsss_deferred_build' );
-				}
-				return;
-			}
-			set_transient( 'qsss_build_lock', 1, 180 );
-			// Send the response to the editor first, then rebuild in the background of this request.
-			if ( function_exists( 'litespeed_finish_request' ) ) { litespeed_finish_request(); }
-			elseif ( function_exists( 'fastcgi_finish_request' ) ) { fastcgi_finish_request(); }
-			self::build_file();
-			// Same as pressing "Refresh events": clear cached copies of Upcoming Events / Active Jobs / Exam Calendar.
-			if ( self::$purge_queued && class_exists( 'QSSS_Events' ) ) {
-				self::$purge_queued = false;
-				QSSS_Events::daily_refresh();
-				update_option( 'qsss_events_refreshed', time(), false );
-			}
-		}
-	}
-
-	public static function cron_build() { self::build_file(); }
-
-	/** One rebuild for all saves made while the throttle was on. */
-	public static function deferred_build() {
-		set_transient( 'qsss_build_lock', 1, 180 );
-		self::build_file();
-		if ( get_option( 'qsss_purge_pending' ) && class_exists( 'QSSS_Events' ) ) {
-			delete_option( 'qsss_purge_pending' );
+		if ( ! self::$rebuild_queued ) { return; }
+		self::$rebuild_queued = false;
+		// Send the response to the editor first, then update in the background of this request.
+		if ( function_exists( 'litespeed_finish_request' ) ) { litespeed_finish_request(); }
+		elseif ( function_exists( 'fastcgi_finish_request' ) ) { fastcgi_finish_request(); }
+		// 20 Dec 2026: replace only the changed posts' rows in index.json (1-2 small reads),
+		// instead of rebuilding all posts. Full rebuild runs once a night (daily_schedule).
+		$ok = self::$changed ? self::update_rows( array_keys( self::$changed ) ) : false;
+		if ( ! $ok ) { self::build_file(); }
+		self::$changed = array();
+		// Clear cached copies of Upcoming Events / Active Jobs / Exam Calendar (purge only, no re-save).
+		if ( self::$purge_queued && class_exists( 'QSSS_Events' ) ) {
+			self::$purge_queued = false;
 			QSSS_Events::daily_refresh();
 			update_option( 'qsss_events_refreshed', time(), false );
 		}
+		// Exam calendar auto-add reads many posts: run it once, 5 minutes after the last change.
+		if ( ! wp_next_scheduled( 'qsss_after_build' ) ) {
+			wp_schedule_single_event( time() + 300, 'qsss_after_build' );
+		}
 	}
+
+	public static function after_build() { do_action( 'qsss_index_built' ); }
+
+	/** Full rebuild once a day at 03:30 (site time) instead of every hour. */
+	public static function daily_schedule() {
+		if ( 'daily' === wp_get_schedule( self::CRON ) ) { return; }
+		wp_clear_scheduled_hook( self::CRON );
+		$t = new DateTime( 'tomorrow 03:30', wp_timezone() );
+		wp_schedule_event( $t->getTimestamp(), 'daily', self::CRON );
+	}
+
+	/** Index row for one post, or null when the post should not be in the index. */
+	public static function make_row( $id, $s, $home ) {
+		$p = get_post( $id );
+		if ( ! $p || 'post' !== $p->post_type || 'publish' !== $p->post_status || '' !== $p->post_password ) { return null; }
+		$cats = array_map( 'intval', wp_get_post_categories( $id ) );
+		if ( $s['exclude_cats'] && array_intersect( $cats, array_map( 'intval', $s['exclude_cats'] ) ) ) { return null; }
+		if ( ! empty( $s['max_age_days'] ) && strtotime( $p->post_date_gmt . ' UTC' ) < time() - (int) $s['max_age_days'] * DAY_IN_SECONDS ) { return null; }
+		if ( $s['hide_meta'] ) {
+			$hv = get_post_meta( $id, $s['hide_meta'], true );
+			if ( $hv && ! in_array( strtolower( (string) $hv ), array( '0', 'no', 'off', 'false', 'released' ), true ) ) { return null; }
+		}
+		$auto = self::get_data( $id, true );
+		$d    = self::merged( $id, $auto );
+		if ( ! empty( $d['exclude'] ) ) { return null; }
+		$ov   = get_post_meta( $id, self::OVERRIDE, true );
+		$o_ld = is_array( $ov ) && ! empty( $ov['ld'] );
+		$url  = get_permalink( $p );
+		if ( 0 === strpos( $url, $home ) ) { $url = substr( $url, strlen( $home ) ); }
+		$title = html_entity_decode( get_the_title( $p ), ENT_QUOTES | ENT_HTML5, 'UTF-8' );
+		return array(
+			$id, $title, $url, substr( $p->post_date, 0, 10 ), $cats,
+			isset( $d['org'] ) ? (string) $d['org'] : '',
+			isset( $d['posts'] ) ? (string) $d['posts'] : '',
+			isset( $d['q'] ) ? array_values( (array) $d['q'] ) : array(),
+			isset( $d['s'] ) ? array_values( (array) $d['s'] ) : array(),
+			isset( $d['b'] ) ? array_values( (array) $d['b'] ) : array(),
+			isset( $d['amin'] ) ? $d['amin'] : null,
+			isset( $d['amax'] ) ? $d['amax'] : null,
+			isset( $d['acut'] ) ? (string) $d['acut'] : '',
+			isset( $d['vac'] ) ? $d['vac'] : null,
+			isset( $d['sd'] ) ? (string) $d['sd'] : '',
+			isset( $d['ld'] ) ? (string) $d['ld'] : '',
+			isset( $d['kw'] ) ? (string) $d['kw'] : '',
+			substr( $p->post_modified, 0, 10 ),
+			isset( $d['ldl'] ) ? (string) $d['ldl'] : '',
+			! empty( $d['ongoing'] ) ? 1 : 0,
+			! empty( $d['sn'] ) ? (string) $d['sn'] : self::short_name( $title ),
+			( ! empty( $d['lds'] ) && empty( $o_ld ) ) ? $d['lds'] : array(),
+		);
+	}
+
+	/** Replace the rows of the given posts in index.json. False = file missing/unreadable (caller rebuilds). */
+	public static function update_rows( $ids ) {
+		$u    = self::upload_dir();
+		$file = $u['dir'] . '/index.json';
+		if ( ! file_exists( $file ) ) { return false; }
+		$fh = @fopen( $u['dir'] . '/index.lock', 'c' );
+		if ( $fh ) { @flock( $fh, LOCK_EX ); }
+		$data = json_decode( (string) @file_get_contents( $file ), true );
+		if ( ! is_array( $data ) || ! isset( $data['p'] ) || ! is_array( $data['p'] ) ) {
+			if ( $fh ) { flock( $fh, LOCK_UN ); fclose( $fh ); }
+			return false;
+		}
+		$s    = self::settings();
+		$home = untrailingslashit( home_url() );
+		$ids  = array_map( 'intval', $ids );
+		$rows = array();
+		foreach ( $data['p'] as $r ) { if ( ! in_array( (int) $r[0], $ids, true ) ) { $rows[] = $r; } }
+		foreach ( $ids as $id ) {
+			$row = self::make_row( $id, $s, $home );
+			if ( $row ) { $rows[] = $row; }
+		}
+		// newest first, same order as the full build
+		usort( $rows, function ( $a, $b ) { return strcmp( $b[3], $a[3] ) ?: ( (int) $b[0] - (int) $a[0] ); } );
+		$data['p']   = $rows;
+		$data['gen'] = current_time( 'mysql' );
+		$json = wp_json_encode( $data );
+		$ok   = $json && false !== @file_put_contents( $file . '.tmp', $json ) && @rename( $file . '.tmp', $file );
+		if ( $fh ) { flock( $fh, LOCK_UN ); fclose( $fh ); }
+		return (bool) $ok;
+	}
+
+	public static function cron_build() { self::build_file(); }
 
 	/** Categories shown on the automatic Active Govt Jobs page. */
 	public static function active_cat_ids() {
