@@ -1,0 +1,23 @@
+# BEGIN QS DB-load guard (20 Dec 2026)
+# Anonymous bulk REST lists (scraper via CDN) and the unused WP core sitemap are refused
+# before WordPress loads. Logged-in users, this server and Hostinger servers are not affected.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^wp-sitemap[^/]*\.xml$ - [G,L]
+RewriteCond %{HTTP_COOKIE} !wordpress_logged_in_ [NC]
+RewriteCond %{REMOTE_ADDR}#%{SERVER_ADDR} !^([^#]+)#\1$
+RewriteCond %{REMOTE_ADDR} !^2a02:4780: [NC]
+RewriteCond %{REMOTE_ADDR} !^127\.0\.0\.1$
+RewriteCond %{QUERY_STRING} !(^|&)(slug|include)= [NC]
+RewriteCond %{REQUEST_URI} ^/wp-json/wp/v2/(posts|pages)/?$ [NC]
+RewriteRule ^ - [F,L]
+RewriteCond %{HTTP_COOKIE} !wordpress_logged_in_ [NC]
+RewriteCond %{REMOTE_ADDR}#%{SERVER_ADDR} !^([^#]+)#\1$
+RewriteCond %{REMOTE_ADDR} !^2a02:4780: [NC]
+RewriteCond %{REMOTE_ADDR} !^127\.0\.0\.1$
+RewriteCond %{QUERY_STRING} !(^|&)(slug|include)= [NC]
+RewriteCond %{QUERY_STRING} (^|&)rest_route=(/|%2F)wp(/|%2F)v2(/|%2F)(posts|pages)/?(&|$) [NC]
+RewriteRule ^ - [F,L]
+</IfModule>
+# END QS DB-load guard
+
