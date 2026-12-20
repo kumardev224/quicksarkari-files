@@ -11,6 +11,19 @@
   QS.lint = function (c, title, o = {}) {
     // o.kind: 'new-job' | 'update' | 'result' | 'admit' ; o.cats: [ids]
     const E = [];
+    // Full check is mandatory: title + kind + cats must always be passed (20 Dec 2026 — rules were being skipped when lint ran on content only)
+    if (!title) E.push('LINT CALLED WITHOUT TITLE — pass the title so title rules are checked.');
+    if (!o.kind) E.push('LINT CALLED WITHOUT o.kind — pass new-job / update / admit / result.');
+    if (!o.cats) E.push('LINT CALLED WITHOUT o.cats — pass the category ids so category rules are checked.');
+    // short notice: details must be filled from previous notifications, never placeholders (rule 14 Dec 2026)
+    const ph = (strip(c).match(/As per (the )?detailed notification|Check Notification|To be updated|Will be updated/gi) || []);
+    if (ph.length && !/previous/i.test(strip(c))) E.push('Placeholder text found (' + ph[0] + ') — fill fees / age / qualification / selection from the previous notification of the same organisation and say so.');
+    if (/As per detailed notification<\/td>|<td>As per detailed notification/i.test(c)) E.push('A table cell only says "As per detailed notification" — fill it from the previous notification.');
+    // "Available Soon" must link to WhatsApp / Telegram channel, never bare text
+    (c.match(/<td>(?:<strong>)?Available Soon(?:<\/strong>)?<\/td>/gi) || []).forEach(() => E.push('"Available Soon" without a link — link it to the WhatsApp / Telegram channel.'));
+    // categories: direct new jobs must have Latest Jobs (3) unless deputation/contract/walk-in/apprentice/offline-only
+    if (o.cats && o.kind === 'new-job' && !o.cats.includes(3) && !o.cats.some(x => [23, 24, 25, 26, 27].includes(x))) E.push('New direct job must be in Latest Jobs (3) as primary.');
+    if (o.cats && o.cats.length && o.primary === undefined) E.push('Pass o.primary (Rank Math primary category) — it must be set with every category change.');
     if (/Also\s*(Read|Check)/i.test(c||'')) E.push('Remove all "Also Read / Also Check" links (user rule — never keep them when updating).');
     const d = new DOMParser().parseFromString(c, 'text/html');
     const grp = c.indexOf('<!-- wp:group');
