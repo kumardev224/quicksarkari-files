@@ -88,7 +88,7 @@
       if (L < 80 || L > 102) E.push('Title length ' + L + ' (aim 85–100).');
       if (o.kind === 'new-job') {
         if (!/Notification Out/i.test(title)) E.push('New job title must say "Notification Out".');
-        if (!/Apply (Online|Offline)/i.test(title)) E.push('New job title must include "Apply Online" (or "Apply Offline" for offline forms).');
+        if (!/Apply (Online|Offline)|Walk-?in/i.test(title)) E.push('New job title must include "Apply Online" (or "Apply Offline" / "Walk-in").');
       }
     }
     if (o.cats) {
