@@ -23,6 +23,9 @@
     (c.match(/<td>(?:<strong>)?Available Soon(?:<\/strong>)?<\/td>/gi) || []).forEach(() => E.push('"Available Soon" without a link — link it to the WhatsApp / Telegram channel.'));
     // categories: direct new jobs must have Latest Jobs (3) unless deputation/contract/walk-in/apprentice/offline-only
     if (o.cats && o.kind === 'new-job' && !o.cats.includes(3) && !o.cats.some(x => [23, 24, 25, 26, 27].includes(x))) E.push('New direct job must be in Latest Jobs (3) as primary.');
+    // apprentice / contract / walk-in posts with 50+ vacancies also go in Latest Jobs (3) so they show on the home page (rule 20 Dec 2026)
+    if (o.cats && o.posts >= 50 && o.cats.some(x => [24, 25, 26, 27].includes(x)) && !o.cats.includes(3)) E.push(o.posts + ' posts — also add Latest Jobs (3) so it shows on the home page (own category stays primary).');
+    if (o.cats && o.cats.some(x => [24, 25, 26, 27].includes(x)) && o.posts === undefined) E.push('Pass o.posts (total vacancies) — 50+ apprentice / contract / walk-in posts also need Latest Jobs.');
     if (o.cats && o.cats.length && o.primary === undefined) E.push('Pass o.primary (Rank Math primary category) — it must be set with every category change.');
     if (/Also\s*(Read|Check)/i.test(c||'')) E.push('Remove all "Also Read / Also Check" links (user rule — never keep them when updating).');
     const d = new DOMParser().parseFromString(c, 'text/html');
