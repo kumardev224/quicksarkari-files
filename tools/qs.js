@@ -95,6 +95,8 @@
       if (o.cats.includes(15)) E.push('Trending News (15) is excluded from Daily Updates — do not use it for update posts.');
       // 20 Dec 2026: EVERY job post (incl. deputation / contract / walk-in / apprentice / offline) also goes in Latest Jobs (3); own category stays primary
       if (o.kind === 'new-job' && !o.cats.includes(3)) E.push('Every job post must also be in Latest Jobs (3) so it shows on the home page (own category stays primary).');
+      // 20 Dec 2026 (QS Format update): exam city intimation / city slip updates also go in Admit Card (4), Admit Card primary
+      if (/exam city|city (intimation|slip)/i.test(title || '') && (!o.cats.includes(4) || o.primary !== 4)) E.push('Exam city / city slip update: add Admit Card (4) and make it the Rank Math primary so it shows on the home page.');
     }
     return E;
   };
