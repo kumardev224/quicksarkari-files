@@ -22,10 +22,7 @@
     // "Available Soon" must link to WhatsApp / Telegram channel, never bare text
     (c.match(/<td>(?:<strong>)?Available Soon(?:<\/strong>)?<\/td>/gi) || []).forEach(() => E.push('"Available Soon" without a link — link it to the WhatsApp / Telegram channel.'));
     // categories: direct new jobs must have Latest Jobs (3) unless deputation/contract/walk-in/apprentice/offline-only
-    if (o.cats && o.kind === 'new-job' && !o.cats.includes(3) && !o.cats.some(x => [23, 24, 25, 26, 27].includes(x))) E.push('New direct job must be in Latest Jobs (3) as primary.');
     // apprentice / contract / walk-in posts with 50+ vacancies also go in Latest Jobs (3) so they show on the home page (rule 20 Dec 2026)
-    if (o.cats && o.posts >= 50 && o.cats.some(x => [24, 25, 26, 27].includes(x)) && !o.cats.includes(3)) E.push(o.posts + ' posts — also add Latest Jobs (3) so it shows on the home page (own category stays primary).');
-    if (o.cats && o.cats.some(x => [24, 25, 26, 27].includes(x)) && o.posts === undefined) E.push('Pass o.posts (total vacancies) — 50+ apprentice / contract / walk-in posts also need Latest Jobs.');
     if (o.cats && o.cats.length && o.primary === undefined) E.push('Pass o.primary (Rank Math primary category) — it must be set with every category change.');
     if (/Also\s*(Read|Check)/i.test(c||'')) E.push('Remove all "Also Read / Also Check" links (user rule — never keep them when updating).');
     const d = new DOMParser().parseFromString(c, 'text/html');
@@ -96,7 +93,8 @@
     }
     if (o.cats) {
       if (o.cats.includes(15)) E.push('Trending News (15) is excluded from Daily Updates — do not use it for update posts.');
-      if (o.cats.includes(23) && o.cats.length > 1) E.push('Deputation posts go ONLY in Deputation (23).');
+      // 20 Dec 2026: EVERY job post (incl. deputation / contract / walk-in / apprentice / offline) also goes in Latest Jobs (3); own category stays primary
+      if (o.kind === 'new-job' && !o.cats.includes(3)) E.push('Every job post must also be in Latest Jobs (3) so it shows on the home page (own category stays primary).');
     }
     return E;
   };
