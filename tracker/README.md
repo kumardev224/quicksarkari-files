@@ -1,11 +1,11 @@
 # QuickSarkari event tracker (hourly checks at :20, 07:20–23:20 IST — user rule 21 Dec 2026)
 Standing rule from DK Malik (13 Dec 2026): keep track of dated events in posts (apply start on a future date, admit card / result / answer key "Soon", exam dates etc.), check the official source when due, and update the post.
 
-Each run:
-1. In the quicksarkari.com wp-admin tab, run scan.js (fetch it from raw.githubusercontent.com/kumardev224/quicksarkari-files/main/tracker/scan.js and eval it). It lists posts from the last 45 days with "(Soon)" link rows and events (apply start, admit card, exam, result etc.) dated today to 2 days ahead.
-2. SERVER LOAD (user, 21.12.2026): the full scan.js (about 9-10 heavy uncached REST pages) runs only TWICE a day — at the 07:20 and 14:20 runs. It saves its due list into the next run's notes; the other hourly runs work only from that saved list and check official sites (no load on quicksarkari.com). Hourly runs: items with a due date (today or past) every run until done; "(Soon)" rows without a date at most twice a day (the 10:20 and 16:20 runs) to keep load and usage sane. For every item whose event is due (date today or past, or apply start today) and for "Soon" rows: open the official page (prefer the post's Official Website link), check whether the link/notice is out.
-3. If out: update the post by the fixed format rules (intro rewrite, qs-ov, banner, overview, dates, Important Links order, title for the new stage, category move after apply closes, featured image for stage change). Real update = REST POST (date changes) + Telegram tg-notify. Small link fill-ins (e.g. apply link now live) = qs_conv save (keeps date) + Telegram only if it is a real update (apply started, admit card/result out).
-4. Report to the user: per post — link, title, what changed. Nothing due -> send nothing.
+Each run (user rule 21.12.2026 — follow the Upcoming Events page, no site scan):
+1. In the quicksarkari.com tab run tracker/events.js (fetch main/tracker/events.js?x=<time>, (0,eval) it). It reads https://quicksarkari.com/upcoming-events/ (LiteSpeed-cached page, no database load) and returns TODAY's events with type (start, last, exam, admit, key, result, update, interview, correction) and the post URL.
+2. Act on today's events that need a post update: apply starts (apply link live?), admit card / city slip, answer key, result, exam-related notices, "Update" items, interview/DV notices. Check the official site; if out, update the post (QS Format). Last-date items: only check for an extension notice (once a day, the 16:20 run). Items handled in an earlier run today are skipped (keep a done list in the run notes).
+3. tracker/scan.js (heavy, ~10 uncached REST pages) is NOT run on a schedule any more; use it only when the user asks for a full scan of "Soon" links.
+4. Report to the user: per post — link, title, what changed. Nothing updated -> send nothing.
 
 ## Telegram alert rules (user, 17 Dec 2026 — do not change)
 - Load tools/qs.js and send ONLY via `QS.tg(QS.tgMsg(teaser, postUrl, parasLabel, parasUrl))`.
