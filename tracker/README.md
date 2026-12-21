@@ -1,9 +1,9 @@
-# QuickSarkari event tracker (three checks a day: 10:20, 14:20, 18:20 IST)
+# QuickSarkari event tracker (hourly checks at :20, 07:20–23:20 IST — user rule 21 Dec 2026)
 Standing rule from DK Malik (13 Dec 2026): keep track of dated events in posts (apply start on a future date, admit card / result / answer key "Soon", exam dates etc.), check the official source when due, and update the post.
 
 Each run:
 1. In the quicksarkari.com wp-admin tab, run scan.js (fetch it from raw.githubusercontent.com/kumardev224/quicksarkari-files/main/tracker/scan.js and eval it). It lists posts from the last 45 days with "(Soon)" link rows and events (apply start, admit card, exam, result etc.) dated today to 2 days ahead.
-2. For every item whose event is due (date today or past, or apply start today) and for "Soon" rows: open the official page (prefer the post's Official Website link), check whether the link/notice is out.
+2. Hourly runs: items with a due date (today or past) every run until done; "(Soon)" rows without a date at most twice a day (the 10:20 and 16:20 runs) to keep load and usage sane. For every item whose event is due (date today or past, or apply start today) and for "Soon" rows: open the official page (prefer the post's Official Website link), check whether the link/notice is out.
 3. If out: update the post by the fixed format rules (intro rewrite, qs-ov, banner, overview, dates, Important Links order, title for the new stage, category move after apply closes, featured image for stage change). Real update = REST POST (date changes) + Telegram tg-notify. Small link fill-ins (e.g. apply link now live) = qs_conv save (keeps date) + Telegram only if it is a real update (apply started, admit card/result out).
 4. Report to the user: per post — link, title, what changed. Nothing due -> send nothing.
 
@@ -16,7 +16,9 @@ Each run:
 - Category change → ALWAYS set the Rank Math primary category to the new main category (the Daily Updates page badge reads it). qs.js now does this automatically for any REST post save that sends "categories" (first category = primary); QS.setCats(id,[cats]) for category-only changes. (User rule 17 Dec.)
 - NEVER keep "Also Read / Also Check" links in any post — remove them on every update (also the intro must be ONE paragraph). qs.js now refuses any save that still contains them. (User rule, repeated; 17 Dec.)
 
-## Stage system (standing rule, 18.12.2026 — Adda247/Testbook method)
+## Stage system (18.12.2026, narrowed 21.12.2026)
+- 21.12.2026: separate stage posts ONLY for big recruitments. Small recruitments keep every stage (exam date, admit card, answer key, result) in their one post/URL. An exam date is NOT a stage (add to notification post, or the admit card post if the exam is near).
+- 21.12.2026: Marks Calculator row only for online CBT answer keys; offline/OMR PDF keys get none (QS.lint {offline:true}).
 - Every new stage = a FRESH new post with its own URL: {exam}-{stage}-{year}, e.g. ssc-cgl-notification-2026, ssc-cgl-admit-card-2026, ssc-cgl-answer-key-2026, ssc-cgl-result-2026, ssc-cgl-final-result-2026 (add tier/phase/advt when needed).
 - Same stage changes (date extension, corrigendum, city slip, zone-wise/part results) = update the same post.
 - Never re-slug an old post or put a different stage into it (no result inside a *-recruitment / *-answer-key URL).
