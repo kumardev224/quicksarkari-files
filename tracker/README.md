@@ -66,6 +66,6 @@ Each run (user rule 21.12.2026 — follow the Upcoming Events page, no site scan
 - 19 Dec: QS.tg now opens every quicksarkari.com link in the alert and refuses to send if it is not 200. Always take post links from the save/REST response, never type them.
 
 ## RRB JE 2026 roll number search (21.12.2026)
-- Post 39937 has an inline roll-number search (wp:html block, heading "Check RRB JE Result 2026 by Roll Number"). Source: tools/widgets/rrb-je-2026-roll-search.html + rrb-je-2026-data.json.
+- Post 39937 has an inline roll-number search (wp:html block placed under the Important Links heading, just above the all-zones result table, as the user asked). Source: tools/widgets/rrb-je-2026-roll-search.html + rrb-je-2026-data.json.
 - Whenever a new RRB zone result is added to 39937, also add its roll numbers to the widget: extract the 14-digit roll numbers from the zone PDF (count must match "Total Number of candidates shortlisted"), encode as [5-digit prefix, base36 deltas of the remaining 9 digits joined by "."], rebuild the widget, test every roll number, and replace the whole wp:html block in the same single save.
 - "Available Soon" cells in the RRB JE zone table have NO link (user, 21.12.2026); declared zones stay at the top of the table.
