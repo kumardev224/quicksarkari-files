@@ -160,7 +160,7 @@
     return { id, tags: r[id] || r };
   };
 
-  QS.parasSlugs = ['hssc','allahabad-high-court','bhel','bsf-constable-tradesman','cat','cisf','computer','concor','ctet','dsssb','gims-greater-noida','hartron-deo','haryana-gk','htet','isro','mp-high-court-assistant-grade-iii','ncl','ncrtc','punjab-haryana-high-court-clerk','rrb-ntpc-graduate','rrb-ntpc-undergraduate','rrb-station-master','rpsc-ras','rrb-je','rrb-paramedical','rrb-technician','rssb','skau-kurukshetra','ssc-chsl','ssc-cpo','ssc-je','supreme-court-of-india','typing-test','up-police','upessc-prt','uppsc-pcs','upsssc'];
+  QS.parasSlugs = ['hssc','allahabad-high-court','bhel','bsf-constable-tradesman','cat','cisf','computer','concor','ctet','dsssb','gims-greater-noida','hartron-deo','haryana-gk','htet','isro','mp-high-court-assistant-grade-iii','ncl','ncrtc','punjab-haryana-high-court-clerk','rrb-ntpc-graduate','rrb-ntpc-undergraduate','rrb-station-master', 'rrb-group-d','rpsc-ras','rrb-je','rrb-paramedical','rrb-technician','rssb','skau-kurukshetra','ssc-chsl','ssc-cpo','ssc-je','supreme-court-of-india','typing-test','up-police','upessc-prt','uppsc-pcs','upsssc'];
   QS.paras = function (kw) {
     const k = kw.toLowerCase().replace(/[^a-z0-9 ]/g, ' ');
     // aliases: exams whose post keyword doesn't contain every word of the paras slug
