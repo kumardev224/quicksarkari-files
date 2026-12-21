@@ -18,6 +18,7 @@ Each run (user rule 21.12.2026 — follow the Upcoming Events page, no site scan
 
 ## Stage system (18.12.2026, narrowed 21.12.2026)
 - 21.12.2026: separate stage posts ONLY for big recruitments. Small recruitments keep every stage (exam date, admit card, answer key, result) in their one post/URL. An exam date is NOT a stage (add to notification post, or the admit card post if the exam is near).
+- 21.12.2026 (2): exam city intimation is part of the ADMIT CARD stage. If a new post is needed, the city slip post uses the admit card URL ({exam}-admit-card-{year}) and the admit card later goes into the same post — never separate posts for city slip and admit card. "Big" = truly high-search recruitments/exams (SSC, RRB, UPSC, IBPS, large state recruitments with lakhs of candidates). Smaller exams (e.g. NIFTEE, CISF departmental, small boards) = update the existing post. Judge carefully.
 - 21.12.2026: Marks Calculator row only for online CBT answer keys; offline/OMR PDF keys get none (QS.lint {offline:true}).
 - Every new stage = a FRESH new post with its own URL: {exam}-{stage}-{year}, e.g. ssc-cgl-notification-2026, ssc-cgl-admit-card-2026, ssc-cgl-answer-key-2026, ssc-cgl-result-2026, ssc-cgl-final-result-2026 (add tier/phase/advt when needed).
 - Same stage changes (date extension, corrigendum, city slip, zone-wise/part results) = update the same post.
