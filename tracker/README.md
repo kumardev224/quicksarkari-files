@@ -72,3 +72,10 @@ Each run (user rule 21.12.2026 — follow the Upcoming Events page, no site scan
 - RRB PDF download when fetch() returns "Request Rejected" (21.12.2026): navigate the RRB tab to the PDF URL itself (https://rrb.indianrailways.gov.in/-/image/....pdf/examsDocuments), then in that tab run fetch(location.href,{cache:'force-cache'}) → arrayBuffer → base64 chunks. Bengaluru JE worked this way.
 - USER RULE (21.12.2026 19:32): adding a zone (result/cutoff) to RRB JE post 39937 must NOT change its modified date — save, then QS.setmod(39937, <modified before the save>). Same for other zone-wise RRB result posts (NTPC Grad 39704, Section Controller 39671).
 - NVS results API (21.12.2026): https://navodaya.gov.in/api/public/media?organization_id=100&media_type_id=7&page=1&limit=100 (items: id, start_date, title_english, download_url → /api/public/media/<id>/download?organization_id=100, fetch via .org /qs/v1/fetch). Latest handled id: 372 (TGT PHE/PE + TGT CS added to 22719, status 55 declared / 11 pending). KVS NVS 22719 = parts post → keep modified date (QS.setmod).
+
+## QS Format rule: roll-number search for every PDF result (user, 21.12.2026 22:20)
+- DEFAULT: whenever a result is released as a PDF (list of roll numbers / merit list), add an inline "Check result by roll number" search box (wp:html block, data inline, no external script) to the post, placed just above the result table / result links under Important Links. Models: tools/widgets/rrb-je-2026-roll-search.html (zone-wise, base36 deltas) and tools/widgets/rpsc-ras-2026-roll-search.html (qualified + other status lists).
+- Extract every roll number from the PDF and check the count against the PDF's own total; test every roll number (Playwright) before saving.
+- Very large PDF: publish/update the post first (normal one save), then build the search and add it in a later save when ready (that later save keeps the modified time via QS.setmod).
+- Skip small results whose PDF is only a few pages.
+- Inline data is fine up to about 30–40k roll numbers; for lists of lakhs, sharded static files would be needed (needs the user's approval to add files on the server) — ask before doing that.
