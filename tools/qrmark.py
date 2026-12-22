@@ -113,25 +113,25 @@ def is_form_page(pg):
     top=tl[:300]
     if any(k in top for k in ('application form','proforma','pro-forma','performa','format of','annexure','appendix','आवेदन पत्र','प्रपत्र','affidavit','undertaking','challan')) and blanks>=3: return True
     return sum(k in tl for k in STRONG)>=1 and blanks>=8
-def brand_pdf(d,skip=()):
-    """d: open fitz doc. Adds QuickSarkari.Com text in blank space (1-3 per page by page size). skip: 0-based pages to leave (forms)."""
+def brand_pdf(d,skip=(),maxn=5):
+    """QS Format 22 Dec 2026: QuickSarkari.Com once per page, at most 5 per PDF (long PDFs: 5 pages spread evenly). Form pages (and skip) left out."""
     import fitz
+    ok=[i for i,pg in enumerate(d) if i not in skip and not is_form_page(pg)]
+    if len(ok)>maxn: ok=sorted({ok[round(k*(len(ok)-1)/(maxn-1))] for k in range(maxn)})
     done=[]
-    for i,pg in enumerate(d):
-        if i in skip or is_form_page(pg): continue
+    for i in ok:
+        pg=d[i]
         sizes=[s['size'] for b in pg.get_text('dict')['blocks'] for l in b.get('lines',[]) for s in l['spans'] if s['text'].strip()]
         fs=float(np.median(sizes)) if sizes else 10.0;fs=max(8,min(14,fs))
-        z=72/72*1.0;pix=pg.get_pixmap(dpi=72)
+        pix=pg.get_pixmap(dpi=72)
         a=np.frombuffer(pix.samples,np.uint8).reshape(pix.h,pix.w,pix.n)[:,:,:3].mean(2)
         from PIL import Image as _I,ImageFilter
         ink=np.asarray(_I.fromarray(((a<235)*255).astype('uint8')).filter(ImageFilter.MaxFilter(7)))>0
         sx=pg.rect.width/pix.w;sy=pg.rect.height/pix.h
         tw=fitz.get_text_length(BRAND,'hebo',fs);w=int(tw/sx)+8;h=int(fs*1.6/sy)
-        n=1 if pg.rect.height<500 else (2 if pg.rect.height<=900 else 3)
-        spots=_blank_rects(ink,w,h,n)
+        spots=_blank_rects(ink,w,h,1)
         for x,y in spots:
-            X=x*sx+4;Y=y*sy+fs*1.15
-            pg.insert_text((X,Y),BRAND,fontname='hebo',fontsize=fs,color=(0.12,0.12,0.12))
+            pg.insert_text((x*sx+4,y*sy+fs*1.15),BRAND,fontname='hebo',fontsize=fs,color=(0.12,0.12,0.12))
         done.append((i,len(spots)))
     return done
 def brand_image(im,n=None,color=None):
