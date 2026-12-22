@@ -86,24 +86,47 @@ BRAND='QuickSarkari.Com'
 FORM_KEYS=('application form','application format','proforma','pro-forma','performa','format of application','affix','passport size photo','signature of the candidate','signature of candidate','आवेदन पत्र','आवेदन प्रपत्र','प्रपत्र','फोटो चिपकाएं','हस्ताक्षर','challan','undertaking','affidavit','certificate format','annexure-','appendix-')
 import os
 FONT_B=next((f for f in ['/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf','/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf'] if os.path.exists(f)),'/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf')
-def _blank_rects(ink,w,h,n,step=None):
-    """find up to n blank w*h rects in a boolean ink map, spread over the height."""
+import re as _re
+KEY1=_re.compile(r'(\b(?:0?[1-9]|[12]\d|3[01])[./-](?:0?[1-9]|1[0-2])[./-](?:19|20)\d\d\b|last|closing|total|vacanc|salary|scale|₹|rs\.|fee|cut.?off|shortlist|stipend)',_re.I)
+KEYRX=_re.compile(r'(\b(?:0?[1-9]|[12]\d|3[01])[./-](?:0?[1-9]|1[0-2])[./-](?:19|20)\d\d\b|last\s*date|closing|total|vacanc|posts?\b|pay\b|salary|fee|apply|result|roll|shortlist|cut.?off|exam|interview|admit|notification|advt|advertisement|qualification|age)',_re.I)
+def _content_box(ink):
+    H,W=ink.shape;r=ink.sum(1);c=ink.sum(0)
+    ry=np.where(r>max(1,W*0.01))[0];cx=np.where(c>max(1,H*0.01))[0]
+    if not len(ry) or not len(cx): return 0,0,W,H
+    return int(cx[0]),int(ry[0]),int(cx[-1]),int(ry[-1])
+def _blank_rects(ink,w,h,n,step=None,targets=None):
+    """QS Format 22 Dec 2026 (rev 13:07): spots INSIDE the content (between lines / in blank table cells), never in the outer margins,
+    with text above and below nearby, as close as possible to the important parts (targets = list of (x,y) centres) or to the content centre."""
     H,W=ink.shape
     if w>=W or h>=H: return []
+    x0,y0,x1,y1=_content_box(ink);ch=y1-y0;cw=x1-x0
+    if cw<w+10 or ch<h*4: return []
     ii=np.pad(ink.astype(np.int32).cumsum(0).cumsum(1),((1,0),(1,0)))
-    st=step or max(2,h//3);found=[]
-    zones=[(int(H*k/n),int(H*(k+1)/n)) for k in range(n)]
-    for z0,z1 in zones:
-        best=None
-        for y in range(max(0,z0),min(H-h,z1),st):
-            for x in range(0,W-w,max(2,w//8)):
-                c=ii[y+h,x+w]-ii[y,x+w]-ii[y+h,x]+ii[y,x]
-                if c==0:
-                    # prefer spots near the right edge / centre of blank area
-                    sc=abs((x+w/2)-W*0.5)
-                    if best is None or sc<best[0]: best=(sc,x,y)
-            if best: break
-        if best: found.append((best[1],best[2]))
+    S=lambda a,b,c,d:ii[d,c]-ii[b,c]-ii[d,a]+ii[b,a]   # sum over x in [a,c), y in [b,d)
+    st=step or max(2,h//3);sx=max(2,w//10);near=int(h*2.5)
+    ymin=y0+int(ch*0.06);ymax=y1-int(ch*0.06)-h
+    if targets:
+        body=[t for t in targets if t[1]>=y0+ch*0.22]   # letterhead / reference-no / 'Dated' area is not 'important'
+        targets=body or targets
+    if not targets: targets=[((x0+x1)/2,(y0+y1)/2)]
+    cands=[]
+    for y in range(max(ymin,0),max(ymin,ymax),st):
+        for x in range(x0+4,x1-w-4,sx):
+            if S(x,y,x+w,y+h)!=0: continue
+            a=S(max(0,x-w//2),max(0,y-near),min(W,x+w+w//2),y)          # ink just above
+            b=S(max(0,x-w//2),y+h,min(W,x+w+w//2),min(H,y+h+near))       # ink just below
+            if a==0 or b==0:
+                l_=S(max(0,x-w),y,x,y+h);r_=S(x+w,y,min(W,x+2*w),y+h)        # inside a table cell / between columns
+                if l_==0 or r_==0: continue
+            cxp,cyp=x+w/2,y+h/2
+            d=min((((cxp-t[0])**2+(cyp-t[1])**2)**0.5)*(t[2] if len(t)>2 else 1)*(4 if t[1]<y0+ch*0.15 else 1) for t in targets)
+            if cyp<y0+ch*0.22: d=d*2.5+ch*0.3   # keep away from the letterhead / reference-number area
+            cands.append((d,x,y))
+    cands.sort();found=[]
+    sep=max(h*6,ch/(n+1))
+    for d,x,y in cands:
+        if all(abs(y-fy)>sep for fx,fy in found): found.append((x,y))
+        if len(found)>=n: break
     return found
 STRONG=('affix','paste','signature of the candidate','signature of candidate','signature of applicant','फोटो चिपकाएं','फोटो चस्पा','आवेदक के हस्ताक्षर','application form','proforma','pro-forma','performa','challan','undertaking','affidavit','declaration')
 def is_form_page(pg):
@@ -129,7 +152,15 @@ def brand_pdf(d,skip=(),maxn=5):
         ink=np.asarray(_I.fromarray(((a<235)*255).astype('uint8')).filter(ImageFilter.MaxFilter(7)))>0
         sx=pg.rect.width/pix.w;sy=pg.rect.height/pix.h
         tw=fitz.get_text_length(BRAND,'hebo',fs);w=int(tw/sx)+8;h=int(fs*1.6/sy)
-        spots=_blank_rects(ink,w,h,1)
+        ws=pg.get_text('words');tg=[]
+        for k,wd in enumerate(ws):
+            if not KEYRX.search(wd[4]): continue
+            prev=' '.join(x[4] for x in ws[max(0,k-2):k]).lower()
+            wt=1 if KEY1.search(wd[4]) else 10
+            if _re.search(r'dated?\s*:?\s*$|dt\.?\s*:?\s*$',prev): wt=15      # issue / signature date, not important
+            tg.append(((wd[0]+wd[2])/2/sx,(wd[1]+wd[3])/2/sy,wt))
+        if not tg: tg=_ocr_targets(a)
+        spots=_blank_rects(ink,w,h,1,targets=tg or None)
         for x,y in spots:
             pg.insert_text((x*sx+4,y*sy+fs*1.15),BRAND,fontname='hebo',fontsize=fs,color=(0.12,0.12,0.12))
         done.append((i,len(spots)))
@@ -138,7 +169,7 @@ def brand_image(im,n=None,color=None):
     """PIL image -> adds QuickSarkari.Com text in blank space; n stamps (default by height)."""
     from PIL import ImageDraw,ImageFont,ImageFilter
     W,H=im.size;g=np.asarray(im.convert('L'))
-    rows=(g<140).sum(1)>max(2,W*0.004);runs=[];c=0
+    rows=(g<140).sum(1)>max(2,W*0.025);runs=[];c=0
     for r in rows:
         if r: c+=1
         elif c: runs.append(c);c=0
@@ -147,9 +178,33 @@ def brand_image(im,n=None,color=None):
     f=ImageFont.truetype(FONT_B,fs);bb=f.getbbox(BRAND);tw,th=bb[2]-bb[0],bb[3]-bb[1]
     ink=np.asarray(Image.fromarray(((g<215)*255).astype('uint8')).filter(ImageFilter.MaxFilter(9)))>0
     n=n or max(1,min(4,round(H/650)))
-    spots=_blank_rects(ink,tw+16,th+14,n)
+    spots=_blank_rects(ink,tw+16,th+14,n,targets=_ocr_targets(g) or None)
     if color is None:
         d=g<120;color=tuple(int(v) for v in np.asarray(im.convert('RGB'))[d].mean(0)) if d.any() else (30,30,30)
     dr=ImageDraw.Draw(im)
     for x,y in spots: dr.text((x+8-bb[0],y+7-bb[1]),BRAND,font=f,fill=color)
     return spots
+
+def _ocr_targets(gray):
+    """important-word centres via tesseract (for scans/images); [] if unavailable."""
+    import subprocess,tempfile,shutil
+    if not shutil.which('tesseract'): return []
+    from PIL import Image as _I
+    g=np.asarray(gray);sc=1.0
+    im=_I.fromarray(g.astype('uint8'))
+    if im.width<1400: sc=1400/im.width;im=im.resize((int(im.width*sc),int(im.height*sc)))
+    with tempfile.NamedTemporaryFile(suffix='.png') as f:
+        im.save(f.name)
+        try: out=subprocess.run(['tesseract',f.name,'-','--psm','3','tsv'],capture_output=True,text=True,timeout=60).stdout
+        except Exception: return []
+    t=[];prev=['','']
+    for ln in out.splitlines()[1:]:
+        p=ln.split('\t')
+        if len(p)>=12 and p[11].strip():
+            wtx=p[11].strip()
+            if KEYRX.search(wtx):
+                l,tp,w,h=map(int,p[6:10]);wt=1 if KEY1.search(wtx) else 10
+                if _re.search(r'dated?\s*:?\s*$|dt\.?\s*:?\s*$',' '.join(prev).lower()): wt=15
+                t.append(((l+w/2)/sc,(tp+h/2)/sc,wt))
+            prev=[prev[1],wtx]
+    return t
