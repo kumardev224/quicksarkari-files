@@ -103,3 +103,5 @@ Never repeat this mistake.
 - Not a fixed spot: 1 on small images, more on long images (about one per 650 px of height). PDFs (user 22.12 07:33): once per page, at most 5 in the whole PDF — short PDF (≤5 usable pages) = every page once; long PDF = 5 pages spread evenly (first page included).
 - NOT on any PDF page that is part of an offline / application form (application form, proforma, annexure / appendix formats, affidavit, undertaking, challan). Scribe / certificate formats in appendices count as forms.
 - Done automatically by tools/qrmark.py: pdf_links(src,dst,skip=(form page indexes)) adds it to PDFs (auto-detects form pages; pass skip=... for scanned forms with no text layer), and qr_image / qr_place add it to images. Always look at the result.
+
+- USER RULE CHANGE (22.12.2026 14:46): zone/part additions MAY update the modified date now — do NOT QS.setmod back anymore (earlier 21.12 rule withdrawn). RRB JE 39937 now has all 21 RRBs (63,174 rolls). NTPC Grad 39704: 10 zones (3,245) incl. Ajmer 345.
