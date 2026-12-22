@@ -83,3 +83,6 @@ Each run (user rule 21.12.2026 — follow the Upcoming Events page, no site scan
 ## QS Format rule: newspaper notices without a printed date (user, 22.12.2026)
 - If the user sends a newspaper notice / clipping that has no date of its own, the day he sends it IS the notification (publication) date. Write that exact date (e.g. 22.12.2026) in Notification Date / Apply Start Date — never vague text like "December 2026 (Newspaper Notice)".
 - "Apply within N days of publication" → calculate the exact last date from that date (e.g. 21 days from 22.12.2026 = 12.01.2027) and write it everywhere (top box, Important Dates, intro, steps).
+
+## QR on notice images: never over text (user, 22.12.2026)
+- The WhatsApp QR must never cover any text of a notice. If qr_image finds no empty spot big enough (≥110 px), add a white band at the bottom of the image with the QR (right) and "Scan to join QuickSarkari / WhatsApp Channel for daily govt job updates" (left) instead — see the Haryana PWD AE notice (…_v2.webp).
