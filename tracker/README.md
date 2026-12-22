@@ -7,6 +7,14 @@ Each run (user rule 21.12.2026 — follow the Upcoming Events page, no site scan
 3. tracker/scan.js (heavy, ~10 uncached REST pages) is NOT run on a schedule any more; use it only when the user asks for a full scan of "Soon" links.
 4. Report to the user: per post — link, title, what changed. Nothing updated -> send nothing.
 
+## HARD RULE — find the existing post before writing ANY new post (user, 22.12.2026, after a duplicate CPRI post)
+The site's normal REST search (`?search=`) does NOT reliably return existing posts (it missed /cpri-recruitment/ for "CPRI"). Before creating any new post, ALWAYS:
+1. Title search: `/wp-json/wp/v2/posts?search=<short name>&search_columns=post_title&per_page=20` — try the short name and the full organisation name (e.g. "CPRI" and "Central Power Research Institute").
+2. Slug check: `?slug=` for the base slug without year (e.g. cpri-recruitment) AND with -2026 / -2027 / stage suffixes.
+3. Or `QS.find('<words>')` from tools/qs.js (title + URL index of all posts).
+Only if all three find nothing may a new post be written. If an old post exists, update it (small recruitments keep one URL).
+Never repeat this mistake.
+
 ## Telegram alert rules (user, 17 Dec 2026 — do not change)
 - Load tools/qs.js and send ONLY via `QS.tg(QS.tgMsg(teaser, postUrl, parasLabel, parasUrl))`.
 - Fixed layout: teaser line ("✅ … Check Now 👇", no dates/numbers), EMPTY line, "🔗 post link", EMPTY line, "✅ <Exam> Mock Tests 👇" (or "✅ All Exams Mock Tests 👇"), "🔗 paras link".
