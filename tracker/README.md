@@ -79,3 +79,7 @@ Each run (user rule 21.12.2026 — follow the Upcoming Events page, no site scan
 - Very large PDF: publish/update the post first (normal one save), then build the search and add it in a later save when ready (that later save keeps the modified time via QS.setmod).
 - Skip small results whose PDF is only a few pages.
 - Inline data is fine up to about 30–40k roll numbers; for lists of lakhs, sharded static files would be needed (needs the user's approval to add files on the server) — ask before doing that.
+
+## QS Format rule: newspaper notices without a printed date (user, 22.12.2026)
+- If the user sends a newspaper notice / clipping that has no date of its own, the day he sends it IS the notification (publication) date. Write that exact date (e.g. 22.12.2026) in Notification Date / Apply Start Date — never vague text like "December 2026 (Newspaper Notice)".
+- "Apply within N days of publication" → calculate the exact last date from that date (e.g. 21 days from 22.12.2026 = 12.01.2027) and write it everywhere (top box, Important Dates, intro, steps).
