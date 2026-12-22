@@ -86,3 +86,9 @@ Each run (user rule 21.12.2026 — follow the Upcoming Events page, no site scan
 
 ## QR on notice images: never over text (user, 22.12.2026)
 - The WhatsApp QR must never cover any text of a notice. If qr_image finds no empty spot big enough (≥110 px), add a white band at the bottom of the image with the QR (right) and "Scan to join QuickSarkari / WhatsApp Channel for daily govt job updates" (left) instead — see the Haryana PWD AE notice (…_v2.webp).
+
+## QS Format rule: write "QuickSarkari.Com" on every PDF and image (user, 22.12.2026 07:29)
+- Every PDF page and every notice image we upload gets the text "QuickSarkari.Com", written like the document's own text (same dark colour, plain bold sans font, size matched to the body text), in blank space only — never over the document's text.
+- Not a fixed spot: 1 on small images, more on long images (about one per 650 px of height); 1–3 per PDF page depending on page size, spread over the page.
+- NOT on any PDF page that is part of an offline / application form (application form, proforma, annexure / appendix formats, affidavit, undertaking, challan). Scribe / certificate formats in appendices count as forms.
+- Done automatically by tools/qrmark.py: pdf_links(src,dst,skip=(form page indexes)) adds it to PDFs (auto-detects form pages; pass skip=... for scanned forms with no text layer), and qr_image / qr_place add it to images. Always look at the result.

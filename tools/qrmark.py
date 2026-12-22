@@ -42,6 +42,7 @@ def qr_place(path,x,y,s,out=None,fmt='WEBP',q=90):
     if s<mn: raise ValueError(f'QR {s}px too small (min {mn}px) - pick a bigger empty spot')
     q_=_qr(s);im.paste(q_,(x,y),q_)
     if not qr_ok(im,x,y,s): raise ValueError('QR does not decode - move it to a clean light area')
+    print('brand',brand_image(im))
     im.save(out or path,fmt,quality=q);return (x,y,s)
 def qr_image(path,out=None,fmt='WEBP',q=90):
     im=Image.open(path).convert('RGB');x,y,s,inkf=find_spot(im)
@@ -50,6 +51,7 @@ def qr_image(path,out=None,fmt='WEBP',q=90):
     if s<mn: raise ValueError(f'Auto spot gives only {s}px QR (min {mn}px) - place it by hand with qr_place over empty / unimportant area')
     q_=_qr(s);im.paste(q_,(x,y),q_)
     if not qr_ok(im,x,y,s): raise ValueError('QR does not decode at the auto spot - place by hand')
+    print('brand',brand_image(im))
     im.save(out or path,fmt,quality=q);return (x,y,s,round(inkf,4))
 SOCIAL=('t.me/','telegram.','whatsapp.','wa.me','chat.whatsapp','instagram.','youtube.','youtu.be','facebook.','fb.com','twitter.','x.com/','bit.ly','tinyurl')
 def _foreign(l,pg):
@@ -62,10 +64,11 @@ def clean_foreign(d):
     for pg in d:
         for l in list(pg.get_links()):
             if _foreign(l,pg): pg.delete_link(l)
-def pdf_links(src,dst):
+def pdf_links(src,dst,skip=(),brand=True):
     import fitz
     d=fitz.open(src)
     clean_foreign(d)
+    if brand: print('brand',brand_pdf(d,skip))
     for i,u in ((0,WA),(1,TG)):
         if i>=len(d): break
         pg=d[i];old=[l for l in pg.get_links()]
@@ -77,3 +80,76 @@ def pdf_links(src,dst):
             try: pg.insert_link(l)
             except Exception: pass
     d.save(dst,garbage=3,deflate=True);d.close()
+
+# ---- QS Format 22 Dec 2026: write "QuickSarkari.Com" on every PDF page / image (not on offline-form pages) ----
+BRAND='QuickSarkari.Com'
+FORM_KEYS=('application form','application format','proforma','pro-forma','performa','format of application','affix','passport size photo','signature of the candidate','signature of candidate','आवेदन पत्र','आवेदन प्रपत्र','प्रपत्र','फोटो चिपकाएं','हस्ताक्षर','challan','undertaking','affidavit','certificate format','annexure-','appendix-')
+import os
+FONT_B=next((f for f in ['/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf','/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf'] if os.path.exists(f)),'/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf')
+def _blank_rects(ink,w,h,n,step=None):
+    """find up to n blank w*h rects in a boolean ink map, spread over the height."""
+    H,W=ink.shape
+    if w>=W or h>=H: return []
+    ii=np.pad(ink.astype(np.int32).cumsum(0).cumsum(1),((1,0),(1,0)))
+    st=step or max(2,h//3);found=[]
+    zones=[(int(H*k/n),int(H*(k+1)/n)) for k in range(n)]
+    for z0,z1 in zones:
+        best=None
+        for y in range(max(0,z0),min(H-h,z1),st):
+            for x in range(0,W-w,max(2,w//8)):
+                c=ii[y+h,x+w]-ii[y,x+w]-ii[y+h,x]+ii[y,x]
+                if c==0:
+                    # prefer spots near the right edge / centre of blank area
+                    sc=abs((x+w/2)-W*0.5)
+                    if best is None or sc<best[0]: best=(sc,x,y)
+            if best: break
+        if best: found.append((best[1],best[2]))
+    return found
+STRONG=('affix','paste','signature of the candidate','signature of candidate','signature of applicant','फोटो चिपकाएं','फोटो चस्पा','आवेदक के हस्ताक्षर','application form','proforma','pro-forma','performa','challan','undertaking','affidavit','declaration')
+def is_form_page(pg):
+    import re
+    t=pg.get_text();tl=t.lower()
+    blanks=len(re.findall(r'_{4,}|\.{6,}|…{2,}',t))
+    top=tl[:300]
+    if any(k in top for k in ('application form','proforma','pro-forma','performa','format of','annexure','appendix','आवेदन पत्र','प्रपत्र','affidavit','undertaking','challan')) and blanks>=3: return True
+    return sum(k in tl for k in STRONG)>=1 and blanks>=8
+def brand_pdf(d,skip=()):
+    """d: open fitz doc. Adds QuickSarkari.Com text in blank space (1-3 per page by page size). skip: 0-based pages to leave (forms)."""
+    import fitz
+    done=[]
+    for i,pg in enumerate(d):
+        if i in skip or is_form_page(pg): continue
+        sizes=[s['size'] for b in pg.get_text('dict')['blocks'] for l in b.get('lines',[]) for s in l['spans'] if s['text'].strip()]
+        fs=float(np.median(sizes)) if sizes else 10.0;fs=max(8,min(14,fs))
+        z=72/72*1.0;pix=pg.get_pixmap(dpi=72)
+        a=np.frombuffer(pix.samples,np.uint8).reshape(pix.h,pix.w,pix.n)[:,:,:3].mean(2)
+        from PIL import Image as _I,ImageFilter
+        ink=np.asarray(_I.fromarray(((a<235)*255).astype('uint8')).filter(ImageFilter.MaxFilter(7)))>0
+        sx=pg.rect.width/pix.w;sy=pg.rect.height/pix.h
+        tw=fitz.get_text_length(BRAND,'hebo',fs);w=int(tw/sx)+8;h=int(fs*1.6/sy)
+        n=1 if pg.rect.height<500 else (2 if pg.rect.height<=900 else 3)
+        spots=_blank_rects(ink,w,h,n)
+        for x,y in spots:
+            X=x*sx+4;Y=y*sy+fs*1.15
+            pg.insert_text((X,Y),BRAND,fontname='hebo',fontsize=fs,color=(0.12,0.12,0.12))
+        done.append((i,len(spots)))
+    return done
+def brand_image(im,n=None,color=None):
+    """PIL image -> adds QuickSarkari.Com text in blank space; n stamps (default by height)."""
+    from PIL import ImageDraw,ImageFont,ImageFilter
+    W,H=im.size;g=np.asarray(im.convert('L'))
+    rows=(g<140).sum(1)>max(2,W*0.004);runs=[];c=0
+    for r in rows:
+        if r: c+=1
+        elif c: runs.append(c);c=0
+    lh=float(np.median([x for x in runs if x>=6])) if any(x>=6 for x in runs) else W*0.02
+    fs=max(14,min(48,int(lh*0.85)))
+    f=ImageFont.truetype(FONT_B,fs);bb=f.getbbox(BRAND);tw,th=bb[2]-bb[0],bb[3]-bb[1]
+    ink=np.asarray(Image.fromarray(((g<215)*255).astype('uint8')).filter(ImageFilter.MaxFilter(9)))>0
+    n=n or max(1,min(4,round(H/650)))
+    spots=_blank_rects(ink,tw+16,th+14,n)
+    if color is None:
+        d=g<120;color=tuple(int(v) for v in np.asarray(im.convert('RGB'))[d].mean(0)) if d.any() else (30,30,30)
+    dr=ImageDraw.Draw(im)
+    for x,y in spots: dr.text((x+8-bb[0],y+7-bb[1]),BRAND,font=f,fill=color)
+    return spots
