@@ -1752,6 +1752,10 @@
   [
    22792,
    "RUHS MO postponed (notification date corrected 14.09 -> 13.08.2026; no new date on RUHS yet)"
+  ],
+  [
+   23373,
+   "CTET Dec 2026 admit card (re-opened window 25.08-01.09 + second correction 07-10.09 added, fee from bulletin, answer key post linked at top)"
   ]
  ],
  "skipped": [
@@ -1997,6 +2001,7 @@
    24831,
    "UPESSC homepage"
   ],
-  22792
+  22792,
+  23373
  ]
 }
