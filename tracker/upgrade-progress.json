@@ -1660,6 +1660,10 @@
   [
    21878,
    "IBPS Clerk CSA-XVI prelims admit card (vacancy 14353, prelims result + mains admit card linked)"
+  ],
+  [
+   740,
+   "HSSC CET Group D exam date \u2014 CORRECTED: apply dates to notification (03.07 / fee 06.07 / edit 07-09.07); removed unverified 8000 posts and Rs.500/250 fee (fee per CET policy); exam pattern from advt"
   ]
  ],
  "skipped": [
@@ -1706,7 +1710,8 @@
  ],
  "decisions": [
   "About 50 old 2025 admit-card posts (e.g. 437 and 722 IOB LBO 2025 duplicates) are thin and their official links are dead (iob.in 404). Update, merge or leave? Not rebuilt.",
-  "BPSC 72nd: three overlapping posts (15497 notification, 21473 postponed, 36121 exam date). Both older posts updated with the new date 17.01.2027; modified dates kept. Bump or merge?"
+  "BPSC 72nd: three overlapping posts (15497 notification, 21473 postponed, 36121 exam date). Both older posts updated with the new date 17.01.2027; modified dates kept. Bump or merge?",
+  "HSSC CET Group D (740): post earlier showed last date 05.07 / correction 11.07 and 8000 posts; the notification says 03.07 / 07-09.07 and posts to be published separately. I used the notification. If HSSC extended the dates, please share the notice."
  ],
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ... | Latest Jobs queue finished; now Admit Card (cat 4) modified_before 2026-12-20, modified desc, skipping posts already with Hindi + FAQs",
@@ -1873,6 +1878,10 @@
   [
    39163,
    "JKSSB homepage"
+  ],
+  [
+   740,
+   "HSSC homepage"
   ]
  ]
 }
