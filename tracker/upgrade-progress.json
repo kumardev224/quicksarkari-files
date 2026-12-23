@@ -216,6 +216,14 @@
   [
    39172,
    "UNDP CPPGG Uttarakhand"
+  ],
+  [
+   36824,
+   "BPSC Document Examiner (category from Hindi PDF)"
+  ],
+  [
+   38987,
+   "Bank of Maharashtra GO (facts reused, sums checked)"
   ]
  ],
  "skipped": [
@@ -249,7 +257,8 @@
   "Small official PDFs: pad the JS return with x.repeat(200000) so it is auto-saved to a file instead of printed",
   "Lint: Post Name cell containing \"Pay\" flagged as extras -> use head Post for that table",
   "Device bridge truncates tool results ~262k chars: fetch big PDFs into window var, then pull 240k slices per call",
-  "Never add qualification/address details not read in the PDF (caught: Maha Metro diploma claim, NIOT address)"
+  "Never add qualification/address details not read in the PDF (caught: Maha Metro diploma claim, NIOT address)",
+  "Remaining queue = window._Q minus done (window._R in seed). Helpers: _conv(raw) parses old post into tables/paras; _show() prints them"
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt"
