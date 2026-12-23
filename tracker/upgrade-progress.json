@@ -184,19 +184,35 @@
   [
    39307,
    "Maha Metro Pune (41 posts, category UR28 OBC6 SC3 ST2 EWS2)"
+  ],
+  [
+   39242,
+   "UPSC CBI DSP LDCE 2027"
+  ],
+  [
+   39222,
+   "IREDA Apprentice"
   ]
  ],
- "skipped": [],
+ "skipped": [
+  [
+   21169,
+   "UPSSSC OTR info post - not a recruitment, format not applicable"
+  ],
+  [
+   35884,
+   "UKSSSC Constable - already rich with FAQs, left"
+  ],
+  [
+   17433,
+   "HKRN vacancy listing post - non-standard, left"
+  ]
+ ],
  "decisions": [],
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ...",
  "next": [
-  21169,
-  39242,
-  35884,
-  39222,
   39219,
-  17433,
   39191,
   39189,
   39174,
