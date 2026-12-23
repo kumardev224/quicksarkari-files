@@ -1,6 +1,25 @@
 {
  "note": "QS Format upgrade queue (night work from 23.12.2026). Order: Latest Jobs not modified since 20.12, newest first; then Admit Card, Answer Key, Result, Admission, Syllabus, Calendar.",
- "done": [],
+ "done": [
+  [
+   39812,
+   "508 ABW Apprentice"
+  ],
+  [
+   39800,
+   "HP Forest Guard (title shortened)"
+  ],
+  [
+   38455,
+   "RRC SECR Sports Quota"
+  ],
+  [
+   38461,
+   "ECIL Manager (title shortened)"
+  ]
+ ],
  "skipped": [],
- "decisions": []
+ "decisions": [],
+ "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
+ "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ..."
 }
