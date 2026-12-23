@@ -98,6 +98,13 @@
       // 20 Dec 2026 (QS Format update): exam city intimation / city slip updates also go in Admit Card (4), Admit Card primary
       if (/exam city|city (intimation|slip)/i.test(title || '') && (!o.cats.includes(4) || o.primary !== 4)) E.push('Exam city / city slip update: add Admit Card (4) and make it the Rank Math primary so it shows on the home page.');
     }
+    // user rule 23.12.2026: Official Website / Apply rows must open the org's vacancy / recruitment / result page, not the bare homepage
+    (c.match(/<tr><td>[\s\S]*?<\/td><td>[\s\S]*?<\/td><\/tr>/g) || []).forEach(row => {
+      const lab = (row.match(/<tr><td>([\s\S]*?)<\/td>/) || [])[1].replace(/<[^>]+>/g, '').trim();
+      const h = (row.match(/href="(https?:\/\/[^"]+)"/) || [])[1];
+      if (h && /Official Website|Apply Online|Apply Link/i.test(lab) && /^https?:\/\/[^\/]+\/?$/.test(h) && !(o.rootOk || []).some(d => h.includes(d)))
+        E.push('"' + lab + '" links to the bare homepage ' + h + ' — use the vacancy / recruitment / result page (or pass rootOk:["domain"] if the homepage IS the portal).');
+    });
     return E;
   };
 
