@@ -1080,6 +1080,10 @@
   [
    37408,
    "HSACS Karnal LT 1 (closed; notice lacks qualification)"
+  ],
+  [
+   37361,
+   "HHRC Assistant 2 (closed)"
   ]
  ],
  "skipped": [
@@ -1127,7 +1131,8 @@
   "Scanned PDFs with DCT images: in tab-4 find /DCTDecode streams, downscale page JPEG via canvas (window._pg(k)) and return one ~200k slice per page; decode with python3 /tmp/bp/img.py PREFIX",
   "PDF viewer in built-in browser: navigate to PDF URL fresh, then one scroll of 10 ticks + screenshot works; hash #page changes do not reload.",
   "Never add notes not read in the source (removed an unverified apprentice-eligibility note on 37876 in a second save).",
-  "Never _pp the next post before a STOP title retry is saved; re-load with keep=_s then _go."
+  "Never _pp the next post before a STOP title retry is saved; re-load with keep=_s then _go.",
+  "Always read the _go result before committing; a STOP is not a save (HSACS 37408 needed a retry)."
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt"
