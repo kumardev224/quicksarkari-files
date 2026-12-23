@@ -1260,6 +1260,10 @@
   [
    36725,
    "BEL Panchkula TE 49 (closed; no new notice on BEL page)"
+  ],
+  [
+   36652,
+   "APS Kota adhoc teachers (closed; second save replaced guessed pay text with Not mentioned)"
   ]
  ],
  "skipped": [
@@ -1309,7 +1313,8 @@
   "Never add notes not read in the source (removed an unverified apprentice-eligibility note on 37876 in a second save).",
   "Never _pp the next post before a STOP title retry is saved; re-load with keep=_s then _go.",
   "Always read the _go result before committing; a STOP is not a save (HSACS 37408 needed a retry).",
-  "Extra tables whose 2nd column is text fail the vacancy lint; merge pay/group into the qualification cell instead."
+  "Extra tables whose 2nd column is text fail the vacancy lint; merge pay/group into the qualification cell instead.",
+  "If pay/other field is not in the source, write Not mentioned in the advertisement in the first save - never as per X rules."
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt"
