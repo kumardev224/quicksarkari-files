@@ -352,6 +352,10 @@
   [
    38600,
    "Haldia Dock MD (circular branded, org 1307)"
+  ],
+  [
+   38597,
+   "SVPNPA Addl SP (notice fetched, org 1308)"
   ]
  ],
  "skipped": [
@@ -386,7 +390,8 @@
   "Lint: Post Name cell containing \"Pay\" flagged as extras -> use head Post for that table",
   "Device bridge truncates tool results ~262k chars: fetch big PDFs into window var, then pull 240k slices per call",
   "Never add qualification/address details not read in the PDF (caught: Maha Metro diploma claim, NIOT address)",
-  "Remaining queue = window._Q minus done (window._R in seed). Helpers: _conv(raw) parses old post into tables/paras; _show() prints them"
+  "Remaining queue = window._Q minus done (window._R in seed). Helpers: _conv(raw) parses old post into tables/paras; _show() prints them",
+  "Big official PDFs: tab-4 btoa into window._b64, pull 240k slices with unique prefix (C0_, D1_, E2_...), assemble with python3 /tmp/bp/asm.py PREFIX N TOTAL out.pdf"
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt"
