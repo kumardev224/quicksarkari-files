@@ -140,6 +140,14 @@
   [
    39356,
    "MDL Apprentice"
+  ],
+  [
+   39342,
+   "Air Force School Jaisalmer (ad 3 PRT+1 NTT vs website 2+2 - noted in post; tell user)"
+  ],
+  [
+   39339,
+   "IOCL Haldia Apprentice"
   ]
  ],
  "skipped": [],
@@ -147,8 +155,6 @@
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ...",
  "next": [
-  39342,
-  39339,
   39305,
   39329,
   39327,
