@@ -1548,6 +1548,10 @@
   [
    39805,
    "SIDBI Grade A B admit card"
+  ],
+  [
+   15389,
+   "RRB NTPC UG CBT-2 admit card (exam held, result + answer key linked)"
   ]
  ],
  "skipped": [
@@ -1570,9 +1574,15 @@
   [
    30656,
    "Haryana Rozgar Mela Dec 2026: bilingual job-fair schedule post, already full; recruitment template does not fit"
+  ],
+  [
+   39803,
+   "JMI LDC typing test: recent detailed stage post; original LDC advertisement data (vacancy, age) not available to rebuild"
   ]
  ],
- "decisions": [],
+ "decisions": [
+  "About 50 old 2025 admit-card posts (e.g. 437 and 722 IOB LBO 2025 duplicates) are thin and their official links are dead (iob.in 404). Update, merge or leave? Not rebuilt."
+ ],
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ... | Latest Jobs queue finished; now Admit Card (cat 4) modified_before 2026-12-20, modified desc, skipping posts already with Hindi + FAQs",
  "next": [
