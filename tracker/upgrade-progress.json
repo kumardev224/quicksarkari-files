@@ -164,6 +164,14 @@
   [
    39322,
    "CUH MMTTC Computer Assistant"
+  ],
+  [
+   39310,
+   "NHAI CGM (detailed advt branded .org 1304)"
+  ],
+  [
+   39311,
+   "NIOT (advt 07 branded .org 1305; interview schedule added)"
   ]
  ],
  "skipped": [],
@@ -171,8 +179,6 @@
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ...",
  "next": [
-  39310,
-  39311,
   39308,
   39306,
   39307,
@@ -198,7 +204,8 @@
   "QS.lint: Important Links must start with notice/notification, not Apply; corrigendum date rows are not allowed in Important Dates",
   "Closed application + exam / physical test date announced -> move to Admit Card (cat 4, primary 4); changing categories bumps modified -> restore with QS.setmod (now inside _go when o.cats is given)",
   "Small official PDFs: pad the JS return with x.repeat(200000) so it is auto-saved to a file instead of printed",
-  "Lint: Post Name cell containing \"Pay\" flagged as extras -> use head Post for that table"
+  "Lint: Post Name cell containing \"Pay\" flagged as extras -> use head Post for that table",
+  "Device bridge truncates tool results ~262k chars: fetch big PDFs into window var, then pull 240k slices per call"
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt"
