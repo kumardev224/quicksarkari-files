@@ -1304,6 +1304,10 @@
   [
    35773,
    "Coconut Development Board 35 (closed 21.12, confirmed on CDB vacancy page)"
+  ],
+  [
+   34471,
+   "BOB WMS 837 (closed; post-wise age + mandatory vs preferred certifications from PDF; second save to correct certification wording)"
   ]
  ],
  "skipped": [
@@ -1354,7 +1358,8 @@
   "Never _pp the next post before a STOP title retry is saved; re-load with keep=_s then _go.",
   "Always read the _go result before committing; a STOP is not a save (HSACS 37408 needed a retry).",
   "Extra tables whose 2nd column is text fail the vacancy lint; merge pay/group into the qualification cell instead.",
-  "If pay/other field is not in the source, write Not mentioned in the advertisement in the first save - never as per X rules."
+  "If pay/other field is not in the source, write Not mentioned in the advertisement in the first save - never as per X rules.",
+  "Read the PDF eligibility table BEFORE writing qualification cells; do not expand short old text with guessed requirements."
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt"
