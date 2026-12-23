@@ -132,6 +132,14 @@
   [
    38452,
    "Indian Navy 10+2 BTech July 2027"
+  ],
+  [
+   36592,
+   "NMDC Kirandul Apprentice (still postponed)"
+  ],
+  [
+   39356,
+   "MDL Apprentice"
   ]
  ],
  "skipped": [],
@@ -139,10 +147,6 @@
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ...",
  "next": [
-  36592,
-  39362,
-  39360,
-  39356,
   39342,
   39339,
   39305,
@@ -180,5 +184,15 @@
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt"
+ ],
+ "deferred": [
+  [
+   39362,
+   "NMDC Maintenance Assistant - detailed notice due 24.12, update then"
+  ],
+  [
+   39360,
+   "NMDC JE - detailed notice due 24.12, update then"
+  ]
  ]
 }
