@@ -1404,6 +1404,10 @@
   [
    36003,
    "DM North West Delhi OSC 9 (closed; second save removed guessed contract nature)"
+  ],
+  [
+   35824,
+   "NLC Advt 11/2026 145 (closed; experience for Manager Scientific/Dy Mgr HR from PDF; website -> NLC current openings page)"
   ]
  ],
  "skipped": [
@@ -1457,7 +1461,8 @@
   "If pay/other field is not in the source, write Not mentioned in the advertisement in the first save - never as per X rules.",
   "Read the PDF eligibility table BEFORE writing qualification cells; do not expand short old text with guessed requirements.",
   "Job location: read it from the PDF (posting clause) before the first save; never write a generic guess.",
-  "mode/modeTxt (regular/contract) must come from the source; if not stated use direct recruitment or Not mentioned."
+  "mode/modeTxt (regular/contract) must come from the source; if not stated use direct recruitment or Not mentioned.",
+  "Official Website row: always look for the careers / recruitment page before using rootOk (user objected on NLC)."
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt"
@@ -1498,6 +1503,68 @@
   [
    37168,
    "Safdarjung JR Non-PG 428: MISSED UPDATES - notices 16.12 / 17.12 / 19.12 / 21.12.2026 (provisional + final merit list, corrigendum, extension) at vmmc-sjh.mohfw.gov.in/notice-dated-21122026-19122026-17122026-16122026-30112026-extension-final-provisional-merit-list ; needs result/merit-list update + category move"
+  ]
+ ],
+ "followup_rootOk": [
+  [
+   36612,
+   "OSSC"
+  ],
+  [
+   36381,
+   "ICFRE IWST"
+  ],
+  [
+   36302,
+   "RRC NER"
+  ],
+  [
+   36319,
+   "IIIT Pune"
+  ],
+  [
+   36247,
+   "HVPNL"
+  ],
+  [
+   25034,
+   "HPSC"
+  ],
+  [
+   36391,
+   "IAF"
+  ],
+  [
+   36315,
+   "CRA College"
+  ],
+  [
+   36644,
+   "LN Hindu"
+  ],
+  [
+   36652,
+   "APS Kota"
+  ],
+  [
+   35781,
+   "NCPUL"
+  ],
+  [
+   36164,
+   "NHM MP"
+  ],
+  [
+   36233,
+   "HPPWD"
+  ],
+  [
+   35107,
+   "APPSC"
+  ],
+  [
+   36574,
+   "NTA"
   ]
  ]
 }
