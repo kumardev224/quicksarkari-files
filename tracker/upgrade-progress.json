@@ -1719,7 +1719,7 @@
   ],
   [
    21554,
-   "GATE 2027 schedule (fee from brochure; NOTE: brochure v1.0 shows registration 14.08 \u2013 21.09 / 30.09.2026 but post had 02.09 \u2013 05.10 / 12.10 \u2014 kept post dates, needs check)"
+   "GATE 2027 schedule (dates verified on gate2027.iitm.ac.in; fee from brochure)"
   ]
  ],
  "skipped": [
@@ -1776,8 +1776,7 @@
   "About 50 old 2025 admit-card posts (e.g. 437 and 722 IOB LBO 2025 duplicates) are thin and their official links are dead (iob.in 404). Update, merge or leave? Not rebuilt.",
   "BPSC 72nd: three overlapping posts (15497 notification, 21473 postponed, 36121 exam date). Both older posts updated with the new date 17.01.2027; modified dates kept. Bump or merge?",
   "HSSC CET Group D (740): post earlier showed last date 05.07 / correction 11.07 and 8000 posts; the notification says 03.07 / 07-09.07 and posts to be published separately. I used the notification. If HSSC extended the dates, please share the notice.",
-  "RPSC APO (17871): mains admit card is due on 24.12.2026 \u2014 the admit card row currently points to rpsc.rajasthan.gov.in; please add the direct link when it is released (new stage update).",
-  "GATE 2027 (21554): the brochure (v1.0, 20.07.2026) shows registration 14.08 \u2013 21.09.2026 (late fee till 30.09), but the post shows 02.09 \u2013 05.10.2026 (late fee 12.10). I kept the post dates assuming a later revision; please confirm."
+  "RPSC APO (17871): mains admit card is due on 24.12.2026 \u2014 the admit card row currently points to rpsc.rajasthan.gov.in; please add the direct link when it is released (new stage update)."
  ],
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ... | Latest Jobs queue finished; now Admit Card (cat 4) modified_before 2026-12-20, modified desc, skipping posts already with Hindi + FAQs",
