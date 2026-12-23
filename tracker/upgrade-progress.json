@@ -84,6 +84,14 @@
   [
    36091,
    "Gujarat Police 13152 (category table from 4 Gujarati notifications; title updated: form closed)"
+  ],
+  [
+   39283,
+   "Special HTET 2027 (title updated: form closed; moved to Admit Card)"
+  ],
+  [
+   36091,
+   "(also moved to Admit Card cat 4 primary 4)"
   ]
  ],
  "skipped": [],
@@ -91,7 +99,6 @@
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ...",
  "next": [
-  39283,
   39631,
   39627,
   39623,
@@ -136,7 +143,9 @@
   "store spec in window._s before lint so fixes do not need resending",
   "title > 100 chars: pass shortened title; _go saves title then restores modified via QS.setmod",
   "QS.lint treats column 2 of a table whose first header is \"Post Name\" as Vacancy (number only) \u2014 use header \"Post\" for pay/info tables",
-  "QS.lint: Important Links must start with notice/notification, not Apply; corrigendum date rows are not allowed in Important Dates"
+  "QS.lint: Important Links must start with notice/notification, not Apply; corrigendum date rows are not allowed in Important Dates",
+  "Closed application + exam / physical test date announced -> move to Admit Card (cat 4, primary 4); changing categories bumps modified -> restore with QS.setmod (now inside _go when o.cats is given)",
+  "Small official PDFs: pad the JS return with x.repeat(200000) so it is auto-saved to a file instead of printed"
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt"
