@@ -32,6 +32,18 @@
   [
    39758,
    "MAMC Agroha (title shortened)"
+  ],
+  [
+   39746,
+   "Pushpa Gujral Science City"
+  ],
+  [
+   39740,
+   "NIA Public Prosecutor"
+  ],
+  [
+   39743,
+   "GCG Ludhiana walk-in"
   ]
  ],
  "skipped": [],
@@ -39,9 +51,6 @@
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ...",
  "next": [
-  39746,
-  39740,
-  39743,
   39737,
   39735,
   38279,
@@ -95,6 +104,7 @@
  "lessons": [
   "verify every new official URL opens (rcfltd /hr/recruitment was 404)",
   "store spec in window._s before lint so fixes do not need resending",
-  "title > 100 chars: pass shortened title; _go saves title then restores modified via QS.setmod"
+  "title > 100 chars: pass shortened title; _go saves title then restores modified via QS.setmod",
+  "QS.lint treats column 2 of a table whose first header is \"Post Name\" as Vacancy (number only) \u2014 use header \"Post\" for pay/info tables"
  ]
 }
