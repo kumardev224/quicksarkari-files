@@ -160,15 +160,24 @@
     return { id, tags: r[id] || r };
   };
 
-  QS.parasSlugs = ['hssc','allahabad-high-court','bhel','bsf-constable-tradesman','cat','cisf','computer','concor','ctet','dsssb','gims-greater-noida','hartron-deo','haryana-gk','htet','isro','mp-high-court-assistant-grade-iii','ncl','ncrtc','punjab-haryana-high-court-clerk','rrb-ntpc-graduate','rrb-ntpc-undergraduate','rrb-station-master', 'rrb-group-d','rpsc-ras','rrb-je','rrb-paramedical','rrb-technician','rssb','skau-kurukshetra','ssc-chsl','ssc-cpo','ssc-je','supreme-court-of-india','typing-test','up-police','upessc-prt','uppsc-pcs','upsssc'];
+  // Paras exam pages (from parasmocktest.com/exams, 23.12.2026) → label used in the Telegram line "✅ <Exam> Mock Tests 👇"
+  QS.parasNames = {'hssc':'HSSC','allahabad-high-court':'Allahabad High Court','bhel':'BHEL','bsf-constable-tradesman':'BSF Constable Tradesman','cat':'CAT','cisf':'CISF','computer':'Computer','concor':'CONCOR','ctet':'CTET','current-affairs':'Current Affairs','dsssb':'DSSSB','gims-greater-noida':'GIMS Greater Noida','hartron-deo':'HARTRON DEO','haryana-gk':'Haryana GK','htet':'HTET','indian-coast-guard-cgept':'Indian Coast Guard','isro':'ISRO','krcl':'KRCL','mp-high-court-assistant-grade-iii':'MP High Court Assistant','ncl':'NCL','ncrtc':'NCRTC','punjab-haryana-high-court-clerk':'Punjab & Haryana High Court Clerk','rrb-ntpc-graduate':'RRB NTPC Graduate','rrb-ntpc-undergraduate':'RRB NTPC Undergraduate','rrb-station-master':'RRB Station Master','rrb-group-d':'RRB Group D','rpsc-ras':'RPSC RAS','rrb-je':'RRB JE','rrb-paramedical':'RRB Paramedical','rrb-technician':'RRB Technician','rssb':'RSSB','skau-kurukshetra':'SKAU Kurukshetra','ssc-chsl':'SSC CHSL','ssc-cpo':'SSC CPO','ssc-gd':'SSC GD','ssc-je':'SSC JE','ssc-mts':'SSC MTS','supreme-court-of-india':'Supreme Court','typing-test':'Typing','up-police':'UP Police','upessc-prt':'UPESSC PRT','uppsc-pcs':'UPPSC PCS','upsc-epfo':'UPSC EPFO','upsssc':'UPSSSC'};
+  // subject-only pages are never auto-matched from a post
+  QS.parasSlugs = Object.keys(QS.parasNames).filter(s => !['computer','current-affairs','haryana-gk','typing-test'].includes(s));
   QS.paras = function (kw) {
-    const k = kw.toLowerCase().replace(/[^a-z0-9 ]/g, ' ');
-    // aliases: exams whose post keyword doesn't contain every word of the paras slug
-    const alias = [[/\bsssc\b|(punjab|haryana).{0,40}(district|subordinate) court.{0,20}clerk|(district|subordinate) court.{0,40}(punjab|haryana)/, 'punjab-haryana-high-court-clerk']];
+    const k = ' ' + kw.toLowerCase().replace(/https?:\/\/quicksarkari\.com\//g, ' ').replace(/[^a-z0-9]+/g, ' ') + ' ';
+    const alias = [[/ sssc |(punjab|haryana).{0,40}(district|subordinate) court.{0,20}clerk|(district|subordinate) court.{0,40}(punjab|haryana)/, 'punjab-haryana-high-court-clerk'],
+      [/ supreme court /, 'supreme-court-of-india'], [/ coast guard .{0,30}(navik|yantrik|cgept)| cgept /, 'indian-coast-guard-cgept'],
+      [/ epfo /, 'upsc-epfo'], [/ konkan railway | krcl /, 'krcl'], [/ ssc .{0,20}(multi tasking|havaldar)/, 'ssc-mts'], [/ ssc .{0,20}general duty | ssc gd /, 'ssc-gd']];
     for (const [rx, sl] of alias) if (rx.test(k)) return 'https://parasmocktest.com/exams/' + sl;
-    const hit = QS.parasSlugs.filter(s => s.split('-').every(w => k.includes(w)));
+    // whole-word match: every word of the slug must appear as a word ("cat" must not match "certificate")
+    const hit = QS.parasSlugs.filter(s => s.split('-').every(w => k.includes(' ' + w + ' ')));
     hit.sort((a, b) => b.length - a.length);
     return hit.length ? 'https://parasmocktest.com/exams/' + hit[0] : 'https://parasmocktest.com/';
+  };
+  QS.parasLabel = function (url) {
+    const m = /\/exams\/([a-z0-9-]+)/.exec(url || '');
+    return m && QS.parasNames[m[1]] ? QS.parasNames[m[1]] + ' Mock Tests' : 'All Exams Mock Tests';
   };
 
   // Find existing posts by TITLE (WP search ranks content matches first — always use this before writing a new post)
@@ -201,13 +210,20 @@
     if (/utm_/i.test(text)) E.push('No UTM tags.');
     if (/✅ Free Mock Tests 👇/.test(text)) E.push('Use "✅ All Exams Mock Tests 👇" instead of "Free Mock Tests" (user rule 19 Dec).');
     if (!text.split('\n').some(l => /^✅ .*Mock Tests 👇$/.test(l))) E.push('Paras line must read "✅ <Exam> Mock Tests 👇" or "✅ All Exams Mock Tests 👇" (19 Dec user rule).');
+    // user rule 23.12.2026: never forget the matching exam page; label must match the link
+    const pu = (text.match(/🔗 (https:\/\/parasmocktest\.com\/\S*)/) || [])[1] || '';
+    const want = QS.paras(text.split('\n')[0] + ' ' + ((text.match(/🔗 (https:\/\/quicksarkari\.com\/\S*)/) || [])[1] || ''));
+    if (/\/exams\//.test(want) && !/\/exams\//.test(pu) && !(opts && opts.noExam)) E.push('This exam has a Paras page (' + want + ') — use it instead of the root link (or pass {noExam:true} if it is really a different exam).');
+    if (pu && !text.includes('✅ ' + QS.parasLabel(pu) + ' 👇')) E.push('Paras label must match the link: "✅ ' + QS.parasLabel(pu) + ' 👇".');
     const L = text.split('\n');
     if (!(L[1] === '' && /^🔗 https:\/\//.test(L[2] || ''))) E.push('Fixed layout: line 1 teaser, line 2 EMPTY, line 3 "🔗 <post link>", then empty line, "✅ <Exam> Mock Tests 👇", "🔗 <paras link>". Use QS.tgMsg().');
     return E;
   };
   // Fixed alert layout (user rule 17 Dec): teaser, blank line, post link, blank line, paras label, paras link.
+  // Paras link + label are found automatically from the teaser + post URL when not given (user rule 23.12.2026).
   QS.tgMsg = function (teaser, postUrl, parasLabel, parasUrl) {
-    return teaser + '\n\n🔗 ' + postUrl + '\n\n✅ ' + (parasLabel || 'All Exams Mock Tests') + ' 👇\n🔗 ' + (parasUrl || 'https://parasmocktest.com/');
+    const pu = parasUrl || QS.paras(teaser + ' ' + postUrl);
+    return teaser + '\n\n🔗 ' + postUrl + '\n\n✅ ' + (parasLabel || QS.parasLabel(pu)) + ' 👇\n🔗 ' + pu;
   };
   QS.tg = async function (text, opts) {
     const E = QS.tgCheck(text, opts);
