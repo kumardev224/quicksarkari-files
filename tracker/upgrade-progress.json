@@ -1316,6 +1316,10 @@
   [
    36536,
    "MPRDC 36: MISSED UPDATE ADDED - apply 04.12.2026 to 03.01.2027 (letter 02.12), rulebooks read: eligibility, age, fee Rs 250, GATE card by 11.01.2027. Modified date kept - flag"
+  ],
+  [
+   36488,
+   "BPCL PwBD 49: MISSED STAGE ADDED - CBT 19.12.2026 confirmed, call letter 08.12 linked, CBT held. FLAG: should be Admit Card category (left for user)"
   ]
  ],
  "skipped": [
