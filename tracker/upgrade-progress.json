@@ -360,6 +360,10 @@
   [
    38594,
    "CFQCTI Technical Assistant (circular, org 1309)"
+  ],
+  [
+   38591,
+   "AFT Guwahati JAO+Asst (circular dated 16.11 not 19.12; org 1310)"
   ]
  ],
  "skipped": [
@@ -395,7 +399,8 @@
   "Device bridge truncates tool results ~262k chars: fetch big PDFs into window var, then pull 240k slices per call",
   "Never add qualification/address details not read in the PDF (caught: Maha Metro diploma claim, NIOT address)",
   "Remaining queue = window._Q minus done (window._R in seed). Helpers: _conv(raw) parses old post into tables/paras; _show() prints them",
-  "Big official PDFs: tab-4 btoa into window._b64, pull 240k slices with unique prefix (C0_, D1_, E2_...), assemble with python3 /tmp/bp/asm.py PREFIX N TOTAL out.pdf"
+  "Big official PDFs: tab-4 btoa into window._b64, pull 240k slices with unique prefix (C0_, D1_, E2_...), assemble with python3 /tmp/bp/asm.py PREFIX N TOTAL out.pdf",
+  "Scanned PDFs with DCT images: in tab-4 find /DCTDecode streams, downscale page JPEG via canvas (window._pg(k)) and return one ~200k slice per page; decode with python3 /tmp/bp/img.py PREFIX"
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt"
