@@ -536,6 +536,10 @@
   [
    38458,
    "OF Badmal 74 (DBW age removed, unverified)"
+  ],
+  [
+   38410,
+   "RLBCAU Jhansi 82 (category table added)"
   ]
  ],
  "skipped": [
@@ -550,6 +554,10 @@
   [
    17433,
    "HKRN vacancy listing post - non-standard, left"
+  ],
+  [
+   24153,
+   "TCS NQT Dec 2026 \u2013 private exam, cycle over; needs next-cycle update (decision for user)"
   ]
  ],
  "decisions": [],
