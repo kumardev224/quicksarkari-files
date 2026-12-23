@@ -1748,6 +1748,10 @@
   [
    14823,
    "DSSSB Warder 15/25 PET admit card (long jump corrected 12->13 ft, PET end 03.10 not 13.10, admit card 04.09; category numbers removed)"
+  ],
+  [
+   22792,
+   "RUHS MO postponed (notification date corrected 14.09 -> 13.08.2026; no new date on RUHS yet)"
   ]
  ],
  "skipped": [
@@ -1992,6 +1996,7 @@
   [
    24831,
    "UPESSC homepage"
-  ]
+  ],
+  22792
  ]
 }
