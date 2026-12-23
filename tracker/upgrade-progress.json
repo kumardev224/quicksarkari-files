@@ -16,10 +16,82 @@
   [
    38461,
    "ECIL Manager (title shortened)"
+  ],
+  [
+   39777,
+   "Bihar State Co-op Bank (title shortened)"
+  ],
+  [
+   36836,
+   "RCF Technician (closed, title updated; official link fixed to /hrrecruitment/recruitment-1)"
+  ],
+  [
+   38995,
+   "RCF Nurse/X-Ray/Boiler (title shortened)"
   ]
  ],
  "skipped": [],
  "decisions": [],
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
- "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ..."
+ "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ...",
+ "next": [
+  39758,
+  39746,
+  39740,
+  39743,
+  39737,
+  39735,
+  38279,
+  39732,
+  37482,
+  39692,
+  39501,
+  39706,
+  39699,
+  36091,
+  39283,
+  39631,
+  39627,
+  39623,
+  8455,
+  39513,
+  39509,
+  39504,
+  39394,
+  39381,
+  38452,
+  36592,
+  39362,
+  39360,
+  39356,
+  39342,
+  39339,
+  39305,
+  39329,
+  39327,
+  39322,
+  39310,
+  39311,
+  39308,
+  39306,
+  39307,
+  21169,
+  39242,
+  35884,
+  39222,
+  39219,
+  17433,
+  39191,
+  39189,
+  39174,
+  39170,
+  39176,
+  39172,
+  17588
+ ],
+ "lessons": [
+  "verify every new official URL opens (rcfltd /hr/recruitment was 404)",
+  "store spec in window._s before lint so fixes do not need resending",
+  "title > 100 chars: pass shortened title; _go saves title then restores modified via QS.setmod"
+ ]
 }
