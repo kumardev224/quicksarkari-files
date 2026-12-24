@@ -1812,6 +1812,10 @@
   [
    22017,
    "BPCL Non-Mgmt - MISSED stages added: skill test shortlist 01.10, call letter 09.10, skill test 15-16.10, PME shortlist by email 23.11, pay corrigendum 30.11 (modified date kept)"
+  ],
+  [
+   20674,
+   "JNVST 2027 admit card (single phase 28.11 confirmed in prospectus; result by March 2027 follow-up)"
   ]
  ],
  "skipped": [
@@ -2068,6 +2072,7 @@
   38157,
   22217,
   36225,
-  26019
+  26019,
+  20674
  ]
 }
