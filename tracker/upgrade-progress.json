@@ -1893,7 +1893,8 @@
   29229,
   35045,
   36734,
-  25101
+  25101,
+  13060
  ],
  "skipped": [
   [
@@ -2163,5 +2164,8 @@
   21618,
   25170,
   39224
+ ],
+ "pending_events": [
+  "29.12.2026 10:00: NPCIL MAPS Kalpakkam (post 40854) apply link on npcilcareers.co.in + detailed advt -> replace previous-notification fee/age/qualification, set Apply (Active), Telegram"
  ]
 }
