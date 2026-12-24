@@ -2109,7 +2109,10 @@
   17205,
   17077,
   16862,
-  16559
+  16559,
+  16365,
+  15820,
+  15711
  ],
  "skipped": [
   [
@@ -2243,7 +2246,8 @@
   "AFCAT 02/2026 (22688) deferred: official notification no longer on afcat.edcil.co.in",
   "39704 NTPC Grad final result says age 18-36 as on 01.01.2025; notification says 18-33 as on 01.01.2026 - fix on upgrade",
   "Never guess official URLs (upsc answer-key 404); verify in browser",
-  "RRB JE CEN 05/2025: notified 2569 (not 2570); corrigendum-1 raised it (sources say 2585/2588, unverified) - posts 5675, 24863, 525 say 2570"
+  "RRB JE CEN 05/2025: notified 2569 (not 2570); corrigendum-1 raised it (sources say 2585/2588, unverified) - posts 5675, 24863, 525 say 2570",
+  "16365 UP PGT: old post said objection till 18.05 12 PM; notice says 12 midnight (fixed). 15711 MBSI: objection till 12.05 3 PM, not 7-12 May range."
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt",
