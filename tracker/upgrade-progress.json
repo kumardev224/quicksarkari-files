@@ -1788,6 +1788,10 @@
   [
    32930,
    "P&H HC Chowkidar interview (fee 700/600, category 19/2/1 from advt; result due)"
+  ],
+  [
+   37225,
+   "HSSC TGT PE 12/2024 exam 30.01.2027 (fee, category-wise from advt; unverified HTET-exemption & 105-min claims removed)"
   ]
  ],
  "skipped": [
@@ -1893,7 +1897,8 @@
   "mode/modeTxt (regular/contract) must come from the source; if not stated use direct recruitment or Not mentioned.",
   "Official Website row: always look for the careers / recruitment page before using rootOk (user objected on NLC).",
   "Admit-card posts: no Available Soon link rows with # (drop the row or plain text)",
-  "In extra tables, do not fill columns with Not specified; choose headings that fit the data"
+  "In extra tables, do not fill columns with Not specified; choose headings that fit the data",
+  "Related Updates links: always take the URL from REST, never guess a slug (guessed hssc-steno-skill-test-date was wrong)"
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt"
