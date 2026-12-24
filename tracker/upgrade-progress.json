@@ -1939,7 +1939,10 @@
   25590,
   15182,
   21841,
-  9009
+  9009,
+  20443,
+  21846,
+  36385
  ],
  "skipped": [
   [
@@ -2062,7 +2065,8 @@
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt",
-  "24.12: SPMCIL 21841 total 24->23 (Safety corrigendum 07.09.2026); HSSC Advt 2/2026 9009 total 1353->1383 (Gas Room Operator 2->32); RSSB TA 15182 subject-wise table added"
+  "24.12: SPMCIL 21841 total 24->23 (Safety corrigendum 07.09.2026); HSSC Advt 2/2026 9009 total 1353->1383 (Gas Room Operator 2->32); RSSB TA 15182 subject-wise table added",
+  "24.12: CG Vyapam Lecturer 36385 moved to Answer Key stage (LSL26 model answers 08.12.2026 had been missed); SSB HC Min 20443 and CGSSB AT 21846 single category 4"
  ],
  "deferred": [
   [
