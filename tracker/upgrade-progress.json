@@ -2009,7 +2009,8 @@
   "Related Updates links: always take the URL from REST, never guess a slug (guessed hssc-steno-skill-test-date was wrong)",
   "Official Website link must be checked in the browser before saving if not already in the post",
   "24.12: _adm (old builder wrapper) DROPS pattern/patTitle/short/widget and re-prefixes intro/age -> 433 night posts got \"Age Limit: Age Limit:\" + double Age Calculator (auto-fixed 24.12 by _fixAge loop) and 441 have no Exam Pattern section. Use window._adm2 (keeps those fields) and pass plain intro/age.",
-  "_adm2 lint treats a title containing \"Answer Key\" as an answer-key post and ignores f.offline; for admit-card posts keep Answer Key out of the title. Never fall back to _go(window._s) - it drops pattern/tables."
+  "_adm2 lint treats a title containing \"Answer Key\" as an answer-key post and ignores f.offline; for admit-card posts keep Answer Key out of the title. Never fall back to _go(window._s) - it drops pattern/tables.",
+  "24.12 SCI 39694: user said not updated properly - I rebuilt from the old post text instead of the official notification (B.E. experience missing, OBC fee wrong, no exam pattern/qualifying marks/objection fee). ALWAYS open the official notification PDF for every rebuild, even small stage updates. QSB Last checked default date was hard-coded 23.12.2026 - fixed in qsbuild.js and in 31 posts."
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt"
