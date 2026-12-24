@@ -201,7 +201,7 @@
     [/ uppsc | ukpsc | bpsc | mppsc | cgpsc | hpsc | ppsc | jpsc | opsc | wbpsc | gpsc | mpsc | tnpsc | appsc | tspsc | kpsc | (upper|lower|combined state|state civil) .{0,10}(pcs|services) | pcs /, 'uppsc-pcs'],
     [/ up police | uppbpb | uttar pradesh police /, 'up-police'],
     [/ upsssc | up pet | uppet | lekhpal | uttar pradesh .{0,30}(subordinate|vdo|gram vikas)/, 'upsssc'],
-    [/ dsssb | delhi (govt|government|subordinate) | ndmc | mcd /, 'dsssb'],
+    [/ dsssb | dda | delhi development | delhi (govt|government|subordinate) | ndmc | mcd /, 'dsssb'],
     [/ hssc | haryana (cet|police|gram sachiv|patwari|clerk|staff)| hpsc | haryana .{0,30}(recruitment|bharti|vacancy) /, 'hssc'],
     [/ rrb ntpc .{0,20}(undergraduate|ug)| ntpc ug | ntpc undergraduate | cen 0?6 2024 /, 'rrb-ntpc-undergraduate'],
     [/ rrb ntpc | ntpc graduate | section controller | isolated categor/, 'rrb-ntpc-graduate'],
