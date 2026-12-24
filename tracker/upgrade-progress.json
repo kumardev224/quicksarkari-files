@@ -2093,7 +2093,8 @@
   "Non-recruitment posts (board date sheets): build with QSB.build using dummy fees/age/sel, then strip Application Fees, Age TXT and Selection sections and rename the Age heading; related is [url,text].",
   "24.12 Admit Card queue: 230 left after 39992 (filter cat 4 posts lacking Hindi+FAQ, minus tracker). Excluded CPRI 40022/24734.",
   "Recent posts (Dec 2026) already built from official PDFs and missing only Hindi+FAQ: build a dummy QSB spec with hiH/hi/other/related/faqs/source, slice the built HTML from the Hindi H2 onwards and append it to the existing content; lint, small save (did 39914).",
-  "24.12: Daily Updates Telegram summary must list each post's ACTUAL update of the day (read its Latest Update box), not the post title; skip posts whose update is older than today"
+  "24.12: Daily Updates Telegram summary must list each post's ACTUAL update of the day (read its Latest Update box), not the post title; skip posts whose update is older than today",
+  "Roll search box: put the JS mover (DOMContentLoaded, insert #qsnt before the Important Links h3) so it sits below the WhatsApp code-block, just above the Important Links table (user 24.12). Never use && in post scripts (wptexturize turns it into &#038;) \u2014 use nested ifs."
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt",
@@ -2147,6 +2148,10 @@
   {
    "id": 310,
    "why": "RRB Technician CEN 02/2025 notification not reachable (rrbbnc.gov.in reset/denied; rrbcdg/rrbchennai cert errors). Retry later or ask user for PDF. Result post 18029 exists (Gr-3 29.05.2026). Gr-III CBT 06-10.03.2026, Gr-I 13.03.2026."
+  },
+  {
+   "id": 6317,
+   "why": "BSNL SET answer key release date unknown and ibtexamination link now 404; notification facts gathered (120 posts T95/F25, fee 2500/1250, age 21-30, last date ext 30.04.2026, CBT 05.07.2026). Retry when answer key date / result known."
   }
  ],
  "followup_rootOk": [
