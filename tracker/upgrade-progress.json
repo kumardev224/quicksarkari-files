@@ -1954,7 +1954,8 @@
   23011,
   17393,
   19624,
-  18546
+  18546,
+  21964
  ],
  "skipped": [
   [
@@ -2034,7 +2035,8 @@
   "24.12.2026: UPSSSC 23.12 missed updates added \u2014 25637 Sports Directorate and 25634 Regional Youth Welfare Officer moved to Result (6), Mains shortlist + cut off, new result featured images; follow-up: Mains admit card for 17.01.2027.",
   "24.12: 441 upgraded posts have no Exam Pattern section (dropped by _adm) - ask user whether to re-add patterns from sources.",
   "24.12: Haryana Court Clerk 36C answer key objection (10.09.2026) has no answer-key post; big recruitment -> ask user about separate answer-key/result stage post",
-  "24.12: GIMS 18546 moved to Result (typing test shortlist 26.10.2026, old missed stage, modified kept, no Telegram)"
+  "24.12: GIMS 18546 moved to Result (typing test shortlist 26.10.2026, old missed stage, modified kept, no Telegram)",
+  "24.12: PSPCL JE Electrical CRA 316/26 result + document checking (and 2nd chance) out on pspcl.in, no result post on site (stages: 13398 notif, 21964 admit, 22327 key) - ask user about result post"
  ],
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ... | Latest Jobs queue finished; now Admit Card (cat 4) modified_before 2026-12-20, modified desc, skipping posts already with Hindi + FAQs",
