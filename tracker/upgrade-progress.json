@@ -1952,7 +1952,8 @@
   35063,
   21703,
   23011,
-  17393
+  17393,
+  19624
  ],
  "skipped": [
   [
@@ -2072,7 +2073,8 @@
   "24.12 SCI 39694: user said not updated properly - I rebuilt from the old post text instead of the official notification (B.E. experience missing, OBC fee wrong, no exam pattern/qualifying marks/objection fee). ALWAYS open the official notification PDF for every rebuild, even small stage updates. QSB Last checked default date was hard-coded 23.12.2026 - fixed in qsbuild.js and in 31 posts.",
   "Non-recruitment posts (board date sheets): build with QSB.build using dummy fees/age/sel, then strip Application Fees, Age TXT and Selection sections and rename the Age heading; related is [url,text].",
   "24.12 Admit Card queue: 230 left after 39992 (filter cat 4 posts lacking Hindi+FAQ, minus tracker). Excluded CPRI 40022/24734.",
-  "Recent posts (Dec 2026) already built from official PDFs and missing only Hindi+FAQ: build a dummy QSB spec with hiH/hi/other/related/faqs/source, slice the built HTML from the Hindi H2 onwards and append it to the existing content; lint, small save (did 39914)."
+  "Recent posts (Dec 2026) already built from official PDFs and missing only Hindi+FAQ: build a dummy QSB spec with hiH/hi/other/related/faqs/source, slice the built HTML from the Hindi H2 onwards and append it to the existing content; lint, small save (did 39914).",
+  "24.12: Daily Updates Telegram summary must list each post's ACTUAL update of the day (read its Latest Update box), not the post title; skip posts whose update is older than today"
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt",
