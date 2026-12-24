@@ -2019,6 +2019,18 @@
   [
    17780,
    "bsnl jto key (circle table)"
+  ],
+  [
+   16585,
+   "kvs nvs tier-2 final key (12 phases)"
+  ],
+  [
+   27529,
+   "up pet final key"
+  ],
+  [
+   22731,
+   "ugc net june 2026 key"
   ]
  ],
  "skipped": [
@@ -2147,7 +2159,9 @@
   "Roll search box: put the JS mover (DOMContentLoaded, insert #qsnt before the Important Links h3) so it sits below the WhatsApp code-block, just above the Important Links table (user 24.12). Never use && in post scripts (wptexturize turns it into &#038;) \u2014 use nested ifs.",
   "24.12: user asked for fewer chat notifications - each queue run must do several posts (20-30 min of work) before one short reply.",
   "24.12: keep any [sarkarijob_rank_calculator exam=...] shortcode block (inline rank calculator) when rebuilding \u2014 insert it right after the Important Links heading.",
-  "KVS site moved to kvs.gov.in; old kvsangathan.nic.in links redirect"
+  "KVS site moved to kvs.gov.in; old kvsangathan.nic.in links redirect",
+  "RPSC site returns HTTP 500 (24-25 Dec): defer RPSC posts 8376, 21949, 1421, 1417, 15913",
+  "Result post 23824 says UGC NET re-exam result 18.09; official press release is 17.09.2026 - fix when upgrading"
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt",
@@ -2213,7 +2227,11 @@
   {
    "id": 13674,
    "why": "13674 UPSC NDA (II) 2026 key: written result (Oct 2026) has no post on site \u2014 asked user whether to add result post; upgrade key post after."
-  }
+  },
+  8376,
+  21949,
+  1421,
+  1417
  ],
  "followup_rootOk": [
   [
