@@ -1842,7 +1842,12 @@
    "Rajasthan CET Grad exam date (fee 600/400, age 18-40, 12 posts from advt 09/2026 Kruti-font PDF; links to notification post)"
   ],
   25637,
-  25634
+  25634,
+  22737,
+  25024,
+  30664,
+  40220,
+  10624
  ],
  "skipped": [
   [
@@ -1919,7 +1924,8 @@
    23011,
    "Haryana Court Clerk 36C/SSSC/HR/2026 (1265 posts): answer key stage MISSED - objections on provisional key invited (notice 10.09.2026), cross-objections 11.11.2026-13.11.2026 (notice 796 dated 05.11.2026, sssc.gov.in/notice-board). Big recruitment -> needs a new Answer Key post; old admit-card post left unchanged until then."
   ],
-  "24.12.2026: UPSSSC 23.12 missed updates added — 25637 Sports Directorate and 25634 Regional Youth Welfare Officer moved to Result (6), Mains shortlist + cut off, new result featured images; follow-up: Mains admit card for 17.01.2027."
+  "24.12.2026: UPSSSC 23.12 missed updates added — 25637 Sports Directorate and 25634 Regional Youth Welfare Officer moved to Result (6), Mains shortlist + cut off, new result featured images; follow-up: Mains admit card for 17.01.2027.",
+  "24.12: 441 upgraded posts have no Exam Pattern section (dropped by _adm) - ask user whether to re-add patterns from sources."
  ],
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ... | Latest Jobs queue finished; now Admit Card (cat 4) modified_before 2026-12-20, modified desc, skipping posts already with Hindi + FAQs",
@@ -1954,7 +1960,8 @@
   "Admit-card posts: no Available Soon link rows with # (drop the row or plain text)",
   "In extra tables, do not fill columns with Not specified; choose headings that fit the data",
   "Related Updates links: always take the URL from REST, never guess a slug (guessed hssc-steno-skill-test-date was wrong)",
-  "Official Website link must be checked in the browser before saving if not already in the post"
+  "Official Website link must be checked in the browser before saving if not already in the post",
+  "24.12: _adm (old builder wrapper) DROPS pattern/patTitle/short/widget and re-prefixes intro/age -> 433 night posts got \"Age Limit: Age Limit:\" + double Age Calculator (auto-fixed 24.12 by _fixAge loop) and 441 have no Exam Pattern section. Use window._adm2 (keeps those fields) and pass plain intro/age."
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt"
