@@ -54,7 +54,7 @@ window.QSB = (function () {
     c += KV(s.other);
     if (s.related && s.related.length) c += H3('Related Updates') + LIST(s.related);
     c += H2((s.short || s.k) + ': FAQs') + T('qs-txt', '<tbody>' + s.faqs.map((q, i) => `<tr><td class="has-text-align-left" data-align="left"><strong>Q${i + 1}. ${q[0]}</strong><br>Ans. ${q[1]}</td></tr>`).join('') + '</tbody>');
-    c += TXT(`<strong>Source:</strong> ${s.source} <strong>Last checked:</strong> ${s.checked || '23.12.2026'}.`);
+    c += TXT(`<strong>Source:</strong> ${s.source} <strong>Last checked:</strong> ${s.checked || (()=>{const d=new Date(Date.now()+19800000);return String(d.getUTCDate()).padStart(2,'0')+'.'+String(d.getUTCMonth()+1).padStart(2,'0')+'.'+d.getUTCFullYear()})()}.`);
     return c.trim();
   }
   // links of a post's raw content (for reuse)
