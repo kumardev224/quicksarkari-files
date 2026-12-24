@@ -1899,7 +1899,8 @@
   6438,
   11425,
   39674,
-  39992
+  39992,
+  39914
  ],
  "skipped": [
   [
@@ -1982,8 +1983,6 @@
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ... | Latest Jobs queue finished; now Admit Card (cat 4) modified_before 2026-12-20, modified desc, skipping posts already with Hindi + FAQs",
  "next": [
-  39932,
-  39914,
   38588,
   37435,
   37831,
@@ -1991,7 +1990,11 @@
   30660,
   23833,
   19114,
-  37439
+  37439,
+  22213,
+  35848,
+  11019,
+  36459
  ],
  "lessons": [
   "verify every new official URL opens (rcfltd /hr/recruitment was 404)",
@@ -2025,7 +2028,8 @@
   "_adm2 lint treats a title containing \"Answer Key\" as an answer-key post and ignores f.offline; for admit-card posts keep Answer Key out of the title. Never fall back to _go(window._s) - it drops pattern/tables.",
   "24.12 SCI 39694: user said not updated properly - I rebuilt from the old post text instead of the official notification (B.E. experience missing, OBC fee wrong, no exam pattern/qualifying marks/objection fee). ALWAYS open the official notification PDF for every rebuild, even small stage updates. QSB Last checked default date was hard-coded 23.12.2026 - fixed in qsbuild.js and in 31 posts.",
   "Non-recruitment posts (board date sheets): build with QSB.build using dummy fees/age/sel, then strip Application Fees, Age TXT and Selection sections and rename the Age heading; related is [url,text].",
-  "24.12 Admit Card queue: 230 left after 39992 (filter cat 4 posts lacking Hindi+FAQ, minus tracker). Excluded CPRI 40022/24734."
+  "24.12 Admit Card queue: 230 left after 39992 (filter cat 4 posts lacking Hindi+FAQ, minus tracker). Excluded CPRI 40022/24734.",
+  "Recent posts (Dec 2026) already built from official PDFs and missing only Hindi+FAQ: build a dummy QSB spec with hiH/hi/other/related/faqs/source, slice the built HTML from the Hindi H2 onwards and append it to the existing content; lint, small save (did 39914)."
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt"
@@ -2070,7 +2074,11 @@
   {
    "id": 19624,
    "why": "HSSC Advt 06/2026 Warder/ASJ: need later-stage status (PST/PET result, mains, final) from hssc.gov.in - site SPA did not list items; check HSSC notices"
-  }
+  },
+  [
+   39932,
+   "NIFTEE city slip is a separate post (slug niftee-exam-city-slip-2027); QS rule says small exams keep one post - ask user before merging/slug change"
+  ]
  ],
  "followup_rootOk": [
   [
