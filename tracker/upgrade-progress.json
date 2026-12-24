@@ -1898,7 +1898,8 @@
   36759,
   6438,
   11425,
-  39674
+  39674,
+  39992
  ],
  "skipped": [
   [
@@ -1981,8 +1982,16 @@
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ... | Latest Jobs queue finished; now Admit Card (cat 4) modified_before 2026-12-20, modified desc, skipping posts already with Hindi + FAQs",
  "next": [
-  39170,
-  39176
+  39932,
+  39914,
+  38588,
+  37435,
+  37831,
+  37813,
+  30660,
+  23833,
+  19114,
+  37439
  ],
  "lessons": [
   "verify every new official URL opens (rcfltd /hr/recruitment was 404)",
@@ -2015,7 +2024,8 @@
   "24.12: _adm (old builder wrapper) DROPS pattern/patTitle/short/widget and re-prefixes intro/age -> 433 night posts got \"Age Limit: Age Limit:\" + double Age Calculator (auto-fixed 24.12 by _fixAge loop) and 441 have no Exam Pattern section. Use window._adm2 (keeps those fields) and pass plain intro/age.",
   "_adm2 lint treats a title containing \"Answer Key\" as an answer-key post and ignores f.offline; for admit-card posts keep Answer Key out of the title. Never fall back to _go(window._s) - it drops pattern/tables.",
   "24.12 SCI 39694: user said not updated properly - I rebuilt from the old post text instead of the official notification (B.E. experience missing, OBC fee wrong, no exam pattern/qualifying marks/objection fee). ALWAYS open the official notification PDF for every rebuild, even small stage updates. QSB Last checked default date was hard-coded 23.12.2026 - fixed in qsbuild.js and in 31 posts.",
-  "Non-recruitment posts (board date sheets): build with QSB.build using dummy fees/age/sel, then strip Application Fees, Age TXT and Selection sections and rename the Age heading; related is [url,text]."
+  "Non-recruitment posts (board date sheets): build with QSB.build using dummy fees/age/sel, then strip Application Fees, Age TXT and Selection sections and rename the Age heading; related is [url,text].",
+  "24.12 Admit Card queue: 230 left after 39992 (filter cat 4 posts lacking Hindi+FAQ, minus tracker). Excluded CPRI 40022/24734."
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt"
