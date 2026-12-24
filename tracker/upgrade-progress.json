@@ -2140,7 +2140,11 @@
    38588,
    "BSF Engg Setup: official 2024 Group-C advt on rectt.bsf.gov.in returns 403 to .org fetch; try in-page fetch from a tab on rectt.bsf.gov.in"
   ],
-  "22123 HSSC CET Exam Date news post (proposed months Sept-Nov 2026, outdated) - needs current facts / user decision; skipped 24.12"
+  "22123 HSSC CET Exam Date news post (proposed months Sept-Nov 2026, outdated) - needs current facts / user decision; skipped 24.12",
+  {
+   "id": 310,
+   "why": "RRB Technician CEN 02/2025 notification not reachable (rrbbnc.gov.in reset/denied; rrbcdg/rrbchennai cert errors). Retry later or ask user for PDF. Result post 18029 exists (Gr-3 29.05.2026). Gr-III CBT 06-10.03.2026, Gr-I 13.03.2026."
+  }
  ],
  "followup_rootOk": [
   [
