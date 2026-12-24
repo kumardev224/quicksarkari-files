@@ -145,7 +145,7 @@ def brand_pdf(d,skip=(),maxn=5):
     for i in ok:
         pg=d[i]
         sizes=[s['size'] for b in pg.get_text('dict')['blocks'] for l in b.get('lines',[]) for s in l['spans'] if s['text'].strip()]
-        fs=float(np.median(sizes)) if sizes else 10.0;fs=max(8,min(14,fs))
+        sc=max(1.0,min(pg.rect.width,pg.rect.height)/595);fs=float(np.median(sizes)) if sizes else 10.0*sc;fs=max(8*sc,min(14*sc,fs))
         pix=pg.get_pixmap(dpi=72)
         a=np.frombuffer(pix.samples,np.uint8).reshape(pix.h,pix.w,pix.n)[:,:,:3].mean(2)
         from PIL import Image as _I,ImageFilter
