@@ -171,12 +171,64 @@
   QS.parasNames = {'hssc':'HSSC','allahabad-high-court':'Allahabad High Court','bhel':'BHEL','bsf-constable-tradesman':'BSF Constable Tradesman','cat':'CAT','cisf':'CISF','computer':'Computer','concor':'CONCOR','ctet':'CTET','current-affairs':'Current Affairs','dsssb':'DSSSB','gims-greater-noida':'GIMS Greater Noida','hartron-deo':'HARTRON DEO','haryana-gk':'Haryana GK','htet':'HTET','indian-coast-guard-cgept':'Indian Coast Guard','isro':'ISRO','krcl':'KRCL','mp-high-court-assistant-grade-iii':'MP High Court Assistant','ncl':'NCL','ncrtc':'NCRTC','punjab-haryana-high-court-clerk':'Punjab & Haryana High Court Clerk','rrb-ntpc-graduate':'RRB NTPC Graduate','rrb-ntpc-undergraduate':'RRB NTPC Undergraduate','rrb-station-master':'RRB Station Master','rrb-group-d':'RRB Group D','rpsc-ras':'RPSC RAS','rrb-je':'RRB JE','rrb-paramedical':'RRB Paramedical','rrb-technician':'RRB Technician','rssb':'RSSB','skau-kurukshetra':'SKAU Kurukshetra','ssc-chsl':'SSC CHSL','ssc-cpo':'SSC CPO','ssc-gd':'SSC GD','ssc-je':'SSC JE','ssc-mts':'SSC MTS','supreme-court-of-india':'Supreme Court','typing-test':'Typing','up-police':'UP Police','upessc-prt':'UPESSC PRT','uppsc-pcs':'UPPSC PCS','upsc-epfo':'UPSC EPFO','upsssc':'UPSSSC'};
   // subject-only pages are never auto-matched from a post
   QS.parasSlugs = Object.keys(QS.parasNames).filter(s => !['computer','current-affairs','haryana-gk','typing-test'].includes(s));
+  // Relevance map (user rule 24.12.2026): pick the most relevant Paras exam for every update — by exam, board,
+  // state, centre/state level, profession or eligibility. Home page only when nothing is really relevant.
+  // Order matters: most specific first. Each entry: [regex on " teaser + post url " (lowercase, words), slug].
+  QS.parasRel = [
+    [/ coast guard | cgept | navik | yantrik /, 'indian-coast-guard-cgept'],
+    [/ supreme court /, 'supreme-court-of-india'],
+    [/ allahabad high court | allahabad hc | up hjs /, 'allahabad-high-court'],
+    [/ mp high court | madhya pradesh high court /, 'mp-high-court-assistant-grade-iii'],
+    [/ (punjab (and |& )?haryana|p h|phhc) high court | sssc |(punjab|haryana).{0,40}(district|subordinate|sessions) court|(district|subordinate) courts?.{0,40}(punjab|haryana)/, 'punjab-haryana-high-court-clerk'],
+    [/ skau | shri krishna ayush /, 'skau-kurukshetra'],
+    [/ hartron /, 'hartron-deo'],
+    [/ gims /, 'gims-greater-noida'],
+    [/ isro | vssc | sdsc | ursc | lpsc | iprc /, 'isro'],
+    [/ bhel /, 'bhel'],
+    [/ concor /, 'concor'],
+    [/ ncrtc | namo bharat | rrts | metro rail /, 'ncrtc'],
+    [/ konkan railway | krcl /, 'krcl'],
+    [/ ncl | northern coalfields | coal india | coalfields | secl | wcl | mcl | bccl | ccl | ecl | nmdc | moil /, 'ncl'],
+    [/ cisf /, 'cisf'],
+    [/ ibps | sbi | rbi | nabard | sidbi | bank | insurance | lic | uiic | niacl | nicl | oicl | gic /, 'rrb-ntpc-graduate'],
+    [/ (bsf|crpf|itbp|ssb|cisf) .{0,30}(tradesman|tradesmen) /, 'bsf-constable-tradesman'],
+    [/ epfo | esic .{0,20}(udc|ssa|steno)/, 'upsc-epfo'],
+    [/ ctet /, 'ctet'],
+    [/ htet | (haryana|hpsc|hssc).{0,40}(teacher|pgt|tgt|prt|jbt|lecturer) /, 'htet'],
+    [/ upessc | uptet | up tet | (up|uttar pradesh).{0,30}(prt|tgt|pgt|assistant teacher|shikshak) /, 'upessc-prt'],
+    [/ rpsc ras | ras pre | ras mains | rpsc /, 'rpsc-ras'],
+    [/ rssb | rsmssb | rajasthan (cet|patwari|police|staff|vdo|ldc|jen) | rajasthan .{0,30}(recruitment|bharti) /, 'rssb'],
+    [/ uppsc | ukpsc | bpsc | mppsc | cgpsc | hpsc | ppsc | jpsc | opsc | wbpsc | gpsc | mpsc | tnpsc | appsc | tspsc | kpsc | (upper|lower|combined state|state civil) .{0,10}(pcs|services) | pcs /, 'uppsc-pcs'],
+    [/ up police | uppbpb | uttar pradesh police /, 'up-police'],
+    [/ upsssc | up pet | uppet | lekhpal | uttar pradesh .{0,30}(subordinate|vdo|gram vikas)/, 'upsssc'],
+    [/ dsssb | delhi (govt|government|subordinate) | ndmc | mcd /, 'dsssb'],
+    [/ hssc | haryana (cet|police|gram sachiv|patwari|clerk|staff)| hpsc | haryana .{0,30}(recruitment|bharti|vacancy) /, 'hssc'],
+    [/ rrb ntpc .{0,20}(undergraduate|ug)| ntpc ug | ntpc undergraduate | cen 0?6 2024 /, 'rrb-ntpc-undergraduate'],
+    [/ rrb ntpc | ntpc graduate | section controller | isolated categor/, 'rrb-ntpc-graduate'],
+    [/ station master /, 'rrb-station-master'],
+    [/ rrb je | railway (je|junior engineer)| depot material superintendent | chemical .{0,10}metallurgical assistant /, 'rrb-je'],
+    [/ rrb (technician|alp)| assistant loco pilot | rrb .{0,20}technician /, 'rrb-technician'],
+    [/ rrb paramedical | railway paramedical /, 'rrb-paramedical'],
+    [/ rrb group d | group d | level 1 | rrc .{0,40}(group d|level 1|apprentice)| railway apprentice | (nr|cr|wr|er|sr|ner|ecr|nfr|swr|secr|scr|wcr|ncr|ser|nwr|ecor) apprentice | rrc /, 'rrb-group-d'],
+    [/ ssc gd | gd constable | general duty constable | assam rifles | (bsf|crpf|itbp|ssb|capf) .{0,20}constable | agniveer | delhi police (constable|head constable|driver)/, 'ssc-gd'],
+    [/ ssc cpo | delhi police (si|sub inspector)| capf (si|sub inspector)| (police|sub) inspector | police si /, 'ssc-cpo'],
+    [/ ssc je | junior engineer | (je|jen) (civil|electrical|mechanical)| sub engineer /, 'ssc-je'],
+    [/ ssc mts | multi tasking | havaldar | mts /, 'ssc-mts'],
+    [/ ssc chsl | ssc cgl | ssc (steno|stenographer|selection post|jht)| ldc | udc | junior assistant | lower division clerk | upper division clerk | clerk /, 'ssc-chsl'],
+    [/ cat | iim cat /, 'cat'],
+    [/ npcil | nuclear power | barc | stipendiary trainee /, 'rrb-technician'],
+    [/ deled | d el ed | b ed | bed admission /, 'ctet'],
+    [/ (nurse|nursing|pharmacist|lab (technician|assistant)|radiographer|x ray|paramedical|ecg|dialysis|ot technician|optometrist|physiotherapist)/, 'rrb-paramedical'],
+    [/ (constable|warder|jail prahari|fireman|home guard)/, 'ssc-gd'],
+    [/ (apprentice|iti|trade apprentice|technician|operator trainee|fitter|electrician|machinist|welder)/, 'rrb-technician'],
+    [/ (engineer|diploma|graduate engineer|executive trainee|je )/, 'ssc-je'],
+    [/ (stenographer|steno|typist|data entry|deo|computer operator)/, 'typing-test'],
+    [/ (court|high court|judicial|judiciary)/, 'supreme-court-of-india'],
+    [/ (teacher|tgt|pgt|prt|lecturer|tet )/, 'ctet']
+  ];
   QS.paras = function (kw) {
     const k = ' ' + kw.toLowerCase().replace(/https?:\/\/quicksarkari\.com\//g, ' ').replace(/[^a-z0-9]+/g, ' ') + ' ';
-    const alias = [[/ sssc |(punjab|haryana).{0,40}(district|subordinate) court.{0,20}clerk|(district|subordinate) court.{0,40}(punjab|haryana)/, 'punjab-haryana-high-court-clerk'],
-      [/ supreme court /, 'supreme-court-of-india'], [/ coast guard .{0,30}(navik|yantrik|cgept)| cgept /, 'indian-coast-guard-cgept'],
-      [/ epfo /, 'upsc-epfo'], [/ konkan railway | krcl /, 'krcl'], [/ ssc .{0,20}(multi tasking|havaldar)/, 'ssc-mts'], [/ ssc .{0,20}general duty | ssc gd /, 'ssc-gd']];
-    for (const [rx, sl] of alias) if (rx.test(k)) return 'https://parasmocktest.com/exams/' + sl;
+    for (const [rx, sl] of QS.parasRel) if (rx.test(k)) return 'https://parasmocktest.com/exams/' + sl;
     // whole-word match: every word of the slug must appear as a word ("cat" must not match "certificate")
     const hit = QS.parasSlugs.filter(s => s.split('-').every(w => k.includes(' ' + w + ' ')));
     hit.sort((a, b) => b.length - a.length);
