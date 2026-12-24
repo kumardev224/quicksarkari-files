@@ -162,7 +162,8 @@ def brand_pdf(d,skip=(),maxn=5):
         if not tg: tg=_ocr_targets(a)
         spots=_blank_rects(ink,w,h,1,targets=tg or None)
         for x,y in spots:
-            pg.insert_text((x*sx+4,y*sy+fs*1.15),BRAND,fontname='hebo',fontsize=fs,color=(0.12,0.12,0.12))
+            pt=fitz.Point(x*sx+4,y*sy+fs*1.15)*pg.derotation_matrix if pg.rotation else (x*sx+4,y*sy+fs*1.15)
+            pg.insert_text(pt,BRAND,fontname='hebo',fontsize=fs,color=(0.12,0.12,0.12),rotate=pg.rotation)
         done.append((i,len(spots)))
     return done
 def brand_image(im,n=None,color=None):
