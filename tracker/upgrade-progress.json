@@ -1948,7 +1948,9 @@
   25836,
   25320,
   24213,
-  35476
+  35476,
+  35063,
+  21703
  ],
  "skipped": [
   [
@@ -2073,7 +2075,8 @@
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt",
   "24.12: SPMCIL 21841 total 24->23 (Safety corrigendum 07.09.2026); HSSC Advt 2/2026 9009 total 1353->1383 (Gas Room Operator 2->32); RSSB TA 15182 subject-wise table added",
   "24.12: CG Vyapam Lecturer 36385 moved to Answer Key stage (LSL26 model answers 08.12.2026 had been missed); SSB HC Min 20443 and CGSSB AT 21846 single category 4",
-  "24.12: PFRDA 24213 pay scale was wrong (44500-89150 / 1.57 lakh) -> 62500-126100 / ~2.05 lakh; streams are only 4; females not fee-exempt. HSSC 3969 single cat 4. CISCE 35476 WhatsApp link on Admit Card (Soon) replaced with plain Available Soon"
+  "24.12: PFRDA 24213 pay scale was wrong (44500-89150 / 1.57 lakh) -> 62500-126100 / ~2.05 lakh; streams are only 4; females not fee-exempt. HSSC 3969 single cat 4. CISCE 35476 WhatsApp link on Admit Card (Soon) replaced with plain Available Soon",
+  "24.12: AAI 21703 intro said 379 (correct 389); JE Finance / Law rows and category table added; CBT dates 21 & 26.10 (not 21-26)"
  ],
  "deferred": [
   [
