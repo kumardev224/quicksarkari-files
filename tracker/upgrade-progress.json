@@ -1985,7 +1985,8 @@
   35576,
   11542,
   16890,
-  21596
+  21596,
+  19995
  ],
  "skipped": [
   [
@@ -2174,6 +2175,10 @@
   {
    "id": 9535,
    "why": "CSU Delhi Advt 01/2026 (Adarsh scheme): sanskrit.nic.in not reachable in browser (24.12 23:00) — cannot check later stages; notification PDF at quicksarkari uploads 2026/01. Retry."
+  },
+  {
+   "id": 13674,
+   "why": "13674 UPSC NDA (II) 2026 key: written result (Oct 2026) has no post on site — asked user whether to add result post; upgrade key post after."
   }
  ],
  "followup_rootOk": [
