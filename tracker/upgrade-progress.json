@@ -1978,7 +1978,10 @@
   24603,
   37680,
   37365,
-  22952
+  22952,
+  13575,
+  25624,
+  24971
  ],
  "skipped": [
   [
@@ -2103,7 +2106,8 @@
   "24.12 Admit Card queue: 230 left after 39992 (filter cat 4 posts lacking Hindi+FAQ, minus tracker). Excluded CPRI 40022/24734.",
   "Recent posts (Dec 2026) already built from official PDFs and missing only Hindi+FAQ: build a dummy QSB spec with hiH/hi/other/related/faqs/source, slice the built HTML from the Hindi H2 onwards and append it to the existing content; lint, small save (did 39914).",
   "24.12: Daily Updates Telegram summary must list each post's ACTUAL update of the day (read its Latest Update box), not the post title; skip posts whose update is older than today",
-  "Roll search box: put the JS mover (DOMContentLoaded, insert #qsnt before the Important Links h3) so it sits below the WhatsApp code-block, just above the Important Links table (user 24.12). Never use && in post scripts (wptexturize turns it into &#038;) — use nested ifs."
+  "Roll search box: put the JS mover (DOMContentLoaded, insert #qsnt before the Important Links h3) so it sits below the WhatsApp code-block, just above the Important Links table (user 24.12). Never use && in post scripts (wptexturize turns it into &#038;) — use nested ifs.",
+  "24.12: user asked for fewer chat notifications - each queue run must do several posts (20-30 min of work) before one short reply."
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt",
