@@ -1824,6 +1824,10 @@
   [
    25170,
    "RRB NTPC UG CEN 07/2026 app status (notification date 14.10; fee/pattern/pay from CEN; city slip not yet out - FOLLOW-UP ~23-24.12)"
+  ],
+  [
+   23144,
+   "UPSC APFC 52/2026 admit card (fee Rs25, age by category, category-wise vacancy, 75:25; official link -> upsc.gov.in advertisements page; notification date 21.08 per advt file)"
   ]
  ],
  "skipped": [
@@ -1930,7 +1934,8 @@
   "Official Website row: always look for the careers / recruitment page before using rootOk (user objected on NLC).",
   "Admit-card posts: no Available Soon link rows with # (drop the row or plain text)",
   "In extra tables, do not fill columns with Not specified; choose headings that fit the data",
-  "Related Updates links: always take the URL from REST, never guess a slug (guessed hssc-steno-skill-test-date was wrong)"
+  "Related Updates links: always take the URL from REST, never guess a slug (guessed hssc-steno-skill-test-date was wrong)",
+  "Official Website link must be checked in the browser before saving if not already in the post"
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt"
