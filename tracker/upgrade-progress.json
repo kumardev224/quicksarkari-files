@@ -1953,7 +1953,8 @@
   21703,
   23011,
   17393,
-  19624
+  19624,
+  18546
  ],
  "skipped": [
   [
@@ -2032,7 +2033,8 @@
   ],
   "24.12.2026: UPSSSC 23.12 missed updates added \u2014 25637 Sports Directorate and 25634 Regional Youth Welfare Officer moved to Result (6), Mains shortlist + cut off, new result featured images; follow-up: Mains admit card for 17.01.2027.",
   "24.12: 441 upgraded posts have no Exam Pattern section (dropped by _adm) - ask user whether to re-add patterns from sources.",
-  "24.12: Haryana Court Clerk 36C answer key objection (10.09.2026) has no answer-key post; big recruitment -> ask user about separate answer-key/result stage post"
+  "24.12: Haryana Court Clerk 36C answer key objection (10.09.2026) has no answer-key post; big recruitment -> ask user about separate answer-key/result stage post",
+  "24.12: GIMS 18546 moved to Result (typing test shortlist 26.10.2026, old missed stage, modified kept, no Telegram)"
  ],
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ... | Latest Jobs queue finished; now Admit Card (cat 4) modified_before 2026-12-20, modified desc, skipping posts already with Hindi + FAQs",
@@ -2123,7 +2125,8 @@
   [
    38588,
    "BSF Engg Setup: official 2024 Group-C advt on rectt.bsf.gov.in returns 403 to .org fetch; try in-page fetch from a tab on rectt.bsf.gov.in"
-  ]
+  ],
+  "22123 HSSC CET Exam Date news post (proposed months Sept-Nov 2026, outdated) - needs current facts / user decision; skipped 24.12"
  ],
  "followup_rootOk": [
   [
