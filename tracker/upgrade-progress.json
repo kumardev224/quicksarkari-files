@@ -1900,7 +1900,9 @@
   11425,
   39674,
   39992,
-  39914
+  39914,
+  39360,
+  39362
  ],
  "skipped": [
   [
@@ -2034,14 +2036,6 @@
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt"
  ],
  "deferred": [
-  [
-   39362,
-   "NMDC Maintenance Assistant - detailed notice due 24.12, update then"
-  ],
-  [
-   39360,
-   "NMDC JE - detailed notice due 24.12, update then"
-  ],
   [
    1105,
    "SIDBI Grade A/B notification post - big recruitment with stage links (admit card post exists); intro mixes stages; needs careful rebuild & category decision"
