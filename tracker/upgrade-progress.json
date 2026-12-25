@@ -2240,7 +2240,11 @@
   12046,
   3202,
   2840,
-  17102
+  17102,
+  17937,
+  17895,
+  17822,
+  13654
  ],
  "skipped": [
   [
@@ -2323,7 +2327,8 @@
   "24.12: GIMS 18546 moved to Result (typing test shortlist 26.10.2026, old missed stage, modified kept, no Telegram)",
   "24.12: PSPCL JE Electrical CRA 316/26 result + document checking (and 2nd chance) out on pspcl.in, no result post on site (stages: 13398 notif, 21964 admit, 22327 key) - ask user about result post",
   "24.12: Answer Key queue: 113 cat-5 posts lack QS Format; 2025-cycle ones (CUET UG 2025, RRB NTPC 2025, UKPSC 2025, UGC NET 2025, HSSC 2025, AAI 2025, SCFD, CCRH, DFCCIL, UPSSSC PET 2025 etc.) skipped pending the user decision on old 2025 posts; doing 2026 ones oldest first",
-  "26.12: missed later stages, no post on site - UPPSC GIC Lecturer (3202): answer key 18.06, prelims result 20-22.07, mains; HPRCA JBT 26015 (2840): CBT result out; Yamuna Nagar Court Peon (17895): select/waiting list 24.08.2026 on yamunanagar.dcourts.gov.in - ask user"
+  "26.12: missed later stages, no post on site - UPPSC GIC Lecturer (3202): answer key 18.06, prelims result 20-22.07, mains; HPRCA JBT 26015 (2840): CBT result out; Yamuna Nagar Court Peon (17895): select/waiting list 24.08.2026 on yamunanagar.dcourts.gov.in - ask user",
+  "26.12: MP Forest Guard/Jail Prahari (17937) - MPESB result likely out, no result post on site (check)"
  ],
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ... | Latest Jobs queue finished; now Admit Card (cat 4) modified_before 2026-12-20, modified desc, skipping posts already with Hindi + FAQs",
@@ -2627,10 +2632,6 @@
   "6_count": 330,
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [
-   17937,
-   17895,
-   17822,
-   13654,
    17440,
    1043,
    17367,
