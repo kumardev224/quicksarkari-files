@@ -2150,7 +2150,18 @@
   697,
   431,
   112,
-  388
+  388,
+  14554,
+  20326,
+  19679,
+  15913,
+  24569,
+  11826,
+  10118,
+  22889,
+  13635,
+  11867,
+  4658
  ],
  "skipped": [
   [
@@ -2359,7 +2370,15 @@
   1421,
   1417,
   22688,
-  16100
+  16100,
+  {
+   "id": 24409,
+   "note": "KEA CAR/DAR key: later stages missed (district provisional lists 21.09.2026, PST/ET call letters 28.10.2026, cetonline.karnataka.gov.in/kea/apcrpc.aspx); key link was third-party karnatakahelp.in"
+  },
+  {
+   "id": 12418,
+   "note": "UPSSSC Lower PCS 07-Exam/2026: notification link points to the post itself; get official advt PDF from upsssc.gov.in/AllNotifications.aspx"
+  }
  ],
  "followup_rootOk": [
   [
