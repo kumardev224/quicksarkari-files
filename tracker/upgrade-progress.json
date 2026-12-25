@@ -2128,7 +2128,9 @@
   13070,
   13291,
   12806,
-  12781
+  12781,
+  13686,
+  12675
  ],
  "skipped": [
   [
@@ -2264,7 +2266,8 @@
   "Never guess official URLs (upsc answer-key 404); verify in browser",
   "RRB JE CEN 05/2025: notified 2569 (not 2570); corrigendum-1 raised it (sources say 2585/2588, unverified) - posts 5675, 24863, 525 say 2570",
   "16365 UP PGT: old post said objection till 18.05 12 PM; notice says 12 midnight (fixed). 15711 MBSI: objection till 12.05 3 PM, not 7-12 May range.",
-  "14326 UPHESC Asst Prof Advt 51: vacancy count differs across sites (917/981/910) - kept \"As per Advt. No. 51\"; result 09.06.2026 has no post on site."
+  "14326 UPHESC Asst Prof Advt 51: vacancy count differs across sites (917/981/910) - kept \"As per Advt. No. 51\"; result 09.06.2026 has no post on site.",
+  "Queue now selected by: cat posts lacking Hindi heading (हिंदी में) or FAQ and not in _ids.json; next cat-5 old ones: 12967,5142,5675,5511,5702,5447,5510,4869,320,6488,5420,1945,1484,1284,937,753,697,431,388,112, then mid-2026 ones 14554,20326,19679,15913,24569,24409,11826,10118,22889,12418,13635,11867,4658,18173,17855"
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt",
