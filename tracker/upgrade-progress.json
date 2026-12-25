@@ -2231,7 +2231,8 @@
   19583,
   19399,
   11681,
-  14671
+  14671,
+  18961
  ],
  "skipped": [
   [
@@ -2469,7 +2470,8 @@
    "id": 21523,
    "why": "CG Vyapam PSLA26: notification not on site, need vyapam PDF"
   },
-  22123
+  22123,
+  12758
  ],
  "followup_rootOk": [
   [
@@ -2616,8 +2618,6 @@
   "6_count": 330,
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [
-   18961,
-   12758,
    18788,
    15063,
    14836,
