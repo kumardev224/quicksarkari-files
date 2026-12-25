@@ -2520,5 +2520,46 @@
    "what": "HPRCA Teacher Advt 14/2026: admit cards still due for Hindi, History, Chemistry, Biology, Computer, Physical Education (post codes not yet seen); add to Important Dates + Links when HPRCA latest-notifications shows them; then answer keys",
    "added": "2026-12-25"
   }
- ]
+ ],
+ "remaining_25dec": {
+  "5": [
+   39876,
+   39814,
+   39642,
+   39332,
+   38819,
+   38094,
+   22243,
+   4330,
+   26196,
+   22606,
+   24426,
+   781,
+   8620,
+   37652,
+   37655,
+   8040,
+   16497,
+   37157,
+   37065,
+   36981,
+   18196,
+   16366,
+   13812,
+   36478,
+   24465,
+   24196,
+   24558,
+   21584,
+   24130,
+   21855,
+   5594,
+   3305,
+   23730,
+   23579
+  ],
+  "4_count": 201,
+  "6_count": 330,
+  "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI"
+ }
 }
