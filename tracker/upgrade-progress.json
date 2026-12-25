@@ -2435,6 +2435,18 @@
   {
    "id": 39932,
    "note": "NIFTEE \u2014 merge/URL change waiting for user decision"
+  },
+  {
+   "id": 22049,
+   "why": "SSB Non-GD 2025: 5 separate notifications needed for vacancy/fee"
+  },
+  {
+   "id": 12893,
+   "why": "CNP Nashik: 69-page 4-unit advt, needs full post-wise table"
+  },
+  {
+   "id": 21523,
+   "why": "CG Vyapam PSLA26: notification not on site, need vyapam PDF"
   }
  ],
  "followup_rootOk": [
@@ -2582,11 +2594,8 @@
   "6_count": 330,
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [
-   22049,
-   12893,
    22340,
    22123,
-   21523,
    21461,
    15926,
    14877,
