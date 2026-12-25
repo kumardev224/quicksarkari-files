@@ -172,7 +172,7 @@
   // subject-only pages are never auto-matched from a post
   QS.parasSlugs = Object.keys(QS.parasNames).filter(s => !['computer','current-affairs','haryana-gk','typing-test'].includes(s));
   // Relevance map (user rule 24.12.2026): pick the most relevant Paras exam for every update — by exam, board,
-  // state, centre/state level, profession or eligibility. Home page only when nothing is really relevant.
+  // state, centre/state level, profession or eligibility. NEVER the home page (user rule 25.12.2026): fallback is /exams/current-affairs.
   // Order matters: most specific first. Each entry: [regex on " teaser + post url " (lowercase, words), slug].
   QS.parasRel = [
     [/ coast guard | cgept | navik | yantrik /, 'indian-coast-guard-cgept'],
@@ -232,7 +232,8 @@
     // whole-word match: every word of the slug must appear as a word ("cat" must not match "certificate")
     const hit = QS.parasSlugs.filter(s => s.split('-').every(w => k.includes(' ' + w + ' ')));
     hit.sort((a, b) => b.length - a.length);
-    return hit.length ? 'https://parasmocktest.com/exams/' + hit[0] : 'https://parasmocktest.com/';
+    // user rule 25.12.2026: NEVER the home page — fall back to the general Current Affairs page
+    return 'https://parasmocktest.com/exams/' + (hit.length ? hit[0] : 'current-affairs');
   };
   QS.parasLabel = function (url) {
     const m = /\/exams\/([a-z0-9-]+)/.exec(url || '');
@@ -266,6 +267,7 @@
     if (!/🔗 https:\/\/quicksarkari\.com\//.test(text)) E.push('Post link (🔗 https://quicksarkari.com/…) missing.');
     if ((text.match(/🔗 https:\/\/quicksarkari\.com\//g) || []).length > 1 && !(opts && opts.combined)) E.push('One post per Telegram message — send a separate alert for each post (combined only when the user asks).');
     if (!/parasmocktest\.com/.test(text)) E.push('Paras link missing (exam page if one exists, else app link).');
+    if (/🔗 https:\/\/parasmocktest\.com\/?\s*$/m.test(text)) E.push('Never the Paras HOME page (user rule 25.12.2026) — use the closest exam page, or /exams/current-affairs when nothing fits.');
     if (/utm_/i.test(text)) E.push('No UTM tags.');
     if (/✅ Free Mock Tests 👇/.test(text)) E.push('Use "✅ All Exams Mock Tests 👇" instead of "Free Mock Tests" (user rule 19 Dec).');
     if (!text.split('\n').some(l => /^✅ .*Mock Tests 👇$/.test(l))) E.push('Paras line must read "✅ <Exam> Mock Tests 👇" or "✅ All Exams Mock Tests 👇" (19 Dec user rule).');
