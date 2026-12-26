@@ -2296,7 +2296,8 @@
   11305,
   7795,
   3101,
-  11027
+  11027,
+  10921
  ],
  "skipped": [
   [
@@ -2419,6 +2420,10 @@
   {
    "id": 11027,
    "note": "IDBI JAM 2026-27 (1100): online test result / DV-PI (June 2026, call letter dvia_jun26) stage has no separate post; final result not yet on IDBI careers page (26.12). Big recruitment - consider a result post when final list is out."
+  },
+  {
+   "id": 10921,
+   "note": "UPSSSC Pharmacist 01-Exam/2026: main exam 29.06.2026; answer key / result not checked (upsssc dropdown) - re-check later."
   }
  ],
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
@@ -2735,7 +2740,6 @@
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [
    7399,
-   10921,
    6710,
    8147,
    1708,
