@@ -2538,7 +2538,8 @@
   [
    2262,
    "HPSC ADO Result-II"
-  ]
+  ],
+  13393
  ],
  "skipped": [
   [
@@ -3138,8 +3139,6 @@
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [],
   "6": [
-   13393,
-   25522,
    17620,
    20229,
    2882,
@@ -3411,6 +3410,7 @@
   "8934": "RSSB Female Supervisor: rssb.rajasthan.gov.in HTTP 500 on 26.12; needs vacancy section (advt 02/2026), slash fix, official link /results",
   "9212": "RBI Office Attendant: opportunities.rbi.org.in shows a CAPTCHA (26.12) - do not bypass; retry later or ask user for latest notices (LPT/final result)",
   "32497": "RSSB Driver Advt 20/2024: RSSB site HTTP 500 on 26.12; check final result stage",
-  "18981": "RRB ALP CEN 01/2025 zone-wise CBAT result post: patch needs vacancy section from CEN 01/2025 notification (10970 posts per earlier posts; notification PDF not found on our site / RRB recent list); Bengaluru zone still Available Soon - use plain \"Awaited\""
+  "18981": "RRB ALP CEN 01/2025 zone-wise CBAT result post: patch needs vacancy section from CEN 01/2025 notification (10970 posts per earlier posts; notification PDF not found on our site / RRB recent list); Bengaluru zone still Available Soon - use plain \"Awaited\"",
+  "25522": "RSSB LDC result: rssb.rajasthan.gov.in HTTP 500 on 26.12 16:10; retry with RSSB group"
  }
 }
