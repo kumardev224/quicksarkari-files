@@ -2588,46 +2588,46 @@
   "24.12: AAI 21703 intro said 379 (correct 389); JE Finance / Law rows and category table added; CBT dates 21 & 26.10 (not 21-26)"
  ],
  "deferred": [
-  [
-   1105,
-   "SIDBI Grade A/B notification post - big recruitment with stage links (admit card post exists); intro mixes stages; needs careful rebuild & category decision"
-  ],
-  [
-   25590,
-   "AUD Delhi Non-Teaching: one post holds two advts (6-post form closed 19.12; 56-post exam 10.01-28.02.2027); sits in Latest Jobs + Admit Card - needs category move to Admit Card (primary too) with the rebuild"
-  ],
-  [
-   37748,
-   "GMC Narnaul SR 45: NEW STAGE missed - interview notices 18.12 & revised 21.12, RESULT notice 22.12 on gmcmewat.ac.in/Recruitment (download.php?query=details&id=675, 673, 672). Needs result update + move to Result category"
-  ],
-  [
-   37745,
-   "SHKM GMC Nuh JR 44: NEW STAGE missed - doc scrutiny notice 11.12, RESULT notice 15.12 (gmcmewat.ac.in download id=671, 670). Needs result update + move to Result category"
-  ],
-  [
-   37711,
-   "NSKTU Tirupati 11 posts: post says Check Notification for age/qualification; prospectuses (TEACHING.pdf, AOAP-1.pdf, ADP-2.pdf at nsktu.ac.in/storage/2026/12/) not reachable from workspace; also a status-update notice 11.12.2026 on the vacancies page"
-  ],
-  [
-   25721,
-   "Punjab Courts Clerk 1270 (Advt 37C/SSSC/PB/2026): MISSED UPDATE - SSSC notice No. 866 dated 18.12.2026: CBT 13.01.2027-16.01.2027, e-admit cards 06.01.2027, mock test link from 28.12.2026 (sssc.gov.in/storage/notices/09TngxFtoK6iLCHsNC7m71V7qa1ZHEONYDivepPV.pdf). Big recruitment -> needs decision: new admit-card stage post vs add to this post + move to Admit Card category"
-  ],
-  [
-   37168,
-   "Safdarjung JR Non-PG 428: MISSED UPDATES - notices 16.12 / 17.12 / 19.12 / 21.12.2026 (provisional + final merit list, corrigendum, extension) at vmmc-sjh.mohfw.gov.in/notice-dated-21122026-19122026-17122026-16122026-30112026-extension-final-provisional-merit-list ; needs result/merit-list update + category move"
-  ],
+  {
+   "id": 1105,
+   "why": "SIDBI Grade A/B notification post - big recruitment with stage links (admit card post exists); intro mixes stages; needs careful rebuild & category decision"
+  },
+  {
+   "id": 25590,
+   "why": "AUD Delhi Non-Teaching: one post holds two advts (6-post form closed 19.12; 56-post exam 10.01-28.02.2027); sits in Latest Jobs + Admit Card - needs category move to Admit Card (primary too) with the rebuild"
+  },
+  {
+   "id": 37748,
+   "why": "GMC Narnaul SR 45: NEW STAGE missed - interview notices 18.12 & revised 21.12, RESULT notice 22.12 on gmcmewat.ac.in/Recruitment (download.php?query=details&id=675, 673, 672). Needs result update + move to Result category"
+  },
+  {
+   "id": 37745,
+   "why": "SHKM GMC Nuh JR 44: NEW STAGE missed - doc scrutiny notice 11.12, RESULT notice 15.12 (gmcmewat.ac.in download id=671, 670). Needs result update + move to Result category"
+  },
+  {
+   "id": 37711,
+   "why": "NSKTU Tirupati 11 posts: post says Check Notification for age/qualification; prospectuses (TEACHING.pdf, AOAP-1.pdf, ADP-2.pdf at nsktu.ac.in/storage/2026/12/) not reachable from workspace; also a status-update notice 11.12.2026 on the vacancies page"
+  },
+  {
+   "id": 25721,
+   "why": "Punjab Courts Clerk 1270 (Advt 37C/SSSC/PB/2026): MISSED UPDATE - SSSC notice No. 866 dated 18.12.2026: CBT 13.01.2027-16.01.2027, e-admit cards 06.01.2027, mock test link from 28.12.2026 (sssc.gov.in/storage/notices/09TngxFtoK6iLCHsNC7m71V7qa1ZHEONYDivepPV.pdf). Big recruitment -> needs decision: new admit-card stage post vs add to this post + move to Admit Card category"
+  },
+  {
+   "id": 37168,
+   "why": "Safdarjung JR Non-PG 428: MISSED UPDATES - notices 16.12 / 17.12 / 19.12 / 21.12.2026 (provisional + final merit list, corrigendum, extension) at vmmc-sjh.mohfw.gov.in/notice-dated-21122026-19122026-17122026-16122026-30112026-extension-final-provisional-merit-list ; needs result/merit-list update + category move"
+  },
   {
    "id": 19624,
    "why": "HSSC Advt 06/2026 Warder/ASJ: need later-stage status (PST/PET result, mains, final) from hssc.gov.in - site SPA did not list items; check HSSC notices"
   },
-  [
-   39932,
-   "NIFTEE city slip is a separate post (slug niftee-exam-city-slip-2027); QS rule says small exams keep one post - ask user before merging/slug change"
-  ],
-  [
-   38588,
-   "BSF Engg Setup: official 2024 Group-C advt on rectt.bsf.gov.in returns 403 to .org fetch; try in-page fetch from a tab on rectt.bsf.gov.in"
-  ],
+  {
+   "id": 39932,
+   "why": "NIFTEE city slip is a separate post (slug niftee-exam-city-slip-2027); QS rule says small exams keep one post - ask user before merging/slug change"
+  },
+  {
+   "id": 38588,
+   "why": "BSF Engg Setup: official 2024 Group-C advt on rectt.bsf.gov.in returns 403 to .org fetch; try in-page fetch from a tab on rectt.bsf.gov.in"
+  },
   "22123 HSSC CET Exam Date news post (proposed months Sept-Nov 2026, outdated) - needs current facts / user decision; skipped 24.12",
   {
    "id": 310,
@@ -2772,22 +2772,22 @@
    "id": 446,
    "why": "RRB ALP CEN 01/2024 CBT-II result post: CBAT / final result / DV stage posts for CEN 01/2024 not on site (18981 is CEN 01/2025) - suggest result post"
   },
-  [
-   1683,
-   "MPESB Paramedical 2025: result declared but official 2025 result PDFs on esb.mp.gov.in now 404; no source"
-  ],
-  [
-   1318,
-   "BTSC Staff Nurse 23/2025 (11389, big): final result 27.08.2026 + HOLD list 02.12.2026; suggest new result post"
-  ],
-  [
-   1031,
-   "AIIMS CRE 2025 (big): no result post on site; suggest new result post"
-  ],
-  [
-   1019,
-   "MPESB PSTST 2025 (13089, big): revised result out; suggest new result post"
-  ]
+  {
+   "id": 1683,
+   "why": "MPESB Paramedical 2025: result declared but official 2025 result PDFs on esb.mp.gov.in now 404; no source"
+  },
+  {
+   "id": 1318,
+   "why": "BTSC Staff Nurse 23/2025 (11389, big): final result 27.08.2026 + HOLD list 02.12.2026; suggest new result post"
+  },
+  {
+   "id": 1031,
+   "why": "AIIMS CRE 2025 (big): no result post on site; suggest new result post"
+  },
+  {
+   "id": 1019,
+   "why": "MPESB PSTST 2025 (13089, big): revised result out; suggest new result post"
+  }
  ],
  "followup_rootOk": [
   [
