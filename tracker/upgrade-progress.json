@@ -2310,7 +2310,10 @@
   10034,
   5665,
   9761,
-  1395
+  1395,
+  8435,
+  5658,
+  9290
  ],
  "skipped": [
   [
@@ -2456,7 +2459,10 @@
   },
   "10034 UPSC IES ISS: final result 08.12.2026 added as old missed update (mod kept), moved to Result",
   "9761 MP Police ASI HC Computer: final result 23.12.2026 fresh, moved to Result, widget, Telegram sent",
-  "5665 RRB NTPC UG: CBTST 27.11.2026 stage post not found on site"
+  "5665 RRB NTPC UG: CBTST 27.11.2026 stage post not found on site",
+  "8435 IOCL Non-Exec moved to Result (PEME lists May-Jun 2026, old, mod kept)",
+  "9290 EXIM MT final result 20.07.2026 old, moved to Result",
+  "39704 age fixed to 18-33 as on 01.01.2026 (mod kept)"
  ],
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ... | Latest Jobs queue finished; now Admit Card (cat 4) modified_before 2026-12-20, modified desc, skipping posts already with Hindi + FAQs",
@@ -2632,6 +2638,10 @@
   {
    "id": 10522,
    "why": "HBSE board admit card, non-recruitment"
+  },
+  {
+   "id": 9243,
+   "why": "NABARD DA: final select/wait list 01.07.2026 (third-party); nabard.org blocked in browser, list PDF URLs not found"
   }
  ],
  "followup_rootOk": [
@@ -2779,10 +2789,6 @@
   "6_count": 330,
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [
-   8435,
-   5658,
-   9290,
-   9243,
    6897,
    4991,
    7545,
