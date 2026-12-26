@@ -2301,7 +2301,10 @@
   7399,
   6710,
   1708,
-  9079
+  9079,
+  10731,
+  10586,
+  10583
  ],
  "skipped": [
   [
@@ -2436,6 +2439,14 @@
   {
    "id": 6710,
    "note": "KVS NVS 01/2025: post-wise tables sum to 14967 (old post said 14833) - check other KVS NVS stage posts for the total they show."
+  },
+  {
+   "id": 10731,
+   "note": "BPSC 33rd Judiciary (173): prelims 03.06.2026; prelims result / mains not checked (BPSC site) - big recruitment, stage posts may be missing."
+  },
+  {
+   "id": 10586,
+   "note": "PHHC Sr Scale Steno + Steno Typist (10583): skill test 30-31.05.2026; result not checked (highcourtchd results table loads by JS)."
   }
  ],
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
@@ -2755,9 +2766,6 @@
   "6_count": 330,
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [
-   10731,
-   10586,
-   10583,
    10522,
    10498,
    10119,
