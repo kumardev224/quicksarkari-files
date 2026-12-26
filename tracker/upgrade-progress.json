@@ -2298,7 +2298,8 @@
   3101,
   11027,
   10921,
-  7399
+  7399,
+  6710
  ],
  "skipped": [
   [
@@ -2429,6 +2430,10 @@
   {
    "id": 7399,
    "note": "CBSE DRQ2026 moved to Result (cat 6), fi 41408; Group A interview final result not yet on CBSE page (26.12) - add when out."
+  },
+  {
+   "id": 6710,
+   "note": "KVS NVS 01/2025: post-wise tables sum to 14967 (old post said 14833) - check other KVS NVS stage posts for the total they show."
   }
  ],
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
@@ -2744,7 +2749,6 @@
   "6_count": 330,
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [
-   6710,
    8147,
    1708,
    9079,
