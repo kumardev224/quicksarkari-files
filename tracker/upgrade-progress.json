@@ -2394,6 +2394,10 @@
   [
    39937,
    "RRB JE CBT-1 result (patched: LU, Hindi, Other, Related, FAQs, Source)"
+  ],
+  [
+   39955,
+   "RPSC RAS prelims result (patched: LU, vacancy, Hindi, Other, Related, FAQs, Source, results link)"
   ]
  ],
  "skipped": [
@@ -2971,7 +2975,6 @@
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [],
   "6": [
-   39955,
    39935,
    39926,
    39690,
@@ -3271,5 +3274,6 @@
    339,
    226
   ]
- }
+ },
+ "method_note_26dec": "Recent (Dec 2026) result posts already in QS layout: use window._patch(id,spec) in seed to add missing LU/vacancy/Hindi/Other/Related/FAQs/Source and fix Official Website via spec.extra=_offx(url,label) \u2014 keeps custom zone/search tables. Older posts: full QSB rebuild."
 }
