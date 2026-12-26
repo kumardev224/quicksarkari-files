@@ -2299,7 +2299,8 @@
   11027,
   10921,
   7399,
-  6710
+  6710,
+  1708
  ],
  "skipped": [
   [
@@ -2602,6 +2603,10 @@
   {
    "id": 12279,
    "why": "Rajasthan University UG/PG semester admit card - university exam, not recruitment format"
+  },
+  {
+   "id": 8147,
+   "why": "CUET PG 2026 - university admission entrance exam, not recruitment format"
   }
  ],
  "followup_rootOk": [
@@ -2749,8 +2754,6 @@
   "6_count": 330,
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [
-   8147,
-   1708,
    9079,
    10731,
    10586,
