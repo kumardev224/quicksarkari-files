@@ -2398,6 +2398,10 @@
   [
    39955,
    "RPSC RAS prelims result (patched: LU, vacancy, Hindi, Other, Related, FAQs, Source, results link)"
+  ],
+  [
+   39926,
+   "TNPSC Group 1 prelims result (patched; vacancies 46 per Addenda 5B/5C)"
   ]
  ],
  "skipped": [
@@ -2827,6 +2831,10 @@
   {
    "id": 40015,
    "why": "CRPF ASI Steno/HC Min LDCE 2024 (departmental, BSF nodal): advertisement not public, vacancy/age/fee section cannot be sourced"
+  },
+  {
+   "id": 39935,
+   "why": "CISF ASI Steno/HC Min LDCE 2024 (departmental): advertisement not public, vacancy/age/fee section cannot be sourced"
   }
  ],
  "followup_rootOk": [
@@ -2975,8 +2983,6 @@
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [],
   "6": [
-   39935,
-   39926,
    39690,
    39687,
    39668,
