@@ -2498,6 +2498,14 @@
   [
    34955,
    "UPSC NDA 1 Final Result + marks search"
+  ],
+  [
+   12693,
+   "India Post GDS Merit List (List-I)"
+  ],
+  [
+   34414,
+   "POWERGRID ET Result (patched)"
   ]
  ],
  "skipped": [
@@ -3089,10 +3097,7 @@
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [],
   "6": [
-   12693,
-   8934,
    9212,
-   34414,
    12023,
    23378,
    32497,
@@ -3358,7 +3363,8 @@
    14479,
    36902,
    35974,
-   6459
+   6459,
+   8934
   ]
  },
  "method_note_26dec": "Recent (Dec 2026) result posts already in QS layout: use window._patch(id,spec) in seed to add missing LU/vacancy/Hindi/Other/Related/FAQs/Source and fix Official Website via spec.extra=_offx(url,label) — keeps custom zone/search tables. Older posts: full QSB rebuild.",
@@ -3370,6 +3376,7 @@
   "25614-followup": "add roll-number search boxes for Warder / Matron CML PDFs",
   "35974": "SBI Clerk prelims cutoff: sbi.bank.in returned 404 on 26.12 - recheck stage (mains result?) and rebuild; notif: regular 7680 + backlog 1444 = 9124, fee 750/nil",
   "6459": "SBI Clerk prelims result: same as 35974 (SBI site 404 on 26.12)",
-  "11835-link": "BPSC APO notification post (cat 3, old format) should get a top Important Links row to result post 36042"
+  "11835-link": "BPSC APO notification post (cat 3, old format) should get a top Important Links row to result post 36042",
+  "8934": "RSSB Female Supervisor: rssb.rajasthan.gov.in HTTP 500 on 26.12; needs vacancy section (advt 02/2026), slash fix, official link /results"
  }
 }
