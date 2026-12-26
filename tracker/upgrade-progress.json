@@ -2382,6 +2382,18 @@
   [
    40067,
    "MPPSC ADPPO result"
+  ],
+  [
+   40056,
+   "Canara Bank Apprentice result (widget kept, state-wise table)"
+  ],
+  [
+   40019,
+   "KVS Deputy Commissioner interview list"
+  ],
+  [
+   39937,
+   "RRB JE CBT-1 result (patched: LU, Hindi, Other, Related, FAQs, Source)"
   ]
  ],
  "skipped": [
@@ -2807,6 +2819,10 @@
   {
    "id": 40096,
    "why": "Gujarat PSI Mode-2 (GPRB/1/2025, departmental): advertisement not on GPRB site, so vacancy/age/fee section cannot be sourced"
+  },
+  {
+   "id": 40015,
+   "why": "CRPF ASI Steno/HC Min LDCE 2024 (departmental, BSF nodal): advertisement not public, vacancy/age/fee section cannot be sourced"
   }
  ],
  "followup_rootOk": [
@@ -2955,11 +2971,7 @@
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [],
   "6": [
-   40056,
-   40019,
-   40015,
    39955,
-   39937,
    39935,
    39926,
    39690,
