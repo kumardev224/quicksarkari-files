@@ -2347,7 +2347,9 @@
   1623,
   1378,
   605,
-  722
+  722,
+  437,
+  403
  ],
  "skipped": [
   [
@@ -2748,6 +2750,10 @@
   {
    "id": 1199,
    "why": "UPPSC LT Grade TGT 2025 (A-5/E-1/2025, 7466): the post's notification and exam-date PDFs on quicksarkari.com return 404 and UPPSC no longer lists the advt; prelims-qualified lists are in post 10606 - needs the notification PDF to rebuild"
+  },
+  {
+   "id": 446,
+   "why": "RRB ALP CEN 01/2024 CBT-II result post: CBAT / final result / DV stage posts for CEN 01/2024 not on site (18981 is CEN 01/2025) - suggest result post"
   }
  ],
  "followup_rootOk": [
@@ -2902,9 +2908,6 @@
    903,
    630,
    611,
-   446,
-   437,
-   403,
    196,
    106
   ],
