@@ -2506,6 +2506,14 @@
   [
    34414,
    "POWERGRID ET Result (patched)"
+  ],
+  [
+   12023,
+   "UP Cooperative Bank Final Result"
+  ],
+  [
+   23378,
+   "RRB NTPC UG CEN 07/2025 CBT-2 Result + CBTST"
   ]
  ],
  "skipped": [
@@ -3097,9 +3105,6 @@
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [],
   "6": [
-   9212,
-   12023,
-   23378,
    32497,
    26748,
    22133,
@@ -3364,7 +3369,8 @@
    36902,
    35974,
    6459,
-   8934
+   8934,
+   9212
   ]
  },
  "method_note_26dec": "Recent (Dec 2026) result posts already in QS layout: use window._patch(id,spec) in seed to add missing LU/vacancy/Hindi/Other/Related/FAQs/Source and fix Official Website via spec.extra=_offx(url,label) — keeps custom zone/search tables. Older posts: full QSB rebuild.",
@@ -3377,6 +3383,7 @@
   "35974": "SBI Clerk prelims cutoff: sbi.bank.in returned 404 on 26.12 - recheck stage (mains result?) and rebuild; notif: regular 7680 + backlog 1444 = 9124, fee 750/nil",
   "6459": "SBI Clerk prelims result: same as 35974 (SBI site 404 on 26.12)",
   "11835-link": "BPSC APO notification post (cat 3, old format) should get a top Important Links row to result post 36042",
-  "8934": "RSSB Female Supervisor: rssb.rajasthan.gov.in HTTP 500 on 26.12; needs vacancy section (advt 02/2026), slash fix, official link /results"
+  "8934": "RSSB Female Supervisor: rssb.rajasthan.gov.in HTTP 500 on 26.12; needs vacancy section (advt 02/2026), slash fix, official link /results",
+  "9212": "RBI Office Attendant: opportunities.rbi.org.in shows a CAPTCHA (26.12) - do not bypass; retry later or ask user for latest notices (LPT/final result)"
  }
 }
