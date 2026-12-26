@@ -2414,6 +2414,18 @@
   [
    39668,
    "CLAT 2027 result (patched; counselling hold still current 26.12)"
+  ],
+  [
+   39639,
+   "Rajasthan HC Stenographer final result (patched)"
+  ],
+  [
+   39518,
+   "IBPS RRB PO prelims score card (patched)"
+  ],
+  [
+   39412,
+   "UP Lekhpal final result (patched)"
   ]
  ],
  "skipped": [
@@ -2995,9 +3007,6 @@
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [],
   "6": [
-   39639,
-   39518,
-   39412,
    39193,
    38891,
    22947,
