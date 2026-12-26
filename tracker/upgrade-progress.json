@@ -2280,7 +2280,8 @@
   13421,
   13280,
   13273,
-  13039
+  13039,
+  12734
  ],
  "skipped": [
   [
@@ -2376,7 +2377,8 @@
   "26.12: CG Mandi Board SI MBSI26 (13990): model answer / result - no post on site (check)",
   "26.12: MPPSC SSE 2026 (13694): State Service mains result - no post on site (check)",
   "26.12: Jharkhand JET 2024 (13540): answer key / result - no post on site (check)",
-  "26.12: Rajasthan HC Driver 2025 (13280): job test notice 24.07, final result 07.09.2026, marks 17.09, provisional selection 28.11 - no final result post on site (check)"
+  "26.12: Rajasthan HC Driver 2025 (13280): job test notice 24.07, final result 07.09.2026, marks 17.09, provisional selection 28.11 - no final result post on site (check)",
+  "26.12: NORCET 10 (12734): 2551 posts figure not found in Notice 17/2026 text - omitted; Stage-II / final result post not on site (check)"
  ],
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ... | Latest Jobs queue finished; now Admit Card (cat 4) modified_before 2026-12-20, modified desc, skipping posts already with Hindi + FAQs",
@@ -2687,7 +2689,6 @@
   "6_count": 330,
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [
-   12734,
    3904,
    12596,
    12512,
