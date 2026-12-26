@@ -2450,6 +2450,10 @@
   [
    13433,
    "UPCISB JE Civil final result (patched)"
+  ],
+  [
+   21406,
+   "Rajasthan HC Steno skill test post (full rebuild, links final 39639)"
   ]
  ],
  "skipped": [
@@ -3040,7 +3044,6 @@
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [],
   "6": [
-   21406,
    12895,
    21384,
    36206,
