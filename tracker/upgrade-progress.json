@@ -2446,6 +2446,10 @@
   [
    25614,
    "PSSSB Jail Warder & Matron CML (patched)"
+  ],
+  [
+   13433,
+   "UPCISB JE Civil final result (patched)"
   ]
  ],
  "skipped": [
@@ -3037,7 +3041,6 @@
   "4": [],
   "6": [
    21406,
-   13433,
    12895,
    21384,
    36206,
