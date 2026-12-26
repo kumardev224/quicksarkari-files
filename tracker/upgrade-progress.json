@@ -2327,7 +2327,9 @@
   5486,
   4934,
   6725,
-  7438
+  7438,
+  4757,
+  4001
  ],
  "skipped": [
   [
@@ -2677,6 +2679,22 @@
   {
    "id": 4917,
    "why": "NMMSS scholarship exam, non-recruitment"
+  },
+  {
+   "id": 944,
+   "why": "RBI Grade B 2025: General final result 24.03.2026 (rbi Id=4941), DEPR/DSIM final not found; opportunities.rbi.org.in shows CAPTCHA, rbidocs blocked from server"
+  },
+  {
+   "id": 409,
+   "why": "BPSC LDC 43/2025: prelims/mains result 21.11.2025 (2550 for typing test) per third parties; BPSC site lists not readable; final status unverified"
+  },
+  {
+   "id": 4712,
+   "why": "UPSC NDA-II 2025: written result 02.10.2025 and final result 08.04.2026 (742) — no stage posts on site; UPSC PDF 403; suggest creating result posts"
+  },
+  {
+   "id": 6645,
+   "why": "BoB Apprentice 2025 (2700): bankofbaroda.in blocked in browser; result status unverified"
   }
  ],
  "followup_rootOk": [
@@ -2827,13 +2845,7 @@
    8494,
    7957,
    635,
-   944,
-   6645,
    1467,
-   409,
-   4001,
-   4757,
-   4712,
    4638,
    4632,
    4438,
