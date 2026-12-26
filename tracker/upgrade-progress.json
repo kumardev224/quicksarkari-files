@@ -2324,7 +2324,10 @@
   7132,
   6959,
   3220,
-  5486
+  5486,
+  4934,
+  6725,
+  7438
  ],
  "skipped": [
   [
@@ -2662,6 +2665,18 @@
   {
    "id": 8642,
    "why": "NCHM JEE admission exam, non-recruitment"
+  },
+  {
+   "id": 350,
+   "why": "JMI non-teaching: LDC typing test 29-31.12.2026 notice has no advt no.; MTS/LDC result status of Advt 01/2025 not found on careers page"
+  },
+  {
+   "id": 6799,
+   "why": "AIIMS CRE-4: big recruitment, 52 group-wise results + seat allocation + Result Notification 316/2026 out — needs a new separate CRE-4 Result stage post (ask user)"
+  },
+  {
+   "id": 4917,
+   "why": "NMMSS scholarship exam, non-recruitment"
   }
  ],
  "followup_rootOk": [
@@ -2811,13 +2826,7 @@
   "4": [
    8494,
    7957,
-   4934,
-   350,
-   7438,
-   4917,
-   6799,
    635,
-   6725,
    944,
    6645,
    1467,
