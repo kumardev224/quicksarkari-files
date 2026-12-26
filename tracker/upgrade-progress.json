@@ -2288,7 +2288,9 @@
   12426,
   12341,
   12233,
-  12116
+  12116,
+  12082,
+  11568
  ],
  "skipped": [
   [
@@ -2387,7 +2389,15 @@
   "26.12: Rajasthan HC Driver 2025 (13280): job test notice 24.07, final result 07.09.2026, marks 17.09, provisional selection 28.11 - no final result post on site (check)",
   "26.12: NORCET 10 (12734): 2551 posts figure not found in Notice 17/2026 text - omitted; Stage-II / final result post not on site (check)",
   "26.12: IRFC 12596 moved Admit Card -> Result (missed stages: CBT result 23.06, AM selection 04.08, supplementary panels 07.09/03.12/08.12.2026); modified kept, no Telegram (old news)",
-  "26.12: PSB LBO Phase-III 12426 moved Admit Card -> Result (selected list 18.11, reserve 30.11.2026); modified kept, no Telegram"
+  "26.12: PSB LBO Phase-III 12426 moved Admit Card -> Result (selected list 18.11, reserve 30.11.2026); modified kept, no Telegram",
+  {
+   "id": 12082,
+   "note": "HPCL Officer HR/3/2025-26: HPCL job-openings page no longer lists this advt; CBT result not found. HPCL has a newer \"Recruitment of Officers 2026-27\" (July 2026 advt + corrigendum 02.07.2026, applications-received list) with no post on our site - ask user."
+  },
+  {
+   "id": 11568,
+   "note": "UPSSSC Asst Boring Technician 04-Exam/2026: main exam 12.07.2026; answer key / result not traceable on upsssc.gov.in (dropdown pages) - re-check later stage."
+  }
  ],
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ... | Latest Jobs queue finished; now Admit Card (cat 4) modified_before 2026-12-20, modified desc, skipping posts already with Hindi + FAQs",
@@ -2702,8 +2712,6 @@
   "6_count": 330,
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [
-   12082,
-   11568,
    2861,
    7795,
    11305,
