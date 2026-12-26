@@ -2530,6 +2530,14 @@
   [
    1404,
    "RPSC 2nd Grade Teacher Result (subject table)"
+  ],
+  [
+   19161,
+   "AIIMS CRE-5 Result (patched)"
+  ],
+  [
+   2262,
+   "HPSC ADO Result-II"
   ]
  ],
  "skipped": [
@@ -2744,7 +2752,8 @@
   "14326 UPHESC Asst Prof Advt 51: vacancy count differs across sites (917/981/910) - kept \"As per Advt. No. 51\"; result 09.06.2026 has no post on site.",
   "Queue now selected by: cat posts lacking Hindi heading (हिंदी में) or FAQ and not in _ids.json; next cat-5 old ones: 12967,5142,5675,5511,5702,5447,5510,4869,320,6488,5420,1945,1484,1284,937,753,697,431,388,112, then mid-2026 ones 14554,20326,19679,15913,24569,24409,11826,10118,22889,12418,13635,11867,4658,18173,17855",
   "26.12: capture window._m<id> BEFORE posting featured_media (the POST bumps modified); restore with QS.setmod if needed",
-  "26.12: always open the official recruitment page for a newer stage BEFORE rebuilding (PNB LBO had LLPT/interview schedule + call letters not in post)."
+  "26.12: always open the official recruitment page for a newer stage BEFORE rebuilding (PNB LBO had LLPT/interview schedule + call letters not in post).",
+  "26.12: never type a Related link slug from memory in _patch/QSB - fetch the post link first (two wrong guessed slugs fixed: PNB, UCO)."
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt",
@@ -3130,9 +3139,6 @@
   "4": [],
   "6": [
    13393,
-   2262,
-   18981,
-   19161,
    25522,
    17620,
    20229,
@@ -3388,7 +3394,8 @@
    6459,
    8934,
    9212,
-   32497
+   32497,
+   18981
   ]
  },
  "method_note_26dec": "Recent (Dec 2026) result posts already in QS layout: use window._patch(id,spec) in seed to add missing LU/vacancy/Hindi/Other/Related/FAQs/Source and fix Official Website via spec.extra=_offx(url,label) — keeps custom zone/search tables. Older posts: full QSB rebuild.",
@@ -3403,6 +3410,7 @@
   "11835-link": "BPSC APO notification post (cat 3, old format) should get a top Important Links row to result post 36042",
   "8934": "RSSB Female Supervisor: rssb.rajasthan.gov.in HTTP 500 on 26.12; needs vacancy section (advt 02/2026), slash fix, official link /results",
   "9212": "RBI Office Attendant: opportunities.rbi.org.in shows a CAPTCHA (26.12) - do not bypass; retry later or ask user for latest notices (LPT/final result)",
-  "32497": "RSSB Driver Advt 20/2024: RSSB site HTTP 500 on 26.12; check final result stage"
+  "32497": "RSSB Driver Advt 20/2024: RSSB site HTTP 500 on 26.12; check final result stage",
+  "18981": "RRB ALP CEN 01/2025 zone-wise CBAT result post: patch needs vacancy section from CEN 01/2025 notification (10970 posts per earlier posts; notification PDF not found on our site / RRB recent list); Bengaluru zone still Available Soon - use plain \"Awaited\""
  }
 }
