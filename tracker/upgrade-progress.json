@@ -2251,7 +2251,8 @@
   17253,
   10888,
   10738,
-  17006
+  17006,
+  16680
  ],
  "skipped": [
   [
@@ -2338,7 +2339,8 @@
   "26.12: MP Forest Guard/Jail Prahari (17937) - MPESB result likely out, no result post on site (check)",
   "26.12: SGPGIMS Advt I/08/2025-26 (1043): CBT June 2026, no result post on site (check)",
   "26.12: /htet/ (329) deferred - evergreen hub with July 2026 cycle content; ask user whether to turn it into a hub page",
-  "26.12: CSBC Constable Operator 02/2026 (10738) and BOB Apprentice 2026 (17006): exams June 2026, no result posts on site (check)"
+  "26.12: CSBC Constable Operator 02/2026 (10738) and BOB Apprentice 2026 (17006): exams June 2026, no result posts on site (check)",
+  "26.12: 16736 RSRTC free travel and 16700 NEET UG re-exam deferred - news posts, not QSB recruitment format; BPSSC Havildar Clerk (16680) no result post on site (check)"
  ],
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ... | Latest Jobs queue finished; now Admit Card (cat 4) modified_before 2026-12-20, modified desc, skipping posts already with Hindi + FAQs",
@@ -2496,7 +2498,9 @@
   },
   22123,
   12758,
-  329
+  329,
+  16736,
+  16700
  ],
  "followup_rootOk": [
   [
@@ -2643,9 +2647,6 @@
   "6_count": 330,
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [
-   16736,
-   16700,
-   16680,
    2877,
    16241,
    12058,
