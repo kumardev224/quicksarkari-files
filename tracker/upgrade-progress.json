@@ -3412,5 +3412,6 @@
   "25522": "RSSB LDC result: rssb.rajasthan.gov.in HTTP 500 on 26.12 16:10; retry with RSSB group",
   "17620": "RBI Assistant mains result: RBI opportunities page shows CAPTCHA; check for LPT/final result with RBI group",
   "20229": "NEET PG result: natboard.edu.in Cloudflare check 26.12; retry later"
- }
+ },
+ "paused": "PAUSED by user 26.12.2026 16:21 IST (weekly limit). Resume only when user says continue. Next ids: [24863, 19536, 24538, 24485, 24479, 24321, 5323, 11329]"
 }
