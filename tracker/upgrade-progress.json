@@ -2337,7 +2337,11 @@
   8494,
   7957,
   4199,
-  3722
+  3722,
+  2185,
+  2993,
+  2519,
+  800
  ],
  "skipped": [
   [
@@ -2492,7 +2496,8 @@
   "6897 PSSSB Group D linked 14607, 12806",
   "6622 ECGC PO final list (30) linked to official ECGC PDFs (server cannot fetch ecgc; no date on list), moved to Result",
   "8281 UP Police Computer Operator: no newer stage found (exam proposed Oct/Nov 2026)",
-  "7957 Nainital Bank: separate later SO recruitment (Scale I-III, online test 04.10.2026, interview 26-28.10.2026, result out) has no post on site"
+  "7957 Nainital Bank: separate later SO recruitment (Scale I-III, online test 04.10.2026, interview 26-28.10.2026, result out) has no post on site",
+  "2519 Union Bank Wealth Manager: recruitment cancelled 17.03.2026; post kept in Admit Card category (no 'cancelled' category) - user may want a different category"
  ],
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ... | Latest Jobs queue finished; now Admit Card (cat 4) modified_before 2026-12-20, modified desc, skipping posts already with Hindi + FAQs",
@@ -2720,6 +2725,18 @@
   {
    "id": 3889,
    "why": "IB JIO-II Tech 2025 (394): Tier-I result 01.01.2026, final result 29.06.2026 per third parties; MHA result page not reachable; no stage posts - suggest result post"
+  },
+  {
+   "id": 3046,
+   "why": "IBPS PO CRP PO/MT-XV 2025 (5208): later stages (prelims/mains result, interview, final allotment) have no posts on site; only notification 370 + this mains AC exist - suggest result post(s)"
+  },
+  {
+   "id": 1535,
+   "why": "SBI PO 2025 (541): no mains result / final result post on site (4479 is SBI PO 2026) - suggest result post"
+  },
+  {
+   "id": 3448,
+   "why": "UPSC CSE 2025 Mains AC: no CSE 2025 mains result / final result posts on site (34951 / 19140 are CSE 2026) - suggest result posts"
   }
  ],
  "followup_rootOk": [
@@ -2867,13 +2884,6 @@
   "6_count": 330,
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [
-   3448,
-   3046,
-   2993,
-   2519,
-   2185,
-   1535,
-   800,
    1683,
    1623,
    1413,
