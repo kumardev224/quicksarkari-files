@@ -2350,7 +2350,23 @@
   722,
   437,
   403,
-  903
+  903,
+  [
+   106,
+   "UGC NET June 2025 admit card"
+  ],
+  [
+   196,
+   "ISRO Scientist Engineer 2025 -> Result"
+  ],
+  [
+   630,
+   "BOB LBO 2025 -> Result"
+  ],
+  [
+   611,
+   "NICL AO 2024-25 -> Result"
+  ]
  ],
  "skipped": [
   [
@@ -2755,7 +2771,23 @@
   {
    "id": 446,
    "why": "RRB ALP CEN 01/2024 CBT-II result post: CBAT / final result / DV stage posts for CEN 01/2024 not on site (18981 is CEN 01/2025) - suggest result post"
-  }
+  },
+  [
+   1683,
+   "MPESB Paramedical 2025: result declared but official 2025 result PDFs on esb.mp.gov.in now 404; no source"
+  ],
+  [
+   1318,
+   "BTSC Staff Nurse 23/2025 (11389, big): final result 27.08.2026 + HOLD list 02.12.2026; suggest new result post"
+  ],
+  [
+   1031,
+   "AIIMS CRE 2025 (big): no result post on site; suggest new result post"
+  ],
+  [
+   1019,
+   "MPESB PSTST 2025 (13089, big): revised result out; suggest new result post"
+  ]
  ],
  "followup_rootOk": [
   [
@@ -2901,16 +2933,7 @@
   "4_count": 201,
   "6_count": 330,
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
-  "4": [
-   1683,
-   1318,
-   1031,
-   1019,
-   630,
-   611,
-   196,
-   106
-  ],
+  "4": [],
   "6": [
    40098,
    40096,
