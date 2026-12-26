@@ -2313,7 +2313,11 @@
   1395,
   8435,
   5658,
-  9290
+  9290,
+  6897,
+  4991,
+  7545,
+  8937
  ],
  "skipped": [
   [
@@ -2462,7 +2466,10 @@
   "5665 RRB NTPC UG: CBTST 27.11.2026 stage post not found on site",
   "8435 IOCL Non-Exec moved to Result (PEME lists May-Jun 2026, old, mod kept)",
   "9290 EXIM MT final result 20.07.2026 old, moved to Result",
-  "39704 age fixed to 18-33 as on 01.01.2026 (mod kept)"
+  "39704 age fixed to 18-33 as on 01.01.2026 (mod kept)",
+  "4991 SSC CGL admit card upgraded; note post 480 notification link (ssc Notice_of_adv_cgl_2025.pdf) now serves the CGL 2026 notice",
+  "7545 Haryana MO: final result 03.07.2026 + PwD biometric notice 24.12.2026 (fresh), moved to Result, Telegram sent",
+  "6897 PSSSB Group D linked 14607, 12806"
  ],
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ... | Latest Jobs queue finished; now Admit Card (cat 4) modified_before 2026-12-20, modified desc, skipping posts already with Hindi + FAQs",
@@ -2789,10 +2796,6 @@
   "6_count": 330,
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [
-   6897,
-   4991,
-   7545,
-   8937,
    6622,
    8642,
    8494,
