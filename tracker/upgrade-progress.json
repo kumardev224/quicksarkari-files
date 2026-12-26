@@ -2486,6 +2486,18 @@
   [
    35206,
    "DRDO CEPTAM 11 Result"
+  ],
+  [
+   35014,
+   "BPSC 71st Mains Result + DV"
+  ],
+  [
+   34951,
+   "UPSC CSE Mains Result + interview search"
+  ],
+  [
+   34955,
+   "UPSC NDA 1 Final Result + marks search"
   ]
  ],
  "skipped": [
@@ -3077,9 +3089,6 @@
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [],
   "6": [
-   35014,
-   34955,
-   34951,
    12693,
    8934,
    9212,
