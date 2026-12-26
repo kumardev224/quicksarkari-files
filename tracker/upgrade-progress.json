@@ -2246,7 +2246,9 @@
   17822,
   13654,
   17440,
-  1043
+  1043,
+  17367,
+  17253
  ],
  "skipped": [
   [
@@ -2331,7 +2333,8 @@
   "24.12: Answer Key queue: 113 cat-5 posts lack QS Format; 2025-cycle ones (CUET UG 2025, RRB NTPC 2025, UKPSC 2025, UGC NET 2025, HSSC 2025, AAI 2025, SCFD, CCRH, DFCCIL, UPSSSC PET 2025 etc.) skipped pending the user decision on old 2025 posts; doing 2026 ones oldest first",
   "26.12: missed later stages, no post on site - UPPSC GIC Lecturer (3202): answer key 18.06, prelims result 20-22.07, mains; HPRCA JBT 26015 (2840): CBT result out; Yamuna Nagar Court Peon (17895): select/waiting list 24.08.2026 on yamunanagar.dcourts.gov.in - ask user",
   "26.12: MP Forest Guard/Jail Prahari (17937) - MPESB result likely out, no result post on site (check)",
-  "26.12: SGPGIMS Advt I/08/2025-26 (1043): CBT June 2026, no result post on site (check)"
+  "26.12: SGPGIMS Advt I/08/2025-26 (1043): CBT June 2026, no result post on site (check)",
+  "26.12: /htet/ (329) deferred - evergreen hub with July 2026 cycle content; ask user whether to turn it into a hub page"
  ],
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ... | Latest Jobs queue finished; now Admit Card (cat 4) modified_before 2026-12-20, modified desc, skipping posts already with Hindi + FAQs",
@@ -2488,7 +2491,8 @@
    "why": "CG Vyapam PSLA26: notification not on site, need vyapam PDF"
   },
   22123,
-  12758
+  12758,
+  329
  ],
  "followup_rootOk": [
   [
@@ -2635,9 +2639,6 @@
   "6_count": 330,
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [
-   17367,
-   329,
-   17253,
    10888,
    10738,
    17006,
