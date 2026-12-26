@@ -2410,6 +2410,10 @@
   [
    39687,
    "IAF Airmen Medical Assistant 02/2027 Phase-I result (patched)"
+  ],
+  [
+   39668,
+   "CLAT 2027 result (patched; counselling hold still current 26.12)"
   ]
  ],
  "skipped": [
@@ -2991,7 +2995,6 @@
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [],
   "6": [
-   39668,
    39639,
    39518,
    39412,
