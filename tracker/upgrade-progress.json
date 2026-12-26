@@ -2426,6 +2426,14 @@
   [
    39412,
    "UP Lekhpal final result (patched)"
+  ],
+  [
+   39193,
+   "APPSC CCE prelims result (patched)"
+  ],
+  [
+   15572,
+   "FRI Dehradun descriptive result (full rebuild)"
   ]
  ],
  "skipped": [
@@ -2859,6 +2867,10 @@
   {
    "id": 39935,
    "why": "CISF ASI Steno/HC Min LDCE 2024 (departmental): advertisement not public, vacancy/age/fee section cannot be sourced"
+  },
+  {
+   "id": 38891,
+   "why": "BSF SMT Workshop & Kennelman 2024 result: advertisement (Employment News 18.05.2024) not reachable on rectt.bsf.gov.in, vacancy/age/fee section cannot be sourced"
   }
  ],
  "followup_rootOk": [
@@ -3007,11 +3019,6 @@
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [],
   "6": [
-   39193,
-   38891,
-   22947,
-   37708,
-   15572,
    21508,
    37457,
    3462,
@@ -3296,8 +3303,14 @@
    493,
    360,
    339,
-   226
+   226,
+   22947,
+   37708
   ]
  },
- "method_note_26dec": "Recent (Dec 2026) result posts already in QS layout: use window._patch(id,spec) in seed to add missing LU/vacancy/Hindi/Other/Related/FAQs/Source and fix Official Website via spec.extra=_offx(url,label) \u2014 keeps custom zone/search tables. Older posts: full QSB rebuild."
+ "method_note_26dec": "Recent (Dec 2026) result posts already in QS layout: use window._patch(id,spec) in seed to add missing LU/vacancy/Hindi/Other/Related/FAQs/Source and fix Official Website via spec.extra=_offx(url,label) \u2014 keeps custom zone/search tables. Older posts: full QSB rebuild.",
+ "retry_notes": {
+  "22947": "RSSB site HTTP 500 on 26.12 \u2014 recheck Forester final result stage",
+  "37708": "UP PET 2026 result post (old format) \u2014 check if PET result declared on upsssc.gov.in (homepage news), then full rebuild"
+ }
 }
