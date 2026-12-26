@@ -2270,7 +2270,8 @@
   14174,
   14122,
   14054,
-  14059
+  14059,
+  13990
  ],
  "skipped": [
   [
@@ -2362,7 +2363,8 @@
   "26.12: HPSC AE Civil 19/2025 (2877) SKT postponed 02.09.2026 - check new SKT dates/result; UP APO Mains 2025 (16241) mains result post not on site (check)",
   "26.12: IIT Kharagpur R/16+R/17 combined post published (41356); stg 1535-1537 deleted",
   "26.12: missed later stages, no post on site - Bombay HC Peon (14174) screening result / select list; PNB SO Engineer 2026 (14122) written test / interview result (check)",
-  "26.12: CG High Court DEO HDEO26 (14054): model answer 14.07.2026 and skill test / result - no post on site (check)"
+  "26.12: CG High Court DEO HDEO26 (14054): model answer 14.07.2026 and skill test / result - no post on site (check)",
+  "26.12: CG Mandi Board SI MBSI26 (13990): model answer / result - no post on site (check)"
  ],
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ... | Latest Jobs queue finished; now Admit Card (cat 4) modified_before 2026-12-20, modified desc, skipping posts already with Hindi + FAQs",
@@ -2673,7 +2675,6 @@
   "6_count": 330,
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [
-   13990,
    13899,
    13834,
    13694,
