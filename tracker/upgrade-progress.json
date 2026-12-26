@@ -2522,6 +2522,14 @@
   [
    22133,
    "UP Police Constable Result + writ PET"
+  ],
+  [
+   26268,
+   "UCO Bank Apprentice Result + search box"
+  ],
+  [
+   1404,
+   "RPSC 2nd Grade Teacher Result (subject table)"
   ]
  ],
  "skipped": [
@@ -2965,6 +2973,14 @@
   {
    "id": 37457,
    "why": "BSF Water Wing 2024 result: advertisement (01.06.2024) not reachable on rectt.bsf.gov.in (JS portal), fees / category vacancies cannot be verified for a rebuild"
+  },
+  {
+   "id": 899,
+   "why": "India Post GDS 1st merit list post duplicates 12693 (rebuilt 26.12 as GDS Merit List 2026 with List-I) - ask user: merge/redirect (URL change) or keep"
+  },
+  {
+   "id": 6482,
+   "why": "DSSSB Result hub page (tentative result schedule + many posts) - ask user how to format hub pages (like 36902 Army hub)"
   }
  ],
  "followup_rootOk": [
@@ -3113,10 +3129,6 @@
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [],
   "6": [
-   26268,
-   1404,
-   899,
-   6482,
    13393,
    2262,
    18981,
