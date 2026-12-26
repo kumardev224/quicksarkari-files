@@ -2290,7 +2290,8 @@
   12233,
   12116,
   12082,
-  11568
+  11568,
+  2861
  ],
  "skipped": [
   [
@@ -2397,6 +2398,10 @@
   {
    "id": 11568,
    "note": "UPSSSC Asst Boring Technician 04-Exam/2026: main exam 12.07.2026; answer key / result not traceable on upsssc.gov.in (dropdown pages) - re-check later stage."
+  },
+  {
+   "id": 2861,
+   "note": "BFUHS Staff Nurse BFU-26/06 moved to Result (cat 6), fi 41397, roll search widget (14384 rows), 6 branded PDFs on .org 1592-1597. Final selection list not found on BFUHS page as of 26.12."
   }
  ],
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
@@ -2712,7 +2717,6 @@
   "6_count": 330,
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [
-   2861,
    7795,
    11305,
    8266,
