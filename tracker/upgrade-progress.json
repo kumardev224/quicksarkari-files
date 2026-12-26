@@ -2466,6 +2466,18 @@
   [
    36206,
    "UPESSC Special TET Result"
+  ],
+  [
+   36042,
+   "BPSC Prosecution Officer Result"
+  ],
+  [
+   35779,
+   "RRB Group D Score Card"
+  ],
+  [
+   35594,
+   "RRB Group D Result (PET shortlist)"
   ]
  ],
  "skipped": [
@@ -3056,11 +3068,6 @@
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [],
   "6": [
-   36042,
-   35974,
-   35779,
-   6459,
-   35594,
    6413,
    35206,
    35014,
@@ -3333,7 +3340,9 @@
    22947,
    37708,
    14479,
-   36902
+   36902,
+   35974,
+   6459
   ]
  },
  "method_note_26dec": "Recent (Dec 2026) result posts already in QS layout: use window._patch(id,spec) in seed to add missing LU/vacancy/Hindi/Other/Related/FAQs/Source and fix Official Website via spec.extra=_offx(url,label) — keeps custom zone/search tables. Older posts: full QSB rebuild.",
@@ -3342,6 +3351,9 @@
   "37708": "UP PET 2026 result post (old format) — check if PET result declared on upsssc.gov.in (homepage news), then full rebuild",
   "14479": "PSSSB Vet Inspector final CML (28-page PDF): needs roll-number search box + full rebuild; 310 posts (increased from 150) — get the increase notice for category split",
   "36902": "Indian Army Final Result hub page (not one recruitment) — ask user how to format; placeholder \"will be updated\" lint",
-  "25614-followup": "add roll-number search boxes for Warder / Matron CML PDFs"
+  "25614-followup": "add roll-number search boxes for Warder / Matron CML PDFs",
+  "35974": "SBI Clerk prelims cutoff: sbi.bank.in returned 404 on 26.12 - recheck stage (mains result?) and rebuild; notif: regular 7680 + backlog 1444 = 9124, fee 750/nil",
+  "6459": "SBI Clerk prelims result: same as 35974 (SBI site 404 on 26.12)",
+  "11835-link": "BPSC APO notification post (cat 3, old format) should get a top Important Links row to result post 36042"
  }
 }
