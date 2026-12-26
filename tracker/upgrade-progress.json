@@ -2876,6 +2876,10 @@
   {
    "id": 38891,
    "why": "BSF SMT Workshop & Kennelman 2024 result: advertisement (Employment News 18.05.2024) not reachable on rectt.bsf.gov.in, vacancy/age/fee section cannot be sourced"
+  },
+  {
+   "id": 37457,
+   "why": "BSF Water Wing 2024 result: advertisement (01.06.2024) not reachable on rectt.bsf.gov.in (JS portal), fees / category vacancies cannot be verified for a rebuild"
   }
  ],
  "followup_rootOk": [
@@ -3024,7 +3028,6 @@
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [],
   "6": [
-   37457,
    3462,
    14479,
    36902,
