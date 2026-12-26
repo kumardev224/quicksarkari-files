@@ -2406,6 +2406,10 @@
   [
    39690,
    "IAF Agniveervayu 02/2027 Phase-I result (patched)"
+  ],
+  [
+   39687,
+   "IAF Airmen Medical Assistant 02/2027 Phase-I result (patched)"
   ]
  ],
  "skipped": [
@@ -2987,7 +2991,6 @@
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [],
   "6": [
-   39687,
    39668,
    39639,
    39518,
