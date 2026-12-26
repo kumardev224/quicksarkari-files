@@ -2442,6 +2442,10 @@
   [
    3462,
    "Delhi HC Court Attendant DV list (full rebuild; no newer stage on DHC 26.12)"
+  ],
+  [
+   25614,
+   "PSSSB Jail Warder & Matron CML (patched)"
   ]
  ],
  "skipped": [
@@ -3032,10 +3036,7 @@
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [],
   "6": [
-   14479,
-   36902,
    21406,
-   25614,
    13433,
    12895,
    21384,
@@ -3315,12 +3316,17 @@
    339,
    226,
    22947,
-   37708
+   37708,
+   14479,
+   36902
   ]
  },
  "method_note_26dec": "Recent (Dec 2026) result posts already in QS layout: use window._patch(id,spec) in seed to add missing LU/vacancy/Hindi/Other/Related/FAQs/Source and fix Official Website via spec.extra=_offx(url,label) \u2014 keeps custom zone/search tables. Older posts: full QSB rebuild.",
  "retry_notes": {
   "22947": "RSSB site HTTP 500 on 26.12 \u2014 recheck Forester final result stage",
-  "37708": "UP PET 2026 result post (old format) \u2014 check if PET result declared on upsssc.gov.in (homepage news), then full rebuild"
+  "37708": "UP PET 2026 result post (old format) \u2014 check if PET result declared on upsssc.gov.in (homepage news), then full rebuild",
+  "14479": "PSSSB Vet Inspector final CML (28-page PDF): needs roll-number search box + full rebuild; 310 posts (increased from 150) \u2014 get the increase notice for category split",
+  "36902": "Indian Army Final Result hub page (not one recruitment) \u2014 ask user how to format; placeholder \"will be updated\" lint",
+  "25614-followup": "add roll-number search boxes for Warder / Matron CML PDFs"
  }
 }
