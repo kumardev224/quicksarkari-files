@@ -2345,7 +2345,9 @@
   1413,
   1175,
   1623,
-  1378
+  1378,
+  605,
+  722
  ],
  "skipped": [
   [
@@ -2501,7 +2503,8 @@
   "6622 ECGC PO final list (30) linked to official ECGC PDFs (server cannot fetch ecgc; no date on list), moved to Result",
   "8281 UP Police Computer Operator: no newer stage found (exam proposed Oct/Nov 2026)",
   "7957 Nainital Bank: separate later SO recruitment (Scale I-III, online test 04.10.2026, interview 26-28.10.2026, result out) has no post on site",
-  "2519 Union Bank Wealth Manager: recruitment cancelled 17.03.2026; post kept in Admit Card category (no 'cancelled' category) - user may want a different category"
+  "2519 Union Bank Wealth Manager: recruitment cancelled 17.03.2026; post kept in Admit Card category (no 'cancelled' category) - user may want a different category",
+  "437 IOB LBO 2025 exam-date post duplicates 722 (same small recruitment, now final result) - merging/redirecting needs user's permission"
  ],
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ... | Latest Jobs queue finished; now Admit Card (cat 4) modified_before 2026-12-20, modified desc, skipping posts already with Hindi + FAQs",
@@ -2741,6 +2744,10 @@
   {
    "id": 3448,
    "why": "UPSC CSE 2025 Mains AC: no CSE 2025 mains result / final result posts on site (34951 / 19140 are CSE 2026) - suggest result posts"
+  },
+  {
+   "id": 1199,
+   "why": "UPPSC LT Grade TGT 2025 (A-5/E-1/2025, 7466): the post's notification and exam-date PDFs on quicksarkari.com return 404 and UPPSC no longer lists the advt; prelims-qualified lists are in post 10606 - needs the notification PDF to rebuild"
   }
  ],
  "followup_rootOk": [
@@ -2890,14 +2897,11 @@
   "4": [
    1683,
    1318,
-   1199,
    1031,
    1019,
    903,
-   722,
    630,
    611,
-   605,
    446,
    437,
    403,
