@@ -3,11 +3,13 @@ seo_title: सीएम कमल योजना: दूसरी किस्�
 summary: उत्तर प्रदेश की सीएम कमल योजना में एक करोड़ महिलाओं को पहली किस्त मिल चुकी है। दूसरी किस्त अपने आप नहीं आएगी। आवेदन 25 दिसंबर के बाद भी जारी हैं।
 cat: desh
 date: 2026-12-27 18:22
-image: cm-kamal-yojana-second-instalment-one-crore-women-up.webp
-image_alt: सीएम कमल योजना की दूसरी किस्त पर ग्राफ़िक
-credit: ग्राफ़िक: प्रदेश एजेंडा
 sources: Business Standard Hindi|https://hindi.business-standard.com/personal-finance/up-cm-kamal-yojana-first-installment-released-pm-modi-rs-10000-second-installment-eligibility-id-17950537206/;;Amar Ujala|https://www.amarujala.com/lucknow/yogi-adityanath-launch-of-cm-kamal-yojana-portal-three-crore-eligible-women-to-receive-direct-benefits-2026-12-14;;Amar Ujala|https://www.amarujala.com/video/education/video-chief-minister-kamal-yojana-no-deadline-for-applications-women-can-apply-even-after-december-25-2026-12-24;;UP Tak|https://www.uptak.in/apna-up/story/pm-modi-varanasi-visit-cm-kamal-yojana-first-installment-10000-women-3571766-2026-12-22
 tags: सीएम कमल योजना, उत्तर प्रदेश, योगी आदित्यनाथ, महिला योजना
+image: cm-kamal-yojana-second-instalment-one-crore-women-up-v3.webp
+photo: cm-kamal-yojana-second-instalment-one-crore-women-up-v3-photo.webp
+credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
+caption: सांकेतिक तस्वीर
+image_alt: रंगीन साड़ी में मुस्कुराती ग्रामीण महिला
 ---
 उत्तर प्रदेश की सीएम कमल योजना में करीब एक करोड़ महिलाओं के बैंक खातों में 10-10 हजार रुपये पहुंच चुके हैं। प्रधानमंत्री नरेंद्र मोदी ने 22 दिसंबर को वाराणसी से योजना की पहली किस्त जारी की थी। अब सबसे ज़्यादा सवाल दूसरी किस्त को लेकर हैं।
 

@@ -1,17 +1,18 @@
 cat: desh
 district: 
 date: 2026-12-27 16:22
-image: chinakuri-coal-mine-blast-36-bodies-recovered-v2.webp
 tags: चिनाकुड़ी खदान, कोयला खदान हादसा, पश्चिम बंगाल, NDRF
 caption: झारखंड के धनबाद की एक कोयला खदान (फ़ाइल फोटो)
-image_alt: धनबाद की एक खुली कोयला खदान
-credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 title: चिनाकुड़ी खदान हादसा: 50 मौतों की पुष्टि, 36 शव निकाले गए, पानी भरी खदान में तलाश जारी
 seo_title: चिनाकुड़ी कोयला खदान हादसा: 50 मौतें, मुआवजा और जांच
 summary: पश्चिम बंगाल की चिनाकुड़ी कोयला खदान में 13 दिसंबर को हुए धमाके में 50 लोगों की मौत की पुष्टि हो चुकी है। 36 शव निकाले गए हैं। बाकी तक पहुंचने के लिए खदान से पानी निकाला जा रहा है।
 updated: 2026-12-27 16:41
 correction: पहले छपी खबर में सिर्फ निकाले गए 36 शवों की संख्या दी गई थी। अब मौतों का पुष्ट आंकड़ा 50 जोड़ा गया है।
 sources: Asianet Newsable (ANI)|https://newsable.asianetnews.com/india/chinakuri-mine-rescue-operation-continues-amidst-pumping-efforts-articleshow-7fte5fa;;Down To Earth|https://www.downtoearth.org.in/amp/story/mining/chinakuri-coal-mine-explosion-death-toll-rises-to-50-as-rescue-operations-continue;;Khaleej Times (AFP)|https://www.khaleejtimes.com/asia/india-chinakuri-coal-mine-families-clash-police-compensation-cuts-rescue-delays;;पत्रिका|https://www.patrika.com/national-news/west-bengal-chinakuri-coal-mine-blast-ecl-jobs-21275581
+image: chinakuri-coal-mine-blast-36-bodies-recovered-v3.webp
+photo: chinakuri-coal-mine-blast-36-bodies-recovered-v3-photo.webp
+credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
+image_alt: झारखंड की एक कोयला खदान की फ़ाइल फोटो
 ---
 पश्चिम बंगाल के आसनसोल के पास चिनाकुड़ी कोयला खदान में हुए धमाके के दो हफ्ते बाद भी बचाव दल का काम पूरा नहीं हुआ है। हादसे में 50 लोगों की मौत की पुष्टि हो चुकी है। इनमें से 36 शव बाहर निकाले गए हैं। कुछ शव पानी भरे हिस्सों में दिखे हैं, जिन तक अभी पहुंचा नहीं जा सका है।
 

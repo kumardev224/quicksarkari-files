@@ -3,12 +3,13 @@ seo_title: हरियाणा स्कूल छुट्टियां ज
 summary: हरियाणा के सभी सरकारी और निजी स्कूलों में 1 से 15 जनवरी तक सर्दी की छुट्टियां रहेंगी। स्कूल शनिवार, 16 जनवरी को खुलेंगे। दिल्ली, यूपी और केंद्रीय विद्यालयों की तारीखें अलग हैं।
 cat: shiksha
 date: 2026-12-27 18:20
-image: haryana-school-winter-holidays-1-to-15-january-2027.webp
 image_alt: लुधियाना में खेतों के बीच स्कूल की इमारत
 caption: पंजाब के लुधियाना का एक स्कूल (फ़ाइल फोटो)
-credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 sources: पंजाब केसरी|https://haryana.punjabkesari.in/haryana/news/winter-holidays-winter-break-announced-for-schools-in-haryana-government-iss-2411458;;MP Breaking News|https://www.mpbreakingnews.in/hariyana/haryana-schools-winter-vacation-1-to-15-january-2027-950640;;Quick Sarkari|https://quicksarkari.com/haryana-school-winter-vacation-2027/;;IBC24|https://www.ibc24.in/country/winter-vacation-2027-school-holidays-delhi-haryana-up-dates-3867228.html
 tags: हरियाणा स्कूल छुट्टी, शीतकालीन अवकाश, स्कूल कब खुलेंगे
+image: haryana-school-winter-holidays-1-to-15-january-2027-v3.webp
+photo: haryana-school-winter-holidays-1-to-15-january-2027-v3-photo.webp
+credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
 हरियाणा के स्कूली बच्चों का नया साल छुट्टियों से शुरू होगा। प्रदेश के सभी सरकारी और निजी स्कूल 1 जनवरी से 15 जनवरी 2027 तक बंद रहेंगे। विद्यालय शिक्षा निदेशालय ने इसका आदेश 21 दिसंबर को जारी किया था।
 

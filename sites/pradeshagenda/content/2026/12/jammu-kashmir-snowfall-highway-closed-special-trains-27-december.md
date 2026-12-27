@@ -4,11 +4,12 @@ summary: भारी बर्फबारी और हिमस्खलन �
 cat: desh
 district: 
 date: 2026-12-27 16:24
-image: jammu-kashmir-snowfall-highway-closed-special-trains-27-december-v2.webp
 sources: The Statesman (IANS)|https://www.thestatesman.com/india/j-kashmir-red-alert-highways-closed-1503679094.html;;The Kashmir Images|https://thekashmirimages.com/2026/12/27/with-flights-grounded-highways-closed-over-11000-passengers-travel-safely-amid-bad-weather-through-regular-special-trains/;;Oneindia|https://www.oneindia.com/india/kashmir-snowfall-turns-deadly-9-killed-tourists-among-victims-as-avalanches-disrupt-travel-8301215.html;;उदयपुर किरण|https://udaipurkiran.com/jammu-kashmir-weather-red-alert-nine-dead-december-27-2026/
 tags: जम्मू-कश्मीर, बर्फबारी, हिमस्खलन, स्पेशल ट्रेन
 caption: सांकेतिक तस्वीर
 image_alt: बर्फ से ढकी गाड़ियां और मकान
+image: jammu-kashmir-snowfall-highway-closed-special-trains-27-december-v3.webp
+photo: jammu-kashmir-snowfall-highway-closed-special-trains-27-december-v3-photo.webp
 credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
 जम्मू-कश्मीर और लद्दाख में भारी बर्फबारी और बारिश से जुड़े हादसों में कम से कम 10 लोगों की जान जा चुकी है। समाचार एजेंसी IANS के रविवार के आंकड़ों के मुताबिक नौ लोग अब भी लापता हैं।

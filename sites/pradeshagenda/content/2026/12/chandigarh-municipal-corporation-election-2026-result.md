@@ -3,15 +3,16 @@ summary: दोबारा मतदान के बाद वार्ड 19 
 cat: rajniti
 district: 
 date: 2026-12-27 16:23
-image: chandigarh-municipal-corporation-election-2026-result-v2.webp
 sources: The Tribune|https://www.tribuneindia.com/news/chandigarh/chandigarh-mc-poll-evm-glitch-stalls-ward-no-19-result-repoll-at-one-booth-today/;;The Federal|https://thefederal.com/category/states/north/punjab/chandigarh-civic-polls-bjp-sad-sweep-aap-suffers-setback-267586;;The Tribune लाइव|https://www.tribuneindia.com/liveblog/chandigarh/chandigarh-mc-poll-results-vote-counting-begins-at-9-centres/
 tags: चंडीगढ़ नगर निगम चुनाव, BJP, कांग्रेस, AAP, चुनाव परिणाम
 caption: चंडीगढ़ का ओपन हैंड स्मारक (फ़ाइल फोटो)
 image_alt: चंडीगढ़ का ओपन हैंड स्मारक परिसर
-credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 title: चंडीगढ़ नगर निगम चुनाव: वार्ड 19 में AAP की 277 वोट से जीत, BJP गठबंधन 18 पर, बहुमत से एक कदम दूर
 updated: 2026-12-27 18:23
 correction: पहले छपी खबर में सदन का बहुमत 18 लिखा गया था। सांसद के वोट समेत सही आंकड़ा 19 है।
+image: chandigarh-municipal-corporation-election-2026-result-v3.webp
+photo: chandigarh-municipal-corporation-election-2026-result-v3-photo.webp
+credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
 चंडीगढ़ नगर निगम के आखिरी बचे वार्ड का नतीजा भी आ गया है। वार्ड 19 में आम आदमी पार्टी के ललित मोहन ने कांग्रेस की सोनिया चंदेरवाल को 277 वोट से हरा दिया। यहां एक बूथ पर रविवार को दोबारा मतदान हुआ था।
 

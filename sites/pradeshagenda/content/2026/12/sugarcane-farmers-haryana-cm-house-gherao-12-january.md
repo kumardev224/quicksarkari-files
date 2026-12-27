@@ -4,11 +4,12 @@ summary: कुरुक्षेत्र की पंचायत में �
 cat: kisan
 district: kurukshetra
 date: 2026-12-27 16:26
-image: sugarcane-farmers-haryana-cm-house-gherao-12-january-v2.webp
 sources: गांव जंक्शन|https://www.gaonjunction.com/khabar-junction/demand-to-set-sugarcane-price-at-600-farmers-to-lay-siege-to-cm-s-residence-on-january-12;;उदयपुर टाइम्स|https://udaipurtimes.com/hindi/a-big-gift-to-sugarcane-farmers-from-the-naib-government-in/cid19727814.htm
 tags: गन्ना किसान, गन्ने का भाव, कुरुक्षेत्र, किसान आंदोलन
 caption: सांकेतिक तस्वीर
 image_alt: गन्ने का खेत
+image: sugarcane-farmers-haryana-cm-house-gherao-12-january-v3.webp
+photo: sugarcane-farmers-haryana-cm-house-gherao-12-january-v3-photo.webp
 credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
 हरियाणा के गन्ना किसान 12 जनवरी को चंडीगढ़ में मुख्यमंत्री नायब सिंह सैनी के आवास का घेराव करेंगे। यह फैसला शनिवार, 26 दिसंबर को कुरुक्षेत्र में हरियाणा सांझा संघर्ष मोर्चा की किसान पंचायत में हुआ।

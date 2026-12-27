@@ -3,11 +3,13 @@ seo_title: 8वां वेतन आयोग: फिटमेंट फैक
 summary: केंद्र ने 27 दिसंबर तक आठवें वेतन आयोग का कोई फिटमेंट फैक्टर तय नहीं किया है। आयोग की रिपोर्ट मई 2027 के आसपास आनी है। अलग-अलग मांग और अनुमान पर सैलरी कितनी बनेगी, समझिए।
 cat: desh
 date: 2026-12-27 18:16
-image: 8th-pay-commission-report-may-2027-salary-calculation.webp
-image_alt: आठवें वेतन आयोग पर ग्राफ़िक
-credit: ग्राफ़िक: प्रदेश एजेंडा
 sources: Upstox|https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-from-level-1-to-18-how-much-can-basic-pay-rise-under-5-fitment-factor-scenarios/article-205322/;;PSU Connect|https://www.psuconnect.in/news/8th-pay-commission-latest-update-december-2026-when-will-the-report-come-and-salary-hike-begin/68928;;Savvy HRMS|https://savvyhrms.com/blog/8th-pay-commission/;;Careers360|https://news.careers360.com/cabinet-approves-tor-of-8th-pay-commission-benefit-50-lakh-employees-and-69-lakh-pensioners/amp
 tags: 8वां वेतन आयोग, फिटमेंट फैक्टर, केंद्रीय कर्मचारी, महंगाई भत्ता
+image: 8th-pay-commission-report-may-2027-salary-calculation-v3.webp
+photo: 8th-pay-commission-report-may-2027-salary-calculation-v3-photo.webp
+credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
+caption: सांकेतिक तस्वीर
+image_alt: 500 रुपये के नोट और सिक्के
 ---
 केंद्र सरकार के कर्मचारियों को आठवें वेतन आयोग की सिफारिशों के लिए अभी इंतज़ार करना होगा। 27 दिसंबर 2026 तक सरकार ने कोई फिटमेंट फैक्टर, नई न्यूनतम सैलरी या वेतन तालिका घोषित नहीं की है। सोशल मीडिया पर चल रहे आंकड़े मांग या अनुमान हैं, फैसला नहीं।
 

@@ -3,12 +3,13 @@ seo_title: सोने का भाव आज 27 दिसंबर 2026: 22 �
 summary: रविवार को सोने की कीमत लगातार दूसरे दिन स्थिर रही। 24 कैरेट सोना 1,27,260 और 22 कैरेट 1,16,650 रुपये प्रति 10 ग्राम है। दिल्ली में भाव थोड़ा ज़्यादा है।
 cat: business
 date: 2026-12-27 18:17
-image: gold-price-today-27-december-2026-22k-24k-delhi.webp
 image_alt: सोने का कड़ा
 caption: सांकेतिक तस्वीर
-credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 sources: Goodreturns|https://www.goodreturns.in/gold/gold-rate-today-in-india-unchanged-for-2nd-day-check-city-wise-22k-24k-18k-gold-prices-on-decemb-1556629.html;;Goodreturns दिल्ली|https://www.goodreturns.in/gold-rates/delhi.html;;DNA|https://www.dnaindia.com/personal-finance/report-gold-silver-prices-today-december-27-2026-check-city-wise-rates-in-delhi-mumbai-chennai-kolkata-and-more-3226055;;News Karnataka|https://newskarnataka.com/finance/gold-rate-today-december-27-bengaluru-and-india/27122026/
 tags: सोने का भाव, गोल्ड रेट, 22 कैरेट, 24 कैरेट, हॉलमार्क
+image: gold-price-today-27-december-2026-22k-24k-delhi-v3.webp
+photo: gold-price-today-27-december-2026-22k-24k-delhi-v3-photo.webp
+credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
 साल के आखिरी रविवार, 27 दिसंबर को सोने की कीमत में कोई बदलाव नहीं हुआ। यह लगातार दूसरा दिन है जब भाव वहीं टिका है। Goodreturns के मुताबिक देश में 24 कैरेट सोना 12,726 रुपये और 22 कैरेट सोना 11,665 रुपये प्रति ग्राम पर है।
 

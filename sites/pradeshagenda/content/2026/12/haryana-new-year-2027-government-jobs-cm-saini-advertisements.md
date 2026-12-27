@@ -4,11 +4,13 @@ summary: मुख्यमंत्री नायब सिंह सैन�
 cat: haryana
 district: kurukshetra
 date: 2026-12-27 18:50
-image: haryana-new-year-2027-government-jobs-cm-saini-advertisements.webp
-image_alt: हरियाणा में नए साल की सरकारी भर्तियों पर ग्राफ़िक
-credit: ग्राफ़िक: प्रदेश एजेंडा
 sources: Garima Times|https://garimatimes.in/massive-recruitment-for-government-jobs-in-haryana-in-the-new-year-cm-saini-says-the-government-will-issue-a-large-number-of-job-advertisements/;;Nation Press|https://www.nationpress.com/national/cm-saini-hssc-calendar-till-march-2027;;Him Satta|https://himsatta.com/haryana-government-accelerates-recruitment-drive-hssc-prepares-cet-stage-ii-for-14000-posts-8000-more-vacancies-expected/;;Adda247|https://www.adda247.com/exams/haryana/hssc-exam-calendar/;;Mission Gyan|https://blog.missiongyan.com/hssc-group-c-exam-date-2026/
 tags: हरियाणा सरकारी नौकरी, नायब सिंह सैनी, HSSC, CET, कुरुक्षेत्र
+image: haryana-new-year-2027-government-jobs-cm-saini-advertisements-v3.webp
+photo: haryana-new-year-2027-government-jobs-cm-saini-advertisements-v3-photo.webp
+credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
+caption: सांकेतिक तस्वीर
+image_alt: लाइब्रेरी में किताब पढ़ती छात्रा
 ---
 हरियाणा में नए साल में सरकारी नौकरियों के लिए बड़ी संख्या में विज्ञापन जारी किए जाएंगे। मुख्यमंत्री नायब सिंह सैनी ने रविवार, 27 दिसंबर को कुरुक्षेत्र के बीड़ सुजरा गांव में एक कार्यक्रम के दौरान यह बात कही।
 

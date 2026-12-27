@@ -4,12 +4,13 @@ summary: हरियाणा अध्यापक पात्रता प�
 cat: shiksha
 district: bhiwani
 date: 2026-12-27 16:28
-image: htet-2026-exam-level-1-level-2-answer-key-v2.webp
 tags: HTET 2026, हरियाणा बोर्ड, आंसर की, शिक्षक भर्ती
 caption: सांकेतिक तस्वीर
 image_alt: मेज़ पर बैठकर लिखती एक छात्रा
-credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 sources: The Tribune|https://www.tribuneindia.com/news/haryana/haryana-2-4-lakh-candidates-set-to-take-htet-on-dec-26-27/;;Careers360|https://competition.careers360.com/exams/htet;;Career Power|https://www.careerpower.in/blog/htet-answer-key-2025;;AglaSem|https://news.aglasem.com/htet-answer-key-2026-download-bseh-org-in-prt-tgt-pgt/
+image: htet-2026-exam-level-1-level-2-answer-key-v3.webp
+photo: htet-2026-exam-level-1-level-2-answer-key-v3-photo.webp
+credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
 हरियाणा अध्यापक पात्रता परीक्षा (HTET) 2026 का रविवार को दूसरा और आखिरी दिन है। सुबह की पाली में लेवल-2 यानी TGT का पेपर रखा गया। दोपहर 3 बजे से शाम 5:30 बजे तक लेवल-1 यानी PRT की परीक्षा का समय है। लेवल-3 यानी PGT का पेपर शनिवार को था।
 

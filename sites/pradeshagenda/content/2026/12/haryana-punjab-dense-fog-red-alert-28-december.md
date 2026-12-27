@@ -4,12 +4,13 @@ summary: मौसम विभाग ने 28 दिसंबर के लि
 cat: mausam
 district: 
 date: 2026-12-27 16:29
-image: haryana-punjab-dense-fog-red-alert-28-december-v2.webp
 sources: UNI|https://www.uniindia.com/north-india/weather-punjab-haryana-dense-fog-imd/290937;;India TV|https://www.indiatvnews.com/news/india/imd-weather-warning-heavy-rain-snow-likely-in-j-k-himachal-hail-forecast-in-punjab-uttarakhand-2026-12-26-1062892;;उदयपुर किरण|https://udaipurkiran.com/haryana-punjab-weather-rain-orange-alert-december-27-2026/
 tags: मौसम, कोहरा, हरियाणा, रेड अलर्ट, बारिश
 top: 1
 caption: सोनीपत में हाईवे पर कोहरा (फ़ाइल फोटो)
 image_alt: सोनीपत में कोहरे से ढका हाईवे और गाड़ी
+image: haryana-punjab-dense-fog-red-alert-28-december-v3.webp
+photo: haryana-punjab-dense-fog-red-alert-28-december-v3-photo.webp
 credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
 हरियाणा और पंजाब में सोमवार, 28 दिसंबर की सुबह सफर मुश्किल हो सकता है। मौसम विभाग ने दोनों राज्यों के 18 ज़िलों में घने से बहुत घने कोहरे का रेड अलर्ट जारी किया है। विभाग के चंडीगढ़ केंद्र ने कहा है कि कोहरे से सड़क, रेल और हवाई यातायात प्रभावित हो सकता है।

@@ -4,12 +4,13 @@ summary: प्रधानमंत्री नरेंद्र मोदी
 cat: desh
 district: 
 date: 2026-12-27 16:21
-image: pm-modi-chief-secretaries-conference-delhi-december-2026-v2.webp
 tags: मुख्य सचिव सम्मेलन, नरेंद्र मोदी, विकसित भारत 2047
 caption: नई दिल्ली में केंद्रीय सचिवालय की इमारत (फ़ाइल फोटो)
 image_alt: नई दिल्ली में केंद्रीय सचिवालय की इमारत
-credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 sources: DD News|https://ddnews.gov.in/en/pm-modi-to-chair-sixth-national-conference-of-chief-secretaries-in-delhi-on-december-26-27/;;PM India|https://www.pmindia.gov.in/en/news_updates/pm-to-chair-sixth-national-conference-of-chief-secretaries-in-delhi-on-26-27-december/?comment=disable
+image: pm-modi-chief-secretaries-conference-delhi-december-2026-v3.webp
+photo: pm-modi-chief-secretaries-conference-delhi-december-2026-v3-photo.webp
+credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
 राज्यों के सबसे बड़े अफसर दो दिन से दिल्ली में एक साथ बैठे हैं। मुख्य सचिवों के छठे राष्ट्रीय सम्मेलन का रविवार को दूसरा और आखिरी दिन है। इसकी अध्यक्षता प्रधानमंत्री नरेंद्र मोदी कर रहे हैं।
 

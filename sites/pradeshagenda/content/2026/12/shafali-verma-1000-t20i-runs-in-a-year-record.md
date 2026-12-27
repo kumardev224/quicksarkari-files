@@ -4,11 +4,12 @@ summary: शेफाली वर्मा महिला टी20 अंत�
 cat: khel
 district: rohtak
 date: 2026-12-27 16:27
-image: shafali-verma-1000-t20i-runs-in-a-year-record-v2.webp
 sources: myKhel|https://www.mykhel.com/cricket/shafali-verma-creates-history-becomes-first-batter-to-score-1-000-runs-in-a-calendar-year-in-women-463157.html;;CricToday|https://crictoday.com/news/shafali-verma-first-to-1000-womens-t20i-runs-in-2026-12952893;;IndiaSportsHub|https://www.indiasportshub.com/articles/shafali-verma-smashes-61-after-historic-1-000-run-milestone-as-india-beat-south-africa-in-benoni
 tags: शेफाली वर्मा, महिला क्रिकेट, भारत बनाम दक्षिण अफ्रीका, रोहतक
 caption: सांकेतिक तस्वीर
 image_alt: रात में रोशनी से जगमगाता क्रिकेट स्टेडियम
+image: shafali-verma-1000-t20i-runs-in-a-year-record-v3.webp
+photo: shafali-verma-1000-t20i-runs-in-a-year-record-v3-photo.webp
 credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
 रोहतक की शेफाली वर्मा ने महिला क्रिकेट में ऐसा रिकॉर्ड बनाया है जो अब तक किसी के नाम नहीं था। वे टी20 अंतरराष्ट्रीय में एक ही साल में 1000 रन पूरे करने वाली दुनिया की पहली महिला बल्लेबाज़ बन गई हैं।

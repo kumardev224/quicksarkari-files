@@ -3,12 +3,13 @@ seo_title: 1 जनवरी 2027 से नए नियम: बैंक, What
 summary: नए साल से बैंक, मैसेजिंग ऐप और क्रेडिट कार्ड से जुड़े कई नियम बदल रहे हैं। 500 रुपये तक के लेनदेन पर SMS बंद हो सकता है और ठगी के शिकार लोगों को मुआवजा मिल सकेगा।
 cat: business
 date: 2026-12-27 18:21
-image: new-rules-from-1-january-2027-bank-sms-whatsapp-credit-card.webp
-image_alt: लैपटॉप की स्क्रीन
-caption: सांकेतिक तस्वीर
-credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 sources: News24|https://hindi.news24online.com/business/new-rules-from-1-january-2027-upi-whatsapp-sim-binding-credit-card-itr/1879338;;Prabhat Khabar|https://www.prabhatkhabar.com/state/uttar-pradesh/new-year-2027-5-major-changes-lpg-banking-credit-card-ac-prices-details;;Navbharat Live|https://navbharatlive.com/business/rules-changing-from-1-january-2027-upi-sms-whatsapp-sim-binding-credit-card-lpg-kns18
 tags: नए नियम 2027, RBI, SMS अलर्ट, WhatsApp SIM बाइंडिंग, क्रेडिट कार्ड
+image: new-rules-from-1-january-2027-bank-sms-whatsapp-credit-card-v3.webp
+photo: new-rules-from-1-january-2027-bank-sms-whatsapp-credit-card-v3-photo.webp
+credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
+caption: सांकेतिक तस्वीर
+image_alt: फोन पर बात करती महिला
 ---
 नए साल के पहले दिन से बैंक खाते, क्रेडिट कार्ड और मोबाइल ऐप से जुड़े कई नियम बदल रहे हैं। इनमें से कुछ रिज़र्व बैंक के हैं और कुछ अलग-अलग बैंकों के अपने फैसले हैं। आप पर कौन सा लागू होगा, यह आपके बैंक और कार्ड पर निर्भर करता है।
 

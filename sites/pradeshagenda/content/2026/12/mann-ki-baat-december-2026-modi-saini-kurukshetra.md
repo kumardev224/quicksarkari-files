@@ -4,12 +4,13 @@ summary: प्रधानमंत्री नरेंद्र मोदी
 cat: desh
 district: kurukshetra
 date: 2026-12-27 17:35
-image: mann-ki-baat-december-2026-modi-saini-kurukshetra.webp
 tags: मन की बात, नरेंद्र मोदी, नायब सिंह सैनी, कुरुक्षेत्र
 caption: सांकेतिक तस्वीर
 image_alt: माइक्रोफोन की सांकेतिक तस्वीर
-credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 sources: PTI, The Pioneer|https://dailypioneer.com/india/india-8-per-cent-economic-growth-agricultural-output-2026-modi-mann-ki-baat;;India TV|https://www.indiatvnews.com/news/india/mann-ki-baat-141st-episode-pm-modi-addresses-nation-today-key-highlights-2026-12-27-1062963;;Khaskhabar|https://www.khaskhabar.com/local/haryana/chandigarh-news/news-global-markets-are-now-open-to-india-this-has-been-made-possible-under-the-prime-ministers-leadership-nayab-singh-saini-news-hindi-1-871132-KKN.html;;UNI Varta|https://univarta.com/%E0%A4%9A%E0%A4%82%E0%A4%A1%E0%A5%80%E0%A4%97%E0%A5%9D/%E0%A4%AE%E0%A4%A8-%E0%A4%95%E0%A5%80-%E0%A4%AC%E0%A4%BE%E0%A4%A4-%E0%A4%B8%E0%A5%88%E0%A4%A8%E0%A5%80/291043
+image: mann-ki-baat-december-2026-modi-saini-kurukshetra-v3.webp
+photo: mann-ki-baat-december-2026-modi-saini-kurukshetra-v3-photo.webp
+credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
 प्रधानमंत्री नरेंद्र मोदी ने रविवार, 27 दिसंबर को साल 2026 की आखिरी मन की बात की। 141वीं कड़ी में उन्होंने अर्थव्यवस्था, खेती, खेल, विरासत और वन्यजीवों से जुड़ी इस साल की उपलब्धियां गिनाईं।
 

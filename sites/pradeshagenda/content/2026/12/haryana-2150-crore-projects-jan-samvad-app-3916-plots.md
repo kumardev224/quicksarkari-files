@@ -4,12 +4,13 @@ summary: मुख्यमंत्री नायब सिंह सैन�
 cat: haryana
 district: panchkula
 date: 2026-12-27 18:19
-image: haryana-2150-crore-projects-jan-samvad-app-3916-plots.webp
 image_alt: निर्माणाधीन इमारत पर काम करते मज़दूर
 caption: सांकेतिक तस्वीर
-credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 sources: Chandigarh City News|https://www.chandigarhcitynews.com/haryana-gets-dev-projects-worth-over-rs-2150-cr-on-good-governance-day-cm/;;UNI|https://www.uniindia.com/north-india/politics-haryana-governance-drive-project/288913;;NewsBytes|https://www.newsbytesapp.com/news/india/haryana-cm-unveils-rs2150cr-package-for-roads-schools-hospitals-farms/tldr
 tags: हरियाणा सरकार, नायब सिंह सैनी, जन संवाद ऐप, ग्रामीण आवास योजना
+image: haryana-2150-crore-projects-jan-samvad-app-3916-plots-v3.webp
+photo: haryana-2150-crore-projects-jan-samvad-app-3916-plots-v3-photo.webp
+credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
 हरियाणा में 2,150 करोड़ रुपये से ज़्यादा की विकास परियोजनाओं का उद्घाटन और शिलान्यास हुआ है। मुख्यमंत्री नायब सिंह सैनी ने शुक्रवार, 25 दिसंबर को पंचकूला में सुशासन दिवस के राज्य स्तरीय कार्यक्रम में इनकी शुरुआत की। यह दिन पूर्व प्रधानमंत्री अटल बिहारी वाजपेयी की जयंती पर मनाया जाता है।
 

@@ -3,12 +3,13 @@ seo_title: पीएम किसान 25वीं किस्त: कब आ�
 summary: पीएम किसान की 24वीं किस्त 30 अक्टूबर को आई थी। 25वीं किस्त दिसंबर से मार्च के बीच आनी है और सरकार ने तारीख घोषित नहीं की है। ई-केवाईसी और ज़मीन का रिकॉर्ड अधूरा हो तो पैसा रुक सकता है।
 cat: kisan
 date: 2026-12-27 18:15
-image: pm-kisan-25th-instalment-date-february-2027-status.webp
 image_alt: सरसों के खेत में खड़ा किसान
 caption: सांकेतिक तस्वीर
-credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 sources: Angel One|https://www.angelone.in/news/government-schemes/pradhan-mantri-kisan-samman-nidhi-pm-kisan-when-is-the-25th-instalment-due;;BigHaat|https://www.bighaat.com/kisan-vedika/blogs/pm-kisan-24th-instalment-released-check-payment-status;;Katyayani Organics|https://www.katyayaniorganics.com/blog/pm-kisan-installment-status
 tags: पीएम किसान, 25वीं किस्त, किसान सम्मान निधि, ई-केवाईसी
+image: pm-kisan-25th-instalment-date-february-2027-status-v3.webp
+photo: pm-kisan-25th-instalment-date-february-2027-status-v3-photo.webp
+credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
 पीएम किसान सम्मान निधि की 25वीं किस्त का इंतज़ार कर रहे किसानों के लिए फिलहाल कोई पक्की तारीख नहीं है। 24वीं किस्त 30 अक्टूबर 2026 को गुजरात के बनासकांठा से जारी हुई थी। तब 9.34 करोड़ से ज़्यादा किसानों के खातों में दो-दो हजार रुपये पहुंचे थे।
 

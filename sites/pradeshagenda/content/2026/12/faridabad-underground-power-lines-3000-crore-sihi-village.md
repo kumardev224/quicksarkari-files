@@ -4,12 +4,13 @@ summary: मंत्री विपुल गोयल ने फरीदा�
 cat: haryana
 district: faridabad
 date: 2026-12-27 16:25
-image: faridabad-underground-power-lines-3000-crore-sihi-village-v2.webp
 tags: फरीदाबाद, बिजली, विपुल गोयल, सीही गांव
-caption: सांकेतिक तस्वीर
-image_alt: खेतों के बीच बिजली का टावर
-credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 sources: UNI|https://www.uniindia.com/north-india/awards-haryana-minister/290923;;पंजाब केसरी|https://haryana.punjabkesari.in/haryana/news/3-major-projects-worth-rs-52-87-crore-were-approved-2393365
+image: faridabad-underground-power-lines-3000-crore-sihi-village-v3.webp
+photo: faridabad-underground-power-lines-3000-crore-sihi-village-v3-photo.webp
+credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
+caption: सांकेतिक तस्वीर
+image_alt: शाम के समय बिजली का टावर
 ---
 हरियाणा के शहरी स्थानीय निकाय मंत्री विपुल गोयल ने कहा है कि प्रमुख सड़कों के साथ बिजली की लाइनें ज़मीन के नीचे डालने का काम शुरू हो गया है। इसके लिए 3,000 करोड़ रुपये का टेंडर दिया जा चुका है। उन्होंने यह जानकारी रविवार को फरीदाबाद में दी।
 

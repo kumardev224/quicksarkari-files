@@ -34,6 +34,11 @@ def load(f):
       label=DISTD.get(m.get('district')) or CATD[m['cat']],img=f'/media/{im.name}',img640=f'/media/{s}-640.webp',author=m.get('author','desk'),
       tags=[x.strip() for x in m.get('tags','').split(',') if x.strip()],html=markdown.markdown(body,extensions=['tables','sane_lists','md_in_html']),
       sources=[(x.split('|')+[''])[:2] for x in m['sources'].split(';;')])
+    p['share']=p.img
+    if m.get('photo'):
+        ph=R/'media'/m['photo']
+        if Image.open(ph).size!=(1280,720): sys.exit(f'{ph}: must be 1280x720')
+        shutil.copy2(ph,OUT/'media'/ph.name); p['share']=f'/media/{ph.name}'
     p['words']=len(re.sub('<[^>]+>',' ',p.html).split()); tl=[]
     if p.district: tl.append((p.label,f'/haryana/{p.district}/'))
     tl.append((CATD[p.cat],f'/{p.cat}/')); p['taglinks']=tl
@@ -66,9 +71,9 @@ def main():
         old=posts[i+1:]; rel=[q for q in old if p.district and q.district==p.district][:4]; rel+=[q for q in old if q.cat==p.cat and q not in rel][:4]; rel+=[q for q in old if q not in rel][:4]; rel=rel[:4]
         A=C.AUTHORS[p.author]; cr=[('होम','/'),(CATD[p.cat],f'/{p.cat}/')]
         if p.cat=='haryana' and p.district: cr.append((p.label,f'/haryana/{p.district}/'))
-        art=J({"@type":"NewsArticle","mainEntityOfPage":C.SITE+p.url,"headline":p.title[:110],"description":p.summary,"image":[C.SITE+p.img],"datePublished":p.iso,"dateModified":p.uiso,"inLanguage":"hi","articleSection":CATD[p.cat],"keywords":p.tags,"wordCount":p.words,"isAccessibleForFree":True,"author":{"@type":"Person" if p.author!='desk' else "Organization","name":A['name'],"url":f"{C.SITE}/lekhak/{p.author}/"},"publisher":org})
+        art=J({"@type":"NewsArticle","mainEntityOfPage":C.SITE+p.url,"headline":p.title[:110],"description":p.summary,"image":[C.SITE+p.share],"datePublished":p.iso,"dateModified":p.uiso,"inLanguage":"hi","articleSection":CATD[p.cat],"keywords":p.tags,"wordCount":p.words,"isAccessibleForFree":True,"author":{"@type":"Person" if p.author!='desk' else "Organization","name":A['name'],"url":f"{C.SITE}/lekhak/{p.author}/"},"publisher":org})
         hx=f'<meta property="article:published_time" content="{p.iso}"><meta property="article:modified_time" content="{p.uiso}"><meta property="article:section" content="{CATD[p.cat]}">'
-        write(p.url,'post.html',p=p,A=A,title=(p.seo_title or p.title),ogtitle=p.title,desc=p.summary,ogtype='article',ogimg=p.img,headx=hx,crumbs=cr,related=rel,side=old[:6],schema=[art,bc(cr+[(p.title,p.url)])])
+        write(p.url,'post.html',p=p,A=A,title=(p.seo_title or p.title),ogtitle=p.title,desc=p.summary,ogtype='article',ogimg=p.share,headx=hx,crumbs=cr,related=rel,side=old[:6],schema=[art,bc(cr+[(p.title,p.url)])])
     # home
     top=[p for p in posts if p.top]; lead=(top or posts or [None])[0]; rest=[p for p in posts if p is not lead]; ag=rest[:6]; lat=rest[6:14]
     blocks=[(s,n,[p for p in posts if p.cat==s and p is not lead][:4]) for s,n in C.CATS]; blocks=[b for b in blocks if b[2]] if len(posts)>14 else []

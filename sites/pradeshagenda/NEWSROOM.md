@@ -30,13 +30,19 @@ Site: pradeshagenda.com, Hindi news, Haryana first, then national. Files and pub
 - No separator lines, no em dash, no filler ("गौरतलब है", "बता दें").
 - `author: desk` (default). Slug: short English with hyphens. `date` = real current IST time, never in the future. `top: 1` only for the biggest story; remove it from the older one.
 
-## 5. Image (always 1280x720 WebP, new file per story, named like the slug)
-- `python3 -c "from assets import photocards; photocards([('fog-field','छोटी हेडलाइन','मौसम','<slug>.webp',{'pos':'50% 40%','zoom':1.1})])"` Photos: `ls stock/`. Headline 25 to 45 characters. caption `सांकेतिक तस्वीर`, credit `फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा`.
-- EVERY photo must look Indian, and right for the story: Indian people, clothes, vehicles, buildings, fields. No foreigners, no Pakistani or Bangladeshi scenes, no foreign ballot boxes, courts, police, schools or signs. Check small details (number plates, writing, flags, event logos, uniforms). The owner checks this closely. In doubt, use a text card.
-- Photo names carry the real place (sonipat, chandigarh, delhi, dhanbad, ludhiana). When the place is shown, caption it truthfully, e.g. `सोनीपत में हाईवे पर कोहरा (फ़ाइल फोटो)`; never present it as the event itself. No recognisable faces in crime, accident or negative stories.
-- Photo must suit the subject. A photo used in the last 2 days, or nothing fitting: `assets.card(headline, label, 'media/<slug>.webp')`, credit `ग्राफ़िक: प्रदेश एजेंडा`, no caption.
-- Replacing the image of a published story: use a new file name (`-v2`), because browsers keep the old one.
-- Never use photos from other news sites, agencies or social media, or pictures of real people. Look at the finished image once with Read.
+## 5. Image (1280x720 WebP, every story in this one design)
+The owner rejected plain dark text cards: NEVER use `assets.card`. Always `posters`, with a bright, relevant photo:
+```
+python3 -c "from assets import posters; posters([('fog-highway-sonipat',['घना कोहरा','*18 ज़िलों में','*रेड अलर्ट'],'28 दिसंबर को सुबह सफर में सावधानी','मौसम','maroon','<slug>.webp',{'pos':'55% 60%','zoom':1.1})])"
+```
+- Order: photo, 2 or 3 short headline lines (up to about 14 characters each; `*` makes a line yellow), white strip with one key fact (up to 42 characters), yellow label, theme (maroon, navy, green, purple, teal, brown), file name, options. `pos` picks the part of the photo that shows on the right side; the main subject must be fully visible there, never cut or under the strip. Vary themes. Deaths and accidents: navy, sober words, no "सौगात" type words.
+- Every word on the image must be true and in the story.
+- It also saves `<slug>-photo.webp`, the clean photo that Google Discover reads. The story needs both lines: `image: <slug>.webp` and `photo: <slug>-photo.webp`. Google says to keep text-heavy images out of the share image, so never put the designed one in `photo:`.
+- Photos: use a fresh one for most stories. `ls stock/` first. New ones: WebFetch `https://www.pexels.com/search/<english words with india>/` and ask for photo ids with descriptions, then download with curl: `https://images.pexels.com/photos/<id>/pexels-photo-<id>.jpeg?auto=compress&cs=tinysrgb&w=1280&h=720&fit=crop`, LOOK at it with Read, and save good ones as `stock/<what-place>.webp` (1280x720, quality 80) so the library grows. Do not reuse a photo within 3 days when a fresh one can be found.
+- EVERY photo must look Indian and be right for the story: Indian people, clothes, vehicles, buildings, fields; for Haryana stories a North Indian look. The Pexels description should name India or an Indian place. No foreigners, no Pakistani or Bangladeshi scenes, no foreign ballot boxes, courts, police, schools or signs. Check small details (number plates, writing, flags, logos, old withdrawn notes). The owner checks this closely.
+- Caption: `सांकेतिक तस्वीर`, or the true place when known, e.g. `सोनीपत में हाईवे पर कोहरा (फ़ाइल फोटो)`; never present it as the event itself. Credit: `फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा`. No recognisable faces in crime, accident or negative stories.
+- Never use photos from other news sites, agencies or social media, or pictures of politicians and players. Replacing a published image: new file name (`-v2`), because browsers keep the old one.
+- Look at the finished image with Read before publishing.
 
 ## 6. Publish
 - Reread the story against the sources, then log (`python3 newsroom.py log "what was done"`) and `python3 release.py` once per run. If the push fails, pull and retry; do not change release.py, hosting/ or the server.

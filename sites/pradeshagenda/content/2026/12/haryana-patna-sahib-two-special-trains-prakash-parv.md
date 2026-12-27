@@ -4,12 +4,13 @@ summary: गुरु गोबिंद सिंह जी के प्रक
 cat: haryana
 district: panchkula
 date: 2026-12-27 17:35
-image: haryana-patna-sahib-two-special-trains-prakash-parv.webp
 tags: पटना साहिब, विशेष ट्रेन, प्रकाश पर्व, नायब सिंह सैनी
 caption: पटियाला में रेलवे स्टेशन पर ट्रेन (फ़ाइल फोटो)
 image_alt: पटियाला के रेलवे स्टेशन पर खड़ी ट्रेन और यात्री
-credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 sources: Royal Bulletin|https://royalbulletin.in/desh-pradesh/haryana/haryana-to-run-two-special-trains-to-patna-sahib-on-guru-gobind-singh-jis-prakash-parv/article-274441;;The North News|https://www.thenorthnews.in/haryana-to-run-two-special-trains-to-patna-sahib/
+image: haryana-patna-sahib-two-special-trains-prakash-parv-v3.webp
+photo: haryana-patna-sahib-two-special-trains-prakash-parv-v3-photo.webp
+credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
 गुरु गोबिंद सिंह जी के प्रकाश पर्व पर हरियाणा से पटना साहिब के लिए दो विशेष ट्रेनें चलाई जाएंगी। मुख्यमंत्री नायब सिंह सैनी ने शनिवार, 26 दिसंबर को पंचकूला में यह घोषणा की। वे वीर बाल दिवस के राज्य स्तरीय कार्यक्रम में बोल रहे थे।
 

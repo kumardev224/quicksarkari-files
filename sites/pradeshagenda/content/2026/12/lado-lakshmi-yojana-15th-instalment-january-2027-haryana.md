@@ -3,11 +3,13 @@ seo_title: लाडो लक्ष्मी योजना 15वीं कि
 summary: हरियाणा की लाडो लक्ष्मी योजना में दिसंबर की किस्त 10.62 लाख महिलाओं को मिली। अगली किस्त जनवरी में आनी है। अब 1.80 लाख रुपये तक सालाना आय वाले परिवार भी दायरे में हैं।
 cat: haryana
 date: 2026-12-27 18:18
-image: lado-lakshmi-yojana-15th-instalment-january-2027-haryana.webp
-image_alt: लाडो लक्ष्मी योजना की 15वीं किस्त पर ग्राफ़िक
-credit: ग्राफ़िक: प्रदेश एजेंडा
 sources: ETV Bharat|https://www.etvbharat.com/hi/state/haryana-government-releases-money-under-welfare-schemes-14th-lado-lakshmi-installment-reaches-10-dot-62-lakh-women-hrs26121001983;;Amar Ujala|https://www.amarujala.com/haryana/installment-of-lado-lakshmi-yojana-released-in-haryana-rs-1-866-crore-transferred-to-accounts-of-beneficiaries-2026-12-10;;Kisan India|https://www.kisanindia.in/agriculture-money/haryana-cm-nayab-saini-released-12th-installment-of-lado-lakshmi-yojana-174286.html
 tags: लाडो लक्ष्मी योजना, हरियाणा, महिला योजना, 2100 रुपये
+image: lado-lakshmi-yojana-15th-instalment-january-2027-haryana-v3.webp
+photo: lado-lakshmi-yojana-15th-instalment-january-2027-haryana-v3-photo.webp
+credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
+caption: सांकेतिक तस्वीर
+image_alt: रंगीन दुपट्टा ओढ़े ग्रामीण महिला
 ---
 हरियाणा की दीनदयाल लाडो लक्ष्मी योजना में अब 15वीं किस्त की बारी है। दिसंबर में 14वीं किस्त के तौर पर 10.62 लाख महिलाओं के खातों में 223.02 करोड़ रुपये भेजे गए थे। योजना में हर पात्र महिला को महीने के 2,100 रुपये मिलते हैं।
 
