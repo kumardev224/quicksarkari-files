@@ -5,9 +5,12 @@ from playwright.sync_api import sync_playwright
 from PIL import Image
 R=Path(__file__).parent; F=(R/'static/fonts').as_uri()
 CSS=''.join(f"@font-face{{font-family:M;font-weight:{w};src:url({F}/mukta-{s}-{w}.woff2);unicode-range:{u}}}" for w in (600,800) for s,u in (('devanagari','U+0900-097F,U+200C-200D'),('latin','U+0000-00FF,U+2000-206F')))+"*{box-sizing:border-box}body{margin:0;font:800 40px/1.25 M;color:#16181d}.lg{display:inline-flex;align-items:center;line-height:1}.lg b{background:#c4161c;color:#fff;padding:.23em .33em .1em;margin-left:.26em;border-radius:.1em}.lg span{padding-top:.13em}"
+import glob,shutil
+CHROME=next((c for c in [shutil.which('google-chrome'),shutil.which('chromium'),*glob.glob('/opt/pw-browsers/chromium-*/chrome-linux*/chrome'),*glob.glob(str(Path.home()/'.cache/ms-playwright/chromium-*/chrome-linux*/chrome'))] if c),None)   # none found: playwright install chromium
+
 def shot(items):
     with sync_playwright() as p:
-        b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--allow-file-access-from-files'])
+        b=p.chromium.launch(executable_path=CHROME,args=['--allow-file-access-from-files'])
         for body,w,h,out,tr in items:
             t=R/'_t.html'; t.write_text(f'<meta charset=utf-8><style>{CSS}</style><body>{body}','utf-8'); g=b.new_page(viewport={'width':w,'height':h}); g.goto(t.as_uri()); g.evaluate('document.fonts.ready'); g.wait_for_timeout(150)
             png=str(out).rsplit('.',1)[0]+'.png'; g.screenshot(path=png,omit_background=tr); g.close(); t.unlink()
