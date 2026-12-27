@@ -1,0 +1,6 @@
+{% extends 'base.html' %}{% import '_m.html' as m %}{% block body %}<h1 class="skip">{{ C.NAME }}: {{ C.TAG }}</h1>
+{% if posts %}<div class="home"><article class="lead"><a href="{{ lead.url }}">{{ m.pic(lead,True,'(max-width:860px) 100vw, 710px') }}<h2>{{ lead.title }}</h2></a><p>{{ lead.summary }}</p><span class="t">{{ lead.label }} · {{ lead.dhuman }}</span></article>
+{% if agenda %}{{ m.agenda('आज का एजेंडा',agenda) }}{% endif %}</div>
+{% if latest %}<section class="sec"><div class="sh"><h2>ताज़ा खबरें</h2>{% if posts|length>12 %}<a href="/taza-khabar/">सभी खबरें</a>{% endif %}</div><div class="g">{% for p in latest %}{{ m.card(p) }}{% endfor %}</div></section>{% endif %}
+{% for s,n,ps in blocks %}<section class="sec"><div class="sh"><h2>{{ n }}</h2><a href="/{{ s }}/">{{ n }} की सभी खबरें</a></div><div class="g">{% for p in ps %}{{ m.card(p) }}{% endfor %}</div></section>{% endfor %}{% else %}<div class="page"><h2 style="font-size:32px">प्रदेश एजेंडा शुरू हो रहा है</h2><p class="sum">हरियाणा के सभी 23 ज़िलों और देश की खबरें जल्द ही यहां मिलेंगी। <a class="k" href="/hamare-bare-mein/">हमारे बारे में पढ़ें</a></p></div>{% endif %}
+<section class="sec"><div class="sh"><h2>अपने ज़िले की खबर</h2></div>{{ m.dist(C.DIST,live) }}</section>{% endblock %}

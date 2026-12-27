@@ -1,0 +1,5 @@
+{% macro pic(p,eager=False,sz='(max-width:560px) 50vw, 270px') %}<div class="ph"><img src="{{ p.img640 }}" srcset="{{ p.img640 }} 640w, {{ p.img }} 1280w" sizes="{{ sz }}" width="1280" height="720" alt="{{ p.image_alt }}"{% if eager %} fetchpriority="high"{% else %} loading="lazy"{% endif %}></div>{% endmacro %}
+{% macro card(p) %}<article class="c"><a href="{{ p.url }}">{{ pic(p) }}<h3>{{ p.title }}</h3></a><span class="t">{{ p.dshort }}</span></article>{% endmacro %}
+{% macro row(p) %}<article><a href="{{ p.url }}">{{ pic(p,sz='230px') }}<div><span class="k">{{ p.label }}</span><h3>{{ p.title }}</h3><p>{{ p.summary }}</p><span class="t">{{ p.dhuman }}</span></div></a></article>{% endmacro %}
+{% macro agenda(t,ps,id='') %}<section class="ag"><h2>{{ t }}</h2><ol{% if id %} id="{{ id }}"{% endif %}>{% for p in ps %}<li><a href="{{ p.url }}"><h3>{{ p.title }}</h3></a></li>{% endfor %}</ol></section>{% endmacro %}
+{% macro dist(D,live) %}<ul class="dist">{% for s,n in D %}<li>{% if s in live %}<a href="/haryana/{{ s }}/">{{ n }}</a>{% else %}<span>{{ n }}</span>{% endif %}</li>{% endfor %}</ul>{% endmacro %}

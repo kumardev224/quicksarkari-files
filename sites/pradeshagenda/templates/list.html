@@ -1,0 +1,5 @@
+{% extends 'base.html' %}{% import '_m.html' as m %}{% block body %}{% if crumbs %}<nav class="bc" aria-label="ब्रेडक्रम्ब">{% for n,u in crumbs %}{% if u %}<a href="{{ u }}">{{ n }}</a> › {% else %}{{ n }}{% endif %}{% endfor %}</nav>{% endif %}
+<div class="sh"><h1>{{ h1 }}</h1></div>{% if intro %}<div class="note" style="margin-top:0">{{ intro|safe }}</div>{% endif %}
+{% if posts %}<div class="l">{% for p in posts %}{{ m.row(p) }}{% endfor %}</div>{% elif empty %}<p>इस हिस्से में अभी कोई खबर प्रकाशित नहीं हुई है। <a class="k" href="/">मुखपृष्ठ पर ताज़ा खबरें पढ़ें</a></p>{% endif %}
+{% if pages>1 %}<nav class="pg" aria-label="पेज">{% for i in pagelist %}{% if i==page %}<b aria-current="page">{{ i }}</b>{% else %}<a href="{{ base }}{{ '' if i==1 else 'page/%d/'%i }}">{{ i }}</a>{% endif %}{% endfor %}</nav>{% endif %}
+{% if showdist %}<section class="sec"><div class="sh"><h2>हरियाणा के ज़िले</h2></div>{{ m.dist(C.DIST,live) }}</section>{% endif %}{% endblock %}

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ title }}</title><meta name="description" content="{{ desc }}">
+<link rel="canonical" href="{{ C.SITE }}{{ path }}"><meta name="robots" content="{{ 'noindex,follow' if noindex else 'index,follow,max-image-preview:large,max-snippet:-1' }}">
+{% if C.GSC %}<meta name="google-site-verification" content="{{ C.GSC }}">{% endif %}
+<meta property="og:site_name" content="{{ C.NAME }}"><meta property="og:locale" content="hi_IN"><meta property="og:type" content="{{ ogtype or 'website' }}"><meta property="og:title" content="{{ ogtitle or title }}"><meta property="og:description" content="{{ desc }}"><meta property="og:url" content="{{ C.SITE }}{{ path }}"><meta property="og:image" content="{{ C.SITE }}{{ ogimg or '/img/share.png' }}"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="720"><meta name="twitter:card" content="summary_large_image">
+{{ headx|safe }}
+<link rel="preload" href="/fonts/mukta-devanagari-800.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/mukta-devanagari-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v={{ V }}"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/img/icon-192.png" sizes="192x192" type="image/png"><link rel="apple-touch-icon" href="/img/icon-180.png"><meta name="theme-color" content="#c4161c">
+<link rel="alternate" type="application/rss+xml" title="{{ C.NAME }}" href="/feed.xml">
+{% for s in schema %}<script type="application/ld+json">{{ s|safe }}</script>
+{% endfor %}{% if C.GA %}<script async src="https://www.googletagmanager.com/gtag/js?id={{ C.GA }}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','{{ C.GA }}')</script>{% endif %}
+</head><body><a class="skip" href="#m">सीधे खबर पर जाएं</a>
+<header><div class="w top"><a class="logo" href="/" aria-label="{{ C.NAME }}, मुखपृष्ठ"><span>प्रदेश</span><b>एजेंडा</b></a>
+<div class="meta-top"><time id="today"></time><a href="/search/"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>खोजें</a></div></div>
+<nav class="main" aria-label="मुख्य मेन्यू"><ul><li><a href="/"{% if path=='/' %} aria-current="page"{% endif %}>होम</a></li>{% for s,n in nav %}<li><a href="/{{ s }}/"{% if path.startswith('/'+s+'/') %} aria-current="page"{% endif %}>{{ n }}</a></li>{% endfor %}<li><a href="/zile/"{% if path=='/zile/' %} aria-current="page"{% endif %}>ज़िले</a></li></ul></nav></header>
+<main id="m"><div class="w">{% block body %}{% endblock %}</div></main>
+<footer><div class="w"><div class="f"><div><a class="logo" href="/"><span>प्रदेश</span><b>एजेंडा</b></a><p>{{ C.TAG }}</p><p>ईमेल: <a href="mailto:{{ C.MAIL }}">{{ C.MAIL }}</a><br>सोनीपत, हरियाणा</p>{% if C.SOCIAL %}<p>{% for n,u in C.SOCIAL %}<a href="{{ u }}" rel="me noopener">{{ n }}</a>{{ ' · ' if not loop.last }}{% endfor %}</p>{% endif %}</div>
+<nav aria-label="खबरें"><h2>खबरें</h2><ul>{% for s,n in nav %}<li><a href="/{{ s }}/">{{ n }}</a></li>{% endfor %}<li><a href="/zile/">हरियाणा के ज़िले</a></li><li><a href="/feed.xml">RSS फ़ीड</a></li></ul></nav>
+<nav aria-label="हमारे बारे में"><h2>प्रदेश एजेंडा</h2><ul>{% for s,n in pagenav %}<li><a href="/{{ s }}/">{{ n }}</a></li>{% endfor %}</ul></nav></div>
+<p class="cp">© {{ year }} {{ C.NAME }}। यह एक निजी समाचार वेबसाइट है, किसी सरकार या सरकारी विभाग की नहीं।</p></div></footer>
+<script src="/site.js?v={{ V }}" defer></script></body></html>

@@ -1,0 +1,13 @@
+{% extends 'base.html' %}{% import '_m.html' as m %}{% block body %}<div class="art"><article>
+<nav class="bc" aria-label="ब्रेडक्रम्ब">{% for n,u in crumbs %}<a href="{{ u }}">{{ n }}</a>{{ ' › ' if not loop.last }}{% endfor %}</nav>
+<h1>{{ p.title }}</h1><p class="sum">{{ p.summary }}</p>
+<div class="by"><span><a href="/lekhak/{{ p.author }}/" rel="author">{{ A.name }}</a></span><span>प्रकाशित: <time datetime="{{ p.iso }}">{{ p.dhuman }}</time></span>{% if p.uiso != p.iso %}<span>अपडेट: <time datetime="{{ p.uiso }}">{{ p.uhuman }}</time></span>{% endif %}</div>
+<figure><img src="{{ p.img }}" srcset="{{ p.img640 }} 640w, {{ p.img }} 1280w" sizes="(max-width:860px) 100vw, 720px" width="1280" height="720" alt="{{ p.image_alt }}" fetchpriority="high"><figcaption>{{ p.caption }}{% if p.caption and p.credit %} | {% endif %}{% if p.credit %}{{ p.credit }}{% endif %}</figcaption></figure>
+<div class="b">{{ p.html|safe }}</div>
+{% if p.correction %}<div class="note"><strong>सुधार:</strong> {{ p.correction }}</div>{% endif %}
+{% if p.sources %}<div class="note"><strong>स्रोत:</strong> {% for n,u in p.sources %}{% if u %}<a href="{{ u }}" rel="noopener" target="_blank">{{ n }}</a>{% else %}{{ n }}{% endif %}{{ ', ' if not loop.last }}{% endfor %}</div>{% endif %}
+<div class="shr"><a class="wa" href="https://wa.me/?text={{ (p.title+' '+C.SITE+p.url)|urlencode }}" target="_blank" rel="noopener">WhatsApp पर भेजें</a><a href="https://t.me/share/url?url={{ (C.SITE+p.url)|urlencode }}&text={{ p.title|urlencode }}" target="_blank" rel="noopener">Telegram</a><a href="https://www.facebook.com/sharer/sharer.php?u={{ (C.SITE+p.url)|urlencode }}" target="_blank" rel="noopener">Facebook</a><a href="https://twitter.com/intent/tweet?url={{ (C.SITE+p.url)|urlencode }}&text={{ p.title|urlencode }}" target="_blank" rel="noopener">X</a><button type="button" data-copy="{{ C.SITE }}{{ p.url }}">लिंक कॉपी करें</button></div>
+{% if p.taglinks %}<div class="tags">{% for n,u in p.taglinks %}<a href="{{ u }}">{{ n }}</a>{% endfor %}</div>{% endif %}
+<p class="t">खबर में कोई गलती दिखे तो <a class="k" href="mailto:{{ C.MAIL }}?subject={{ ('सुधार: '+p.slug)|urlencode }}">हमें बताएं</a>।</p>
+{% if related %}<section class="sec"><div class="sh"><h2>ये भी पढ़ें</h2></div><div class="g" style="grid-template-columns:repeat(2,minmax(0,1fr))">{% for r in related %}{{ m.card(r) }}{% endfor %}</div></section>{% endif %}</article>
+<aside>{{ m.agenda('ताज़ा खबरें',side,'latest') }}</aside></div>{% endblock %}
