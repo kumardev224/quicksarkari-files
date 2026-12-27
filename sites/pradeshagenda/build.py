@@ -44,6 +44,7 @@ def load(f):
     tl.append((CATD[p.cat],f'/{p.cat}/')); p['taglinks']=tl
     return p
 def main():
+    if 'QS Push' not in (R/'static/site.js').read_text('utf-8'): sys.exit('static/site.js: the "QS Push" line is missing. It shows the notification subscribe box; put it back (see README).')
     shutil.rmtree(OUT,ignore_errors=True); shutil.copytree(R/'static',OUT); 
     for f in (R/'server').iterdir(): shutil.copy2(f,OUT/f.name)
     V=hashlib.md5((R/'static/style.css').read_bytes()+(R/'static/site.js').read_bytes()).hexdigest()[:8]

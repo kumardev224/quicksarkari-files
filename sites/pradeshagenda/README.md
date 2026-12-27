@@ -6,3 +6,5 @@ Story card image without a photo: `assets.card(headline, label, "media/x.webp")`
 Newsroom rules for writing: NEWSROOM.md. Photo library: `stock/` (Pexels, free licence).
 
 Story field `photo: x-photo.webp` (made by `assets.posters`) = clean photo used for og:image and NewsArticle schema; `image:` is what the page shows.
+
+Push notifications: the last lines of `static/site.js`, marked "QS Push ... (keep this line)", load the owner's own push tool (dkmalik.in) and show the subscribe box. NEVER remove or change them, also when rewriting site.js. Files named by that tool on the server are not ours; leave them alone.
