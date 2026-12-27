@@ -3,9 +3,12 @@ Site: pradeshagenda.com, Hindi news, Haryana first, then national. Files and pub
 
 ## 1. What to pick
 - Start: `git pull`, then `python3 newsroom.py` (IST time, stories of the last 4 days, the log). Never write a second story on a subject already there: if there is a real new fact, edit that .md (body, title if needed, `updated:`), keep the slug and `date`.
-- At most 2 new stories per run, only for news from the last 24 hours that is really new or trending. Nothing worthwhile: add one log line locally, publish nothing, stop. No filler to reach a number.
+- Goal: traffic from Google Discover and search. The owner wants about 50 stories a day, so aim for 3 new stories per run between 6 am and 11 pm (4 when there is plenty of real news). Accuracy comes first: fewer is fine when there are not enough real, verified, different subjects. Never filler, never the same subject twice, never several near-identical posts (one gold price post a day, not one per city). Really nothing: add one log line, publish nothing, stop.
+- News from the last 24 hours first; a missed story up to 3 days old is fine when people still search for it and the title does not pretend it is new.
+- Good Discover subjects: weather and fog, trains, school holidays, Haryana government decisions, farmers and mandi prices, money rules, schemes, salary and pension, cricket and Haryana players, festivals, big national events, something useful or surprising from a Haryana village or city.
 - Order: Haryana (weather, farmers, government decisions, exams, sport, city news), big national news, then cricket, business, world. Mix categories and districts through the day.
-- No posts on govt job vacancies, admit cards or results lists, or step-by-step yojana guides: the owner's other sites cover those.
+- Government schemes that are trending are wanted (Haryana, central, and big ones of nearby states such as UP's CM Kamal): write them as news, from the latest development (instalment, date, new rule, number of people), and say clearly what is confirmed and what is only expected. Link nobody to unofficial form sites.
+- Still no plain vacancy, admit card or result-list posts: the owner's other sites cover those. A big exam or recruitment decision that is real news is fine.
 - Night (11 pm to 6 am IST): only big breaking news.
 
 ## 2. Facts
