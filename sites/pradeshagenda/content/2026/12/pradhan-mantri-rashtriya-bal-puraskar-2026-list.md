@@ -4,16 +4,18 @@ summary: वीर बाल दिवस पर राष्ट्रपति 
 cat: desh
 district: 
 date: 2026-12-27 16:20
-image: pradhan-mantri-rashtriya-bal-puraskar-2026-list.webp
-image_alt: मेज़ पर रखी ट्रॉफी और मेडल
-caption: सांकेतिक तस्वीर
-credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
+image: pradhan-mantri-rashtriya-bal-puraskar-2026-list-v2.webp
 sources: DD India|https://ddindia.co.in/2026/12/president-murmu-confers-pradhan-mantri-rashtriya-bal-puraskar-2026-on-22-children-praising-their-bravery-talent/;;Times Indian (PIB की सूची)|https://www.timesindian.com/india/pm-rashtriya-bal-puraskar-2026-president-to-honour-22-children
 tags: राष्ट्रीय बाल पुरस्कार 2026, वीर बाल दिवस, द्रौपदी मुर्मू
+caption: नई दिल्ली का राष्ट्रपति भवन (फ़ाइल फोटो)
+image_alt: नई दिल्ली का राष्ट्रपति भवन
+credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
 कानपुर देहात की 11 साल की लक्ष्मी ने यमुना में डूब रहे तीन बच्चों को बचाने की कोशिश में अपनी जान दे दी। दरभंगा के 14 साल के रोहित कुमार और मिज़ोरम के 14 साल के लालबियाक्थारा भी दूसरों को डूबने से बचाते हुए चल बसे। इन तीनों को इस साल मरणोपरांत प्रधानमंत्री राष्ट्रीय बाल पुरस्कार दिया गया है।
 
 राष्ट्रपति द्रौपदी मुर्मू ने शनिवार, 26 दिसंबर को वीर बाल दिवस पर दिल्ली के विज्ञान भवन में कुल 22 बच्चों को सम्मानित किया। ये बच्चे 16 राज्यों और केंद्र शासित प्रदेशों से हैं।
+
+वीरता पुरस्कार पाने वालों में धौलपुर का 12 साल का शोरभ भी है, जिसने पार्वती नदी से पांच बच्चों को बाहर निकाला। मेघालय के डेनियल और रॉबर्टजॉन ने डूब रहे एक छोटे बच्चे की जान बचाई।
 
 ## वीरता
 

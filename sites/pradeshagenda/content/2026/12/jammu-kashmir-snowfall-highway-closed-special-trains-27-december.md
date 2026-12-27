@@ -4,16 +4,18 @@ summary: भारी बर्फबारी और हिमस्खलन �
 cat: desh
 district: 
 date: 2026-12-27 16:24
-image: jammu-kashmir-snowfall-highway-closed-special-trains-27-december.webp
-image_alt: बर्फ से ढकी गाड़ियां और मकान
-caption: सांकेतिक तस्वीर
-credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
+image: jammu-kashmir-snowfall-highway-closed-special-trains-27-december-v2.webp
 sources: The Statesman (IANS)|https://www.thestatesman.com/india/j-kashmir-red-alert-highways-closed-1503679094.html;;The Kashmir Images|https://thekashmirimages.com/2026/12/27/with-flights-grounded-highways-closed-over-11000-passengers-travel-safely-amid-bad-weather-through-regular-special-trains/;;Oneindia|https://www.oneindia.com/india/kashmir-snowfall-turns-deadly-9-killed-tourists-among-victims-as-avalanches-disrupt-travel-8301215.html;;उदयपुर किरण|https://udaipurkiran.com/jammu-kashmir-weather-red-alert-nine-dead-december-27-2026/
 tags: जम्मू-कश्मीर, बर्फबारी, हिमस्खलन, स्पेशल ट्रेन
+caption: सांकेतिक तस्वीर
+image_alt: बर्फ से ढकी गाड़ियां और मकान
+credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
 जम्मू-कश्मीर और लद्दाख में भारी बर्फबारी और बारिश से जुड़े हादसों में कम से कम 10 लोगों की जान जा चुकी है। समाचार एजेंसी IANS के रविवार के आंकड़ों के मुताबिक नौ लोग अब भी लापता हैं।
 
 बांदीपोरा के गुरेज़ में रात के समय हिमस्खलन एक गांव पर आ गिरा, जिसमें एक बच्चे समेत तीन लोगों की मौत हुई। रामबन के बनिहाल में हाईवे पर एक गाड़ी पर बड़ी चट्टान गिरने से ओडिशा के चार पर्यटक मारे गए। लद्दाख के मीनामर्ग में श्रीनगर-लेह हाईवे पर हिमस्खलन से दो लोगों की जान गई।
+
+गुरेज़ में हिमस्खलन शनिवार तड़के करीब 1:45 बजे आया। इससे तीन परिवारों के आठ मकानों को नुकसान पहुंचा। मीनामर्ग में 19 लोगों को बचा लिया गया। तुलैल में सेना के एक कैंप के पास बर्फ में दबे दो जवान भी सुरक्षित निकाल लिए गए।
 
 ## रास्ते और उड़ानें
 

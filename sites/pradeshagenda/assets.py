@@ -29,5 +29,5 @@ def photocards(items): shot([(photohtml(*i[:3],**(i[4] if len(i)>4 else {})),128
 if __name__=='__main__':
     I=R/'static/img'; ic=lambda n,out:(f'<div style="width:{n}px;height:{n}px;background:#c4161c;color:#fff;display:grid;place-items:center;font-size:{n*.62}px;line-height:1"><span style="padding-top:.16em">प्र</span></div>',n,n,out,False)
     shot([(f'<div class=lg style="font-size:84px;width:600px;height:120px;justify-content:center;background:#fff">{LG}</div>',600,120,I/'logo.png',False),ic(192,I/'icon-192.png'),ic(180,I/'icon-180.png'),
-      (f'<div style="width:1280px;height:720px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:44px;background:#fff;border-bottom:26px solid #c4161c"><div class=lg style="font-size:150px">{LG}</div><div style="font-size:46px;font-weight:600">हरियाणा और देश की खबरें, स्रोत के साथ</div></div>',1280,720,I/'share.png',False)])
+      (f'<div style="width:1280px;height:720px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:44px;background:#fff;border-bottom:26px solid #c4161c"><div class=lg style="font-size:150px">{LG}</div><div style="font-size:46px;font-weight:600">हरियाणा और देश की ताज़ा खबरें</div></div>',1280,720,I/'share.png',False)])
     Image.open(I/'icon-192.png').save(R/'static/favicon.ico',sizes=[(16,16),(32,32),(48,48)])

@@ -1,5 +1,5 @@
 SITE="https://pradeshagenda.com"; NAME="प्रदेश एजेंडा"; NAME_EN="Pradesh Agenda"
-TAG="हरियाणा और देश की खबरें, स्रोत के साथ"
+TAG="हरियाणा और देश की ताज़ा खबरें"
 DESC="प्रदेश एजेंडा पर पढ़ें हरियाणा के सभी 23 ज़िलों और देश की ताज़ा खबरें हिंदी में: राजनीति, किसान, शिक्षा, मौसम, खेल और सरकारी फैसले।"
 MAIL="contact@pradeshagenda.com"; GA="G-7X1E4M9QKN"; GSC=""; INDEXNOW="7c1f9a52e8b04d36a9d2e5f4c8b3a610"
 SOCIAL=[]   # (name, url)
