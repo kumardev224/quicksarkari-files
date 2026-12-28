@@ -3,6 +3,7 @@ seo_title: सीएम कमल योजना: दूसरी किस्�
 summary: उत्तर प्रदेश की सीएम कमल योजना में एक करोड़ महिलाओं को पहली किस्त मिल चुकी है। दूसरी किस्त अपने आप नहीं आएगी। आवेदन 25 दिसंबर के बाद भी जारी हैं।
 cat: desh
 date: 2026-12-27 18:22
+updated: 2026-12-28 07:22
 sources: Business Standard Hindi|https://hindi.business-standard.com/personal-finance/up-cm-kamal-yojana-first-installment-released-pm-modi-rs-10000-second-installment-eligibility-id-17950537206/;;Amar Ujala|https://www.amarujala.com/lucknow/yogi-adityanath-launch-of-cm-kamal-yojana-portal-three-crore-eligible-women-to-receive-direct-benefits-2026-12-14;;Amar Ujala|https://www.amarujala.com/video/education/video-chief-minister-kamal-yojana-no-deadline-for-applications-women-can-apply-even-after-december-25-2026-12-24;;UP Tak|https://www.uptak.in/apna-up/story/pm-modi-varanasi-visit-cm-kamal-yojana-first-installment-10000-women-3571766-2026-12-22
 tags: सीएम कमल योजना, उत्तर प्रदेश, योगी आदित्यनाथ, महिला योजना
 image: cm-kamal-yojana-second-instalment-one-crore-women-up-v3.webp
@@ -23,7 +24,7 @@ image_alt: रंगीन साड़ी में मुस्कुरात
 
 ## पैसा नहीं आया तो क्या समझें
 
-22 दिसंबर तक 2.79 करोड़ से ज़्यादा महिलाएं पंजीकरण करा चुकी थीं, जबकि पहली किस्त करीब एक करोड़ को मिली। यानी बड़ी संख्या में आवेदनों की जांच बाकी है। आवेदन की जांच ज़िला स्तर की समिति करती है और मंज़ूरी के बाद ही पैसा भेजा जाता है। बैंक खाते का आधार से जुड़ा होना भी जांच लें।
+22 दिसंबर तक 2.79 करोड़ से ज़्यादा महिलाएं पंजीकरण करा चुकी थीं, जबकि पहली किस्त करीब एक करोड़ को मिली। यानी बड़ी संख्या में आवेदनों की जांच बाकी है। आवेदन की जांच ज़िला स्तर की समिति करती है और मंज़ूरी के बाद ही पैसा भेजा जाता है। बैंक खाते का आधार से जुड़ा होना भी जांच लें। आवेदन की स्थिति अब पोर्टल पर मोबाइल नंबर से भी दिखती है, [तरीका यहां देखें](/desh/cm-kamal-yojana-status-check-portal-fake-link-police-alert/)।
 
 ## कौन आवेदन कर सकता है
 
