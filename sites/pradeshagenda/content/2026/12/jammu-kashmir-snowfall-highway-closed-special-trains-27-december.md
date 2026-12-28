@@ -1,19 +1,27 @@
-title: वैष्णो देवी यात्रा रुकी, कटरा में करीब 50 हज़ार श्रद्धालु फंसे, जम्मू-श्रीनगर हाईवे तीसरे दिन भी बंद
-seo_title: वैष्णो देवी यात्रा स्थगित: कटरा, हाईवे और उड़ानों की स्थिति
-summary: भारी बर्फबारी से जुड़े हादसों में कम से कम 10 लोगों की मौत हुई है। वैष्णो देवी यात्रा तीन दिन से स्थगित है, जम्मू-श्रीनगर हाईवे बंद है और रविवार को श्रीनगर की सभी उड़ानें रद्द रहीं।
+title: वैष्णो देवी यात्रा तीन दिन बाद फिर शुरू, कटरा में पंजीकरण की कतारें, नए साल के लिए सुरक्षा बढ़ी
+seo_title: वैष्णो देवी यात्रा फिर शुरू: कटरा, हाईवे और उड़ानें
+summary: मौसम सुधरने पर वैष्णो देवी यात्रा सोमवार, 28 दिसंबर को तीन दिन बाद फिर शुरू हुई। इस साल अब तक 94.70 लाख श्रद्धालु पहुंचे हैं। कश्मीर में बर्फबारी से जुड़े हादसों में कम से कम 10 मौतें हुई हैं।
 cat: desh
 district: 
 date: 2026-12-27 16:24
-updated: 2026-12-28 06:35
-sources: The Statesman (IANS)|https://www.thestatesman.com/india/j-kashmir-red-alert-highways-closed-1503679094.html;;The Kashmir Images|https://thekashmirimages.com/2026/12/27/with-flights-grounded-highways-closed-over-11000-passengers-travel-safely-amid-bad-weather-through-regular-special-trains/;;Oneindia|https://www.oneindia.com/india/kashmir-snowfall-turns-deadly-9-killed-tourists-among-victims-as-avalanches-disrupt-travel-8301215.html;;उदयपुर किरण|https://udaipurkiran.com/jammu-kashmir-weather-red-alert-nine-dead-december-27-2026/;;Kashmir Reader (PTI)|https://kashmirreader.com/2026/12/28/record-december-snowfall-leaves-kashmir-reeling/;;अमर उजाला|https://www.amarujala.com/jammu/50-000-pilgrims-stranded-at-vaishno-devi-one-foot-of-snow-disrupts-srinagar-airport-2026-12-28
-tags: जम्मू-कश्मीर, बर्फबारी, हिमस्खलन, स्पेशल ट्रेन
+updated: 2026-12-28 17:36
+sources: The Statesman (IANS)|https://www.thestatesman.com/india/j-kashmir-red-alert-highways-closed-1503679094.html;;The Kashmir Images|https://thekashmirimages.com/2026/12/27/with-flights-grounded-highways-closed-over-11000-passengers-travel-safely-amid-bad-weather-through-regular-special-trains/;;Oneindia|https://www.oneindia.com/india/kashmir-snowfall-turns-deadly-9-killed-tourists-among-victims-as-avalanches-disrupt-travel-8301215.html;;उदयपुर किरण|https://udaipurkiran.com/jammu-kashmir-weather-red-alert-nine-dead-december-27-2026/;;Kashmir Reader (PTI)|https://kashmirreader.com/2026/12/28/record-december-snowfall-leaves-kashmir-reeling/;;अमर उजाला|https://www.amarujala.com/jammu/50-000-pilgrims-stranded-at-vaishno-devi-one-foot-of-snow-disrupts-srinagar-airport-2026-12-28;;Punjab Kesari (IANS)|https://english.punjabkesari.com/india/mata-vaishno-devi-yatra-resumes-after-three-days
+tags: वैष्णो देवी यात्रा, कटरा, जम्मू-कश्मीर, बर्फबारी, हिमस्खलन, स्पेशल ट्रेन
 caption: सांकेतिक तस्वीर
-image_alt: बर्फ से ढकी गाड़ियां और मकान
-image: jammu-kashmir-snowfall-highway-closed-special-trains-27-december-v3.webp
-photo: jammu-kashmir-snowfall-highway-closed-special-trains-27-december-v3-photo.webp
+image_alt: बर्फ से ढके पहाड़ी रास्ते का दृश्य
+image: jammu-kashmir-snowfall-highway-closed-special-trains-27-december-v4.webp
+photo: jammu-kashmir-snowfall-highway-closed-special-trains-27-december-v4-photo.webp
 credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
-जम्मू-कश्मीर में खराब मौसम के कारण माता वैष्णो देवी की यात्रा रविवार, 27 दिसंबर को लगातार तीसरे दिन शुरू नहीं हो सकी। अमर उजाला के मुताबिक करीब 50 हज़ार श्रद्धालु कटरा के होटलों, धर्मशालाओं और गेस्ट हाउसों में रुके हुए हैं।
+माता वैष्णो देवी की यात्रा सोमवार, 28 दिसंबर को तीन दिन बाद फिर शुरू हो गई। समाचार एजेंसी IANS के मुताबिक मौसम सुधरने पर श्राइन बोर्ड ने इसकी घोषणा की। भारी बारिश के कारण शुक्रवार शाम से यात्रा रोक दी गई थी।
+
+अमर उजाला ने रविवार को करीब 50 हज़ार श्रद्धालुओं के कटरा में रुके होने की खबर दी थी। अब RFID पंजीकरण केंद्रों पर कतारें लगी हैं और पुलिस ने लोगों से धैर्य रखने और नियम मानने की अपील की है।
+
+## नए साल की भीड़ के लिए तैयारी
+
+श्राइन बोर्ड ने नए साल पर बढ़ने वाली भीड़ को देखते हुए सुरक्षा बढ़ाई है। पुलिस, CRPF और बोर्ड के कर्मचारी तैनात हैं। इस साल अब तक 94.70 लाख श्रद्धालु दर्शन कर चुके हैं और दिसंबर के अंत तक यह संख्या 96 लाख से ऊपर जाने की उम्मीद है। पिछले साल 94 लाख लोग आए थे।
+
+## बर्फबारी से कितना नुकसान हुआ
 
 भारी बर्फबारी और बारिश से जुड़े हादसों में जम्मू-कश्मीर और लद्दाख में कम से कम 10 लोगों की जान जा चुकी है। यह आंकड़ा समाचार एजेंसी PTI का है। अमर उजाला ने दो दिन में 14 मौतें बताई हैं। शनिवार देर रात एक और हिमस्खलन के बाद छह लोग लापता हैं और भारी बर्फ से तलाश में दिक्कत आ रही है।
 
@@ -29,9 +37,11 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 
 ## रास्ते और उड़ानें
 
-- **सड़क:** जम्मू-श्रीनगर राष्ट्रीय राजमार्ग शुक्रवार दोपहर से बंद है। रामबन के पास पत्थर गिर रहे हैं और सड़क में दरारें हैं। मुगल रोड और किश्तवाड़-सिंथन-अनंतनाग मार्ग भी बंद हैं।
+सड़क और उड़ानों की यह स्थिति रविवार और सोमवार सुबह तक की रिपोर्टों पर आधारित है। हाईवे खुलने की पुष्टि अभी नहीं मिली है।
+
+- **सड़क:** जम्मू-श्रीनगर राष्ट्रीय राजमार्ग शुक्रवार दोपहर से बंद था। रामबन के पास पत्थर गिर रहे थे और सड़क में दरारें आई थीं। मुगल रोड और किश्तवाड़-सिंथन-अनंतनाग मार्ग भी बंद थे।
 - **उड़ान:** रविवार को श्रीनगर हवाई अड्डे की सभी उड़ानें रद्द रहीं। अमर उजाला के मुताबिक सोमवार की भी नौ उड़ानें रद्द हैं।
-- **वैष्णो देवी यात्रा:** रविवार तक तीन दिन से स्थगित। सोमवार को यात्रा खुलने की पुष्टि सुबह तक नहीं मिली थी।
+- **वैष्णो देवी यात्रा:** सोमवार, 28 दिसंबर को फिर शुरू।
 
 ## रेलवे से मिली राहत
 

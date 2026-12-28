@@ -4,8 +4,8 @@ summary: रेल संशोधन बिल 2026 में पत्थर �
 cat: desh
 district: 
 date: 2026-12-28 13:35
-updated: 2026-12-28 16:33
-sources: NationPress|https://www.nationpress.com/national/rail-bill-indian-rupee3000-fine-for-stone-pelting-nia-role;;India TV (PTI)|https://www.indiatvnews.com/news/india/rs-3k-fine-for-stone-pelting-rs-2k-for-linen-theft-what-vaishnaw-says-on-railways-amendment-bill-2026-12-26-1062931;;Indian Opinion|https://indianopinion.org/railways-bill-proposes-rs-3000-penalty-for-stone-pelting;;Particle|https://particle.news/story/cabinet-clears-railways-amendment-bill-to-tighten-security-and-create-highspeed-regime;;Business Standard (PTI)|https://www.business-standard.com/india-news/vaishnaw-introduces-railways-bill-seeks-stricter-penalties-safety-reforms-126122800579_1.html
+updated: 2026-12-28 17:36
+sources: NationPress|https://www.nationpress.com/national/rail-bill-indian-rupee3000-fine-for-stone-pelting-nia-role;;India TV (PTI)|https://www.indiatvnews.com/news/india/rs-3k-fine-for-stone-pelting-rs-2k-for-linen-theft-what-vaishnaw-says-on-railways-amendment-bill-2026-12-26-1062931;;Indian Opinion|https://indianopinion.org/railways-bill-proposes-rs-3000-penalty-for-stone-pelting;;Particle|https://particle.news/story/cabinet-clears-railways-amendment-bill-to-tighten-security-and-create-highspeed-regime;;Business Standard (PTI)|https://www.business-standard.com/india-news/vaishnaw-introduces-railways-bill-seeks-stricter-penalties-safety-reforms-126122800579_1.html;;Deccan Herald|https://www.deccanherald.com/india/union-government-introduces-railways-amendment-bill-in-rajya-sabha-discussions-postponed-amid-opposition-objection-4269879
 tags: रेल संशोधन बिल 2026, भारतीय रेलवे, पत्थरबाज़ी, अश्विनी वैष्णव, NIA
 caption: सांकेतिक तस्वीर
 image_alt: भारतीय रेलवे स्टेशन पर खड़ी ट्रेनें
@@ -21,7 +21,9 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 
 कांग्रेस सांसद जयराम रमेश ने बिल लाने के तरीके पर आपत्ति जताई। उनका कहना था कि शीतकालीन सत्र के लिए सरकार ने जिन आठ बिलों की सूची दी थी, उनमें यह बिल नहीं था और सरकार जल्दबाज़ी कर रही है। माकपा के जॉन ब्रिटास, वी शिवदासन और ए ए रहीम ने भी विरोध किया।
 
-वैष्णव ने कहा कि वे हर आपत्ति का विस्तार से जवाब देने को तैयार हैं। उन्होंने सोमवार को ही चर्चा कर बिल पास करने की अपील की, ताकि मंगलवार को इसे लोकसभा ले जाया जा सके। शाम 4 बजे तक की रिपोर्ट में राज्यसभा से बिल पास होने की जानकारी नहीं है।
+वैष्णव ने कहा कि वे हर आपत्ति का विस्तार से जवाब देने को तैयार हैं। उन्होंने सोमवार को ही चर्चा कर बिल पास करने की अपील की, ताकि मंगलवार को इसे लोकसभा ले जाया जा सके। हालांकि डेक्कन हेराल्ड के मुताबिक बिल पर सोमवार को चर्चा नहीं हो सकी। संसदीय कार्य मंत्री किरेन रिजिजू ने सदन की कार्य मंत्रणा समिति में कहा कि इसे तय कार्यक्रम के हिसाब से पास कराने के लिए नहीं लिया जाएगा।
+
+विपक्ष के नेता मल्लिकार्जुन खरगे और DMK के तिरुचि शिवा ने भी बिल को संसद की स्थायी समिति के पास भेजने की मांग की। सरकार ने इस पर अभी कोई वादा नहीं किया है। जयराम रमेश ने बिल की धारा 3 पर आरोप लगाया कि इससे रेलवे के निजीकरण का रास्ता खुलता है। वैष्णव ने कहा कि रेलवे गरीब और मध्यम वर्ग के लिए प्रतिबद्ध है।
 
 ## किस गलती पर कितना जुर्माना
 
