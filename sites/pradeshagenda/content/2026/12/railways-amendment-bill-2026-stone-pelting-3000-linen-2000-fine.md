@@ -1,10 +1,11 @@
-title: ट्रेन पर पत्थर फेंका तो 3000 और चादर-कंबल ले गए तो 2000 रुपये जुर्माना, नए रेल बिल में प्रस्ताव
+title: ट्रेन पर पत्थर फेंका तो 3000 और चादर-कंबल ले गए तो 2000 रुपये जुर्माना, राज्यसभा में रेल बिल पेश
 seo_title: रेल संशोधन बिल 2026: पत्थरबाज़ी पर 3000 जुर्माना
 summary: रेल संशोधन बिल 2026 में पत्थर फेंकने, डिब्बे की सीट तोड़ने और चादर ले जाने पर जुर्माने का प्रस्ताव है। ट्रेन पलटाने की साज़िश की जांच NIA को मिल सकेगी।
 cat: desh
 district: 
 date: 2026-12-28 13:35
-sources: NationPress|https://www.nationpress.com/national/rail-bill-indian-rupee3000-fine-for-stone-pelting-nia-role;;India TV (PTI)|https://www.indiatvnews.com/news/india/rs-3k-fine-for-stone-pelting-rs-2k-for-linen-theft-what-vaishnaw-says-on-railways-amendment-bill-2026-12-26-1062931;;Indian Opinion|https://indianopinion.org/railways-bill-proposes-rs-3000-penalty-for-stone-pelting;;Particle|https://particle.news/story/cabinet-clears-railways-amendment-bill-to-tighten-security-and-create-highspeed-regime
+updated: 2026-12-28 16:33
+sources: NationPress|https://www.nationpress.com/national/rail-bill-indian-rupee3000-fine-for-stone-pelting-nia-role;;India TV (PTI)|https://www.indiatvnews.com/news/india/rs-3k-fine-for-stone-pelting-rs-2k-for-linen-theft-what-vaishnaw-says-on-railways-amendment-bill-2026-12-26-1062931;;Indian Opinion|https://indianopinion.org/railways-bill-proposes-rs-3000-penalty-for-stone-pelting;;Particle|https://particle.news/story/cabinet-clears-railways-amendment-bill-to-tighten-security-and-create-highspeed-regime;;Business Standard (PTI)|https://www.business-standard.com/india-news/vaishnaw-introduces-railways-bill-seeks-stricter-penalties-safety-reforms-126122800579_1.html
 tags: रेल संशोधन बिल 2026, भारतीय रेलवे, पत्थरबाज़ी, अश्विनी वैष्णव, NIA
 caption: सांकेतिक तस्वीर
 image_alt: भारतीय रेलवे स्टेशन पर खड़ी ट्रेनें
@@ -12,9 +13,15 @@ image: railways-amendment-bill-2026-stone-pelting-3000-linen-2000-fine.webp
 photo: railways-amendment-bill-2026-stone-pelting-3000-linen-2000-fine-photo.webp
 credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
-ट्रेन पर पत्थर फेंकने या डिब्बे की सीट तोड़ने पर 3,000 रुपये और एसी कोच की चादर जैसी चीज़ें साथ ले जाने पर 2,000 रुपये का जुर्माना लग सकता है। यह प्रस्ताव रेल संशोधन बिल 2026 में है, जिसे सोमवार, 28 दिसंबर को राज्यसभा में पेश किया जाना तय है। दोपहर तक की रिपोर्टों में बिल पेश हो जाने की पुष्टि हमें नहीं मिली है।
+ट्रेन पर पत्थर फेंकने या डिब्बे की सीट तोड़ने पर 3,000 रुपये और एसी कोच की चादर जैसी चीज़ें साथ ले जाने पर 2,000 रुपये का जुर्माना लग सकता है। यह प्रस्ताव रेल संशोधन बिल 2026 में है, जिसे रेल मंत्री अश्विनी वैष्णव ने सोमवार, 28 दिसंबर को विपक्ष की आपत्तियों के बीच राज्यसभा में पेश किया।
 
 ये नियम अभी लागू नहीं हुए हैं। बिल को पहले संसद के दोनों सदनों से पास होना होगा और फिर राष्ट्रपति की मंज़ूरी मिलनी होगी।
+
+## राज्यसभा में विपक्ष ने क्या कहा
+
+कांग्रेस सांसद जयराम रमेश ने बिल लाने के तरीके पर आपत्ति जताई। उनका कहना था कि शीतकालीन सत्र के लिए सरकार ने जिन आठ बिलों की सूची दी थी, उनमें यह बिल नहीं था और सरकार जल्दबाज़ी कर रही है। माकपा के जॉन ब्रिटास, वी शिवदासन और ए ए रहीम ने भी विरोध किया।
+
+वैष्णव ने कहा कि वे हर आपत्ति का विस्तार से जवाब देने को तैयार हैं। उन्होंने सोमवार को ही चर्चा कर बिल पास करने की अपील की, ताकि मंगलवार को इसे लोकसभा ले जाया जा सके। शाम 4 बजे तक की रिपोर्ट में राज्यसभा से बिल पास होने की जानकारी नहीं है।
 
 ## किस गलती पर कितना जुर्माना
 

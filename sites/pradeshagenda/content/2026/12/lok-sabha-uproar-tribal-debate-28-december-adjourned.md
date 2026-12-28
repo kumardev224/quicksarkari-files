@@ -4,6 +4,7 @@ summary: सोमवार को प्रश्नकाल में वि�
 cat: rajniti
 district: 
 date: 2026-12-28 14:34
+updated: 2026-12-28 16:33
 sources: आज तक|https://www.aajtak.in/india/news/story/lok-sabha-tribal-issues-protest-disruption-winter-session-ntc-pvp-dskc-2732959-2026-12-28;;Times Now Navbharat|https://www.timesnowhindi.com/india/aaj-ki-taza-khabar-28-december-2026-hindi-news-latest-breaking-news-or-mukhya-samachar-parliament-winter-session-jammu-kashmir-sheikh-hasina-liveblog-156731564;;खबरगांव|https://khabargaon.com/national/latest-and-breaking-news-today-in-hindi-live-update-2026-12-28/liveblog/41771
 tags: लोकसभा, संसद शीतकालीन सत्र, आदिवासी मुद्दे, जगदंबिका पाल, अर्जुन राम मेघवाल
 caption: नई दिल्ली का रायसीना हिल इलाका (फ़ाइल फोटो)
@@ -38,6 +39,8 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 
 ## अब आगे क्या
 
-राज्यसभा में आदिवासी मुद्दों पर चर्चा मंगलवार, 29 दिसंबर को होनी है। रेल संशोधन बिल भी सोमवार को राज्यसभा में रखा जाना तय था। इसमें [ट्रेन पर पत्थर फेंकने पर 3,000 रुपये जुर्माने](/desh/railways-amendment-bill-2026-stone-pelting-3000-linen-2000-fine/) का प्रस्ताव है।
+राज्यसभा में आदिवासी मुद्दों पर चर्चा मंगलवार, 29 दिसंबर को होनी है। रेल संशोधन बिल सोमवार को राज्यसभा में पेश हो गया। इसमें [ट्रेन पर पत्थर फेंकने पर 3,000 रुपये जुर्माने](/desh/railways-amendment-bill-2026-stone-pelting-3000-linen-2000-fine/) का प्रस्ताव है।
 
-यह सोमवार दोपहर करीब 12:20 बजे तक की रिपोर्टों पर आधारित जानकारी है। 12 बजे के बाद लोकसभा में चर्चा कितनी आगे बढ़ी, इसकी पुष्टि हमें अभी नहीं मिली है।
+लोकसभा में सोमवार को ही [मोटर वाहन संशोधन बिल](/desh/motor-vehicles-amendment-bill-2026-licence-points-system-committee/) भी पेश हुआ और समिति को भेजा गया।
+
+हंगामे का यह ब्योरा सोमवार दोपहर करीब 12:20 बजे तक की रिपोर्टों पर आधारित है। 12 बजे के बाद आदिवासी मुद्दों पर चर्चा कितनी आगे बढ़ी, इसकी पुष्टि हमें अभी नहीं मिली है।
