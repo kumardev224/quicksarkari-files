@@ -3,7 +3,7 @@ seo_title: सारस्वत बैंक की नेट बैंकि�
 summary: सारस्वत बैंक ने साइबर घटना के बाद ऐप, नेट बैंकिंग और वेबसाइट एहतियातन रोकी है। एक्सिस बैंक का कहना है कि उसकी डिजिटल सेवाएं बिना रुकावट चल रही हैं।
 cat: business
 district: 
-date: 2026-12-28 13:46
+date: 2026-12-28 13:35
 sources: Upstox|https://upstox.com/news/business-news/latest-updates/saraswat-bank-suspends-digital-banking-services-after-cyber-incident-axis-bank-also-report-breach/article-205657/;;IANS|https://ianslive.in/axis-bank-detects-cybersecurity-incident-banking-and-digital-services-remain-unaffected--20261228091743
 tags: सारस्वत बैंक, एक्सिस बैंक, साइबर सुरक्षा, नेट बैंकिंग
 caption: सांकेतिक तस्वीर

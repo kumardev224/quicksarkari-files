@@ -3,7 +3,7 @@ seo_title: रेल संशोधन बिल 2026: पत्थरबाज
 summary: रेल संशोधन बिल 2026 में पत्थर फेंकने, डिब्बे की सीट तोड़ने और चादर ले जाने पर जुर्माने का प्रस्ताव है। ट्रेन पलटाने की साज़िश की जांच NIA को मिल सकेगी।
 cat: desh
 district: 
-date: 2026-12-28 13:45
+date: 2026-12-28 13:35
 sources: NationPress|https://www.nationpress.com/national/rail-bill-indian-rupee3000-fine-for-stone-pelting-nia-role;;India TV (PTI)|https://www.indiatvnews.com/news/india/rs-3k-fine-for-stone-pelting-rs-2k-for-linen-theft-what-vaishnaw-says-on-railways-amendment-bill-2026-12-26-1062931;;Indian Opinion|https://indianopinion.org/railways-bill-proposes-rs-3000-penalty-for-stone-pelting;;Particle|https://particle.news/story/cabinet-clears-railways-amendment-bill-to-tighten-security-and-create-highspeed-regime
 tags: रेल संशोधन बिल 2026, भारतीय रेलवे, पत्थरबाज़ी, अश्विनी वैष्णव, NIA
 caption: सांकेतिक तस्वीर
