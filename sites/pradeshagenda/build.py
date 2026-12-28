@@ -93,18 +93,19 @@ def main():
     dump('latest.json',[{'t':p.title,'u':p.url} for p in posts[:12]]); dump('search.json',[{'t':p.title,'u':p.url,'s':p.summary,'k':' '.join([p.label,CATD[p.cat],p.slug.replace('-',' '),*p.tags])} for p in posts[:4000]])
     dump('news.json',[{'u':C.SITE+p.url,'t':p.title,'d':p.iso,'s':int(p.d.timestamp())} for p in posts[:1000]])
     X=lambda s:html.escape(str(s))
-    def feed(path,title,ps):
-        it=''.join(f'<item><title>{X(p.title)}</title><link>{C.SITE+p.url}</link><guid isPermaLink="true">{C.SITE+p.url}</guid><pubDate>{format_datetime(p.d)}</pubDate><category>{CATD[p.cat]}</category><description>{X(p.summary)}</description><enclosure url="{C.SITE+p.img}" type="image/webp" length="{(OUT/p.img[1:]).stat().st_size}"/></item>' for p in ps[:30])
-        f=OUT/path; f.parent.mkdir(parents=True,exist_ok=True); f.write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>{title}</title><link>{C.SITE}/</link><description>{X(C.DESC)}</description><language>hi</language><atom:link href="{C.SITE}/{path}" rel="self" type="application/rss+xml"/>{it}</channel></rss>','utf-8')
-    feed('feed.xml',C.NAME,posts)
+    def feed(path,title,ps,hub=''):
+        ps=sorted(ps,key=lambda p:p.u,reverse=True)
+        it=''.join(f'<item><title>{X(p.title)}</title><link>{C.SITE+p.url}</link><guid isPermaLink="true">{C.SITE+p.url}</guid><pubDate>{format_datetime(p.d)}</pubDate><atom:updated>{p.uiso}</atom:updated><category>{CATD[p.cat]}</category><description>{X(p.summary)}</description><enclosure url="{C.SITE+p.img}" type="image/webp" length="{(OUT/p.img[1:]).stat().st_size}"/></item>' for p in ps[:30])
+        f=OUT/path; f.parent.mkdir(parents=True,exist_ok=True); f.write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>{title}</title><link>{C.SITE}/</link><description>{X(C.DESC)}</description><language>hi</language><atom:link href="{C.SITE}/{path}" rel="self" type="application/rss+xml"/>{hub}{it}</channel></rss>','utf-8')
+    feed('feed.xml',C.NAME,posts,'<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>')
     for s in used: feed(f'{s}/feed.xml',f'{CATD[s]} | {C.NAME}',[p for p in posts if p.cat==s])
     def sm(n,rows): (OUT/n).write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">'+''.join(rows)+'</urlset>','utf-8')
     lm=lambda m:f'<lastmod>{m}</lastmod>' if m else ''
-    sm('sitemap-pages.xml',[f'<url><loc>{C.SITE+u}</loc>{lm(m)}</url>' for u,m in urls]); names=['sitemap-pages.xml']; months={}
+    sm('sitemap-pages.xml',[f'<url><loc>{C.SITE+u}</loc>{lm(m)}</url>' for u,m in urls]); names=[('sitemap-pages.xml','')]; months={}
     for p in posts: months.setdefault(p.d.strftime('%Y-%m'),[]).append(p)
     for mth,ps in months.items():
-        n=f'sitemap-{mth}.xml'; names.append(n); sm(n,[f'<url><loc>{C.SITE+p.url}</loc><lastmod>{p.uiso}</lastmod><image:image><image:loc>{C.SITE+p.img}</image:loc></image:image></url>' for p in ps])
-    (OUT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<sitemap><loc>{C.SITE}/{n}</loc></sitemap>' for n in names)+'</sitemapindex>','utf-8')
+        n=f'sitemap-{mth}.xml'; names.append((n,max(p.u for p in ps).isoformat())); sm(n,[f'<url><loc>{C.SITE+p.url}</loc><lastmod>{p.uiso}</lastmod><image:image><image:loc>{C.SITE+p.img}</image:loc></image:image></url>' for p in ps])
+    (OUT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<sitemap><loc>{C.SITE}/{n}</loc>{lm(m)}</sitemap>' for n,m in names)+'</sitemapindex>','utf-8')
     (OUT/'robots.txt').write_text(f'User-agent: *\nAllow: /\nDisallow: /search/?\n\nSitemap: {C.SITE}/sitemap.xml\nSitemap: {C.SITE}/news-sitemap.xml\n'); (OUT/f'{C.INDEXNOW}.txt').write_text(C.INDEXNOW)
     print(len(posts),'posts;',sum(1 for f in OUT.rglob('*') if f.is_file()),'files')
 main()

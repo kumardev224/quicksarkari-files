@@ -3,6 +3,7 @@ Static Hindi news site. Story = `content/YYYY/MM/<slug>.md` (header lines, `---`
 Header keys: title, summary, cat, date (YYYY-MM-DD HH:MM IST), image, image_alt, credit, sources (`name|url;;name|url`) required; seo_title, district, updated, author (desk/devender-malik), caption, tags, top, correction optional.
 Publish: `python3 release.py`. Hostinger cron runs `hosting/sync.php` every 5 minutes and pulls new packs. Never edit files on the host.
 Story card image without a photo: `assets.card(headline, label, "media/x.webp")`, credit `ग्राफ़िक: प्रदेश एजेंडा`.
+Search engines: every release lists its new/updated stories (`urls` in pkg/latest.json); `hosting/sync.php` on the host then announces feed.xml by WebSub (Google) and the addresses by IndexNow (Bing etc.), result in its sync.log. Nothing to do by hand; the sitemaps (with lastmod) are rebuilt on every release.
 Newsroom rules for writing: NEWSROOM.md. Photo library: `stock/` (Pexels, free licence).
 
 Story field `photo: x-photo.webp` (made by `assets.posters`) = clean photo used for og:image and NewsArticle schema; `image:` is what the page shows.
