@@ -4,8 +4,8 @@ summary: अवामी लीग के मुताबिक शेख हस
 cat: duniya
 district: 
 date: 2026-12-28 00:34
-updated: 2026-12-28 05:33
-sources: The Korea Times (AFP)|https://www.koreatimes.co.kr/world/20261227/ousted-pm-hasina-to-be-arrested-immediately-if-she-returns-bangladesh;;The Pioneer (PTI)|https://dailypioneer.com/world/bangladesh-sends-fresh-extradition-request-for-sheikh-hasina;;IANS|https://ianslive.in/sheikh-hasina-will-return-to-bangladesh-through-petrapole-benapole-border-obaidul-quader--20261226220943;;Outlook India|https://www.outlookindia.com/international/sheikh-hasina-return-bangladesh-bsf-high-alert-petrapole;;Open Magazine|https://openthemagazine.com/world/sheikh-hasinas-bangladesh-return-awami-league-says-900-supporters-will-accompany-her-on-december-28;;India.com|https://india.com/news/world/sheikh-hasina-bangladesh-return-december-28-former-pm-cross-border-at-benapole-petrapole-awami-league-supporters-gather-near-checkposts-security-tightened-8557272;;Deccan Herald (PTI)|https://www.deccanherald.com/world/asia/bangladesh-police-officer-shot-dead-ahead-of-hasinas-planned-return-4269223;;Al Jazeera/AFP/Reuters (Yahoo)|https://www.yahoo.com/news/world/articles/deadly-riots-rock-bangladesh-ahead-233010858.html;;The Thursday Times|https://thursdaytimes.com/2026/12/27/news/international/police-officer-shot-dead-jashore-eve-hasina-return/;;Open Magazine 2|https://openthemagazine.com/world/deadly-protests-in-bangladesh-disrupt-travel-to-21-districts-will-sheikh-hasina-return-tomorrow
+updated: 2026-12-28 07:39
+sources: The Korea Times (AFP)|https://www.koreatimes.co.kr/world/20261227/ousted-pm-hasina-to-be-arrested-immediately-if-she-returns-bangladesh;;The Pioneer (PTI)|https://dailypioneer.com/world/bangladesh-sends-fresh-extradition-request-for-sheikh-hasina;;IANS|https://ianslive.in/sheikh-hasina-will-return-to-bangladesh-through-petrapole-benapole-border-obaidul-quader--20261226220943;;Outlook India|https://www.outlookindia.com/international/sheikh-hasina-return-bangladesh-bsf-high-alert-petrapole;;Open Magazine|https://openthemagazine.com/world/sheikh-hasinas-bangladesh-return-awami-league-says-900-supporters-will-accompany-her-on-december-28;;India.com|https://india.com/news/world/sheikh-hasina-bangladesh-return-december-28-former-pm-cross-border-at-benapole-petrapole-awami-league-supporters-gather-near-checkposts-security-tightened-8557272;;Deccan Herald (PTI)|https://www.deccanherald.com/world/asia/bangladesh-police-officer-shot-dead-ahead-of-hasinas-planned-return-4269223;;Al Jazeera/AFP/Reuters (Yahoo)|https://www.yahoo.com/news/world/articles/deadly-riots-rock-bangladesh-ahead-233010858.html;;The Thursday Times|https://thursdaytimes.com/2026/12/27/news/international/police-officer-shot-dead-jashore-eve-hasina-return/;;Open Magazine 2|https://openthemagazine.com/world/deadly-protests-in-bangladesh-disrupt-travel-to-21-districts-will-sheikh-hasina-return-tomorrow;;The Federal|https://thefederal.com/category/news/hasina-return-bangladesh-petrapole-benapole-live-updates-latest-news-267661;;NewsDive|https://newsdive.net/2026/12/28/sheikh-hasina-s-return-bengal-cm-promises-security-to-border-as-supporters-gather-at-petrapole/
 tags: शेख हसीना, बांग्लादेश, पेट्रापोल, अवामी लीग
 caption: सांकेतिक तस्वीर
 image_alt: भारत के एक हाईवे पर खड़े और चलते ट्रक
@@ -13,9 +13,13 @@ image: sheikh-hasina-bangladesh-return-28-december-petrapole.webp
 photo: sheikh-hasina-bangladesh-return-28-december-petrapole-photo.webp
 credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
-बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना की पार्टी अवामी लीग ने ऐलान किया है कि वह सोमवार, 28 दिसंबर की सुबह सड़क के रास्ते अपने देश लौटेंगी। पार्टी के मुताबिक वह पश्चिम बंगाल की पेट्रापोल-बेनापोल सीमा से बांग्लादेश में दाखिल होंगी। सोमवार सुबह 5:30 बजे तक उनके सीमा पार करने की कोई पुष्टि नहीं मिली थी।
+बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना की पार्टी अवामी लीग ने ऐलान किया है कि वह सोमवार, 28 दिसंबर की सुबह सड़क के रास्ते अपने देश लौटेंगी। पार्टी के मुताबिक वह पश्चिम बंगाल की पेट्रापोल-बेनापोल सीमा से बांग्लादेश में दाखिल होंगी। सोमवार सुबह 7 बजे तक उनके सीमा पार करने की कोई पुष्टि नहीं मिली थी।
 
-यह कार्यक्रम अभी सिर्फ अवामी लीग का दावा है। भारत सरकार या BSF ने रविवार दोपहर तक इसकी पुष्टि नहीं की थी। हसीना इस समय कहां हैं, इस पर भी अलग-अलग खबरें हैं।
+यह कार्यक्रम अभी सिर्फ अवामी लीग का दावा है। भारत सरकार या BSF ने रविवार दोपहर तक इसकी पुष्टि नहीं की थी। हसीना इस समय कहां हैं, इस पर भी अलग-अलग खबरें हैं। बांग्लादेश के पूर्व मंत्री और अवामी लीग नेता हसन महमूद ने समाचार एजेंसी ANI से कहा कि वह कोलकाता में हैं और रास्ते में काफिले से जुड़ेंगी। किसी सरकारी अधिकारी ने इसकी पुष्टि नहीं की है।
+
+## बंगाल सरकार ने कहा, सीमा तक सुरक्षा देंगे
+
+पश्चिम बंगाल के मुख्यमंत्री सुवेंदु अधिकारी ने रविवार को कहा कि हसीना राज्य से होकर गुज़रती हैं तो पुलिस और प्रशासन उन्हें सीमा के ज़ीरो पॉइंट तक सुरक्षा देगा। उन्होंने यह भी कहा कि हसीना कब जाएंगी, इसकी उन्हें जानकारी नहीं है। राज्य के पुलिस महानिदेशक सिद्ध नाथ गुप्ता ने रविवार को पेट्रापोल पहुंचकर तैयारी देखी। वहां मालवाहक ट्रकों की आवाजाही रोकी गई है और सोमवार सुबह 5 से दोपहर 3 बजे तक गाड़ियों पर पाबंदी है।
 
 ## जेसोर में पुलिस अधिकारी की हत्या
 
@@ -31,7 +35,7 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 
 ## सीमा पर क्या तैयारी है
 
-- **अवामी लीग:** पार्टी नेता अलाउद्दीन अहमद चौधरी नसीम ने ANI से कहा कि काफिला सुबह करीब 6 बजे कोलकाता से चलेगा और पेट्रापोल में 800 से 900 नेता-कार्यकर्ता साथ होंगे।
+- **अवामी लीग:** पार्टी नेता अलाउद्दीन अहमद चौधरी नसीम ने ANI से कहा कि काफिला सुबह करीब 6 बजे कोलकाता से चलेगा (हसन महमूद ने एक अखबार को 8 बजे का समय बताया) और पेट्रापोल में 800 से 900 नेता-कार्यकर्ता साथ होंगे।
 - **भारत की तरफ:** BSF हाई अलर्ट पर है और पश्चिम बंगाल में सीमा के पास सुरक्षा बढ़ाई गई है।
 - **बांग्लादेश की तरफ:** बेनापोल जाने वाले रास्तों पर सेना की बख्तरबंद गाड़ियां देखी गईं।
 
