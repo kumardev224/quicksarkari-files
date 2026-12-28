@@ -1,10 +1,11 @@
-title: शेख हसीना की आज बांग्लादेश वापसी का ऐलान, सीमा पर कड़ी सुरक्षा, ढाका बोला, आते ही गिरफ्तारी
+title: शेख हसीना की वापसी से पहले बांग्लादेश में हिंसा, जेसोर में पुलिस अधिकारी की गोली मारकर हत्या
 seo_title: शेख हसीना की वापसी: पेट्रापोल सीमा पर सुरक्षा, गिरफ्तारी की चेतावनी
-summary: अवामी लीग के मुताबिक पूर्व प्रधानमंत्री शेख हसीना 28 दिसंबर की सुबह पेट्रापोल-बेनापोल सीमा से बांग्लादेश लौटेंगी। वहां के मुख्य अभियोजक ने कहा है कि उन्हें तुरंत गिरफ्तार किया जाएगा।
+summary: अवामी लीग के मुताबिक शेख हसीना सोमवार को पेट्रापोल-बेनापोल सीमा से बांग्लादेश लौटेंगी। उससे पहले जेसोर में एक पुलिस अधिकारी की गोली मारकर हत्या हुई और बेनापोल पर दो दिन कारोबार बंद है।
 cat: duniya
 district: 
 date: 2026-12-28 00:34
-sources: The Korea Times (AFP)|https://www.koreatimes.co.kr/world/20261227/ousted-pm-hasina-to-be-arrested-immediately-if-she-returns-bangladesh;;The Pioneer (PTI)|https://dailypioneer.com/world/bangladesh-sends-fresh-extradition-request-for-sheikh-hasina;;IANS|https://ianslive.in/sheikh-hasina-will-return-to-bangladesh-through-petrapole-benapole-border-obaidul-quader--20261226220943;;Outlook India|https://www.outlookindia.com/international/sheikh-hasina-return-bangladesh-bsf-high-alert-petrapole;;Open Magazine|https://openthemagazine.com/world/sheikh-hasinas-bangladesh-return-awami-league-says-900-supporters-will-accompany-her-on-december-28;;India.com|https://india.com/news/world/sheikh-hasina-bangladesh-return-december-28-former-pm-cross-border-at-benapole-petrapole-awami-league-supporters-gather-near-checkposts-security-tightened-8557272
+updated: 2026-12-28 05:33
+sources: The Korea Times (AFP)|https://www.koreatimes.co.kr/world/20261227/ousted-pm-hasina-to-be-arrested-immediately-if-she-returns-bangladesh;;The Pioneer (PTI)|https://dailypioneer.com/world/bangladesh-sends-fresh-extradition-request-for-sheikh-hasina;;IANS|https://ianslive.in/sheikh-hasina-will-return-to-bangladesh-through-petrapole-benapole-border-obaidul-quader--20261226220943;;Outlook India|https://www.outlookindia.com/international/sheikh-hasina-return-bangladesh-bsf-high-alert-petrapole;;Open Magazine|https://openthemagazine.com/world/sheikh-hasinas-bangladesh-return-awami-league-says-900-supporters-will-accompany-her-on-december-28;;India.com|https://india.com/news/world/sheikh-hasina-bangladesh-return-december-28-former-pm-cross-border-at-benapole-petrapole-awami-league-supporters-gather-near-checkposts-security-tightened-8557272;;Deccan Herald (PTI)|https://www.deccanherald.com/world/asia/bangladesh-police-officer-shot-dead-ahead-of-hasinas-planned-return-4269223;;Al Jazeera/AFP/Reuters (Yahoo)|https://www.yahoo.com/news/world/articles/deadly-riots-rock-bangladesh-ahead-233010858.html;;The Thursday Times|https://thursdaytimes.com/2026/12/27/news/international/police-officer-shot-dead-jashore-eve-hasina-return/;;Open Magazine 2|https://openthemagazine.com/world/deadly-protests-in-bangladesh-disrupt-travel-to-21-districts-will-sheikh-hasina-return-tomorrow
 tags: शेख हसीना, बांग्लादेश, पेट्रापोल, अवामी लीग
 caption: सांकेतिक तस्वीर
 image_alt: भारत के एक हाईवे पर खड़े और चलते ट्रक
@@ -12,9 +13,15 @@ image: sheikh-hasina-bangladesh-return-28-december-petrapole.webp
 photo: sheikh-hasina-bangladesh-return-28-december-petrapole-photo.webp
 credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
-बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना की पार्टी अवामी लीग ने ऐलान किया है कि वह सोमवार, 28 दिसंबर की सुबह सड़क के रास्ते अपने देश लौटेंगी। पार्टी के मुताबिक वह पश्चिम बंगाल की पेट्रापोल-बेनापोल सीमा से बांग्लादेश में दाखिल होंगी। रविवार देर रात तक उनके सीमा पार करने की पुष्टि नहीं हुई थी।
+बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना की पार्टी अवामी लीग ने ऐलान किया है कि वह सोमवार, 28 दिसंबर की सुबह सड़क के रास्ते अपने देश लौटेंगी। पार्टी के मुताबिक वह पश्चिम बंगाल की पेट्रापोल-बेनापोल सीमा से बांग्लादेश में दाखिल होंगी। सोमवार सुबह 5:30 बजे तक उनके सीमा पार करने की कोई पुष्टि नहीं मिली थी।
 
 यह कार्यक्रम अभी सिर्फ अवामी लीग का दावा है। भारत सरकार या BSF ने रविवार दोपहर तक इसकी पुष्टि नहीं की थी। हसीना इस समय कहां हैं, इस पर भी अलग-अलग खबरें हैं।
+
+## जेसोर में पुलिस अधिकारी की हत्या
+
+वापसी की तारीख से एक दिन पहले बांग्लादेश में हिंसा बढ़ गई। समाचार एजेंसी PTI के मुताबिक रविवार शाम करीब 6 बजे सीमा के पास के ज़िले जेसोर में हमलावरों ने पुलिस पर गोलियां चलाईं और देसी बम फेंके। इसमें सब-इंस्पेक्टर बाबला दास की मौत हो गई और कम से कम पांच लोग घायल हुए। पुलिस ने हमले का आरोप अवामी लीग के समर्थकों पर लगाया है। चटगांव में भी पुलिस पर हमला हुआ, जिसमें एक अधिकारी घायल हुआ।
+
+अल जज़ीरा की रिपोर्ट के मुताबिक पुलिस और मानवाधिकार संगठनों का कहना है कि नवंबर के मध्य से अब तक की हिंसा में कम से कम 26 लोग मारे गए हैं।
 
 ## ढाका ने दी गिरफ्तारी की चेतावनी
 
@@ -34,8 +41,8 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 
 हसीना 5 अगस्त 2024 को सरकार गिरने के बाद भारत आई थीं और तब से यहीं हैं। समाचार एजेंसी PTI ने सूत्रों के हवाले से बताया कि ढाका ने कुछ दिन पहले उनके प्रत्यर्पण के लिए भारत को नया अनुरोध भेजा है। बांग्लादेश की विदेश राज्य मंत्री शमा ओबैद इस्लाम ने कहा कि वापसी प्रत्यर्पण संधि की कानूनी प्रक्रिया से ही होनी चाहिए। भारत का कहना है कि अनुरोध की कानूनी जांच चल रही है।
 
-व्यापार पर भी सबकी नज़र है। भारत और बांग्लादेश के बीच ज़मीन के रास्ते होने वाला करीब 70 प्रतिशत कारोबार पेट्रापोल और बेनापोल से ही गुजरता है।
+व्यापार पर भी सबकी नज़र है। भारत और बांग्लादेश के बीच ज़मीन के रास्ते होने वाला करीब 70 प्रतिशत कारोबार पेट्रापोल और बेनापोल से ही गुजरता है। ओपन मैगज़ीन के मुताबिक बेनापोल के क्लियरिंग एजेंटों ने 27 और 28 दिसंबर को कारोबार बंद रखने का ऐलान किया है, हालांकि यात्रियों की आवाजाही जारी रखने की बात कही गई है। बेनापोल एक्सप्रेस ट्रेन 31 दिसंबर तक रद्द है।
 
 ## पहले भी बदल चुकी हैं तारीखें
 
-हसीना की वापसी की बात पहले 16 दिसंबर, यानी बांग्लादेश के विजय दिवस के लिए कही गई थी, लेकिन वह नहीं लौटीं। इसके बाद 25 से 27 दिसंबर के बीच की तारीखें सामने आईं। अब सोमवार सुबह साफ होगा कि वह सीमा तक पहुंचती हैं या नहीं, और दोनों देशों के अधिकारी क्या कदम उठाते हैं।
+हसीना की वापसी की बात पहले 16 दिसंबर, यानी बांग्लादेश के विजय दिवस के लिए कही गई थी, लेकिन वह नहीं लौटीं। इसके बाद 25 से 27 दिसंबर के बीच की तारीखें सामने आईं। अब सोमवार को साफ होगा कि वह सीमा तक पहुंचती हैं या नहीं, और दोनों देशों के अधिकारी क्या कदम उठाते हैं।
