@@ -1,11 +1,11 @@
 title: वैष्णो देवी यात्रा तीन दिन बाद फिर शुरू, कटरा में पंजीकरण की कतारें, नए साल के लिए सुरक्षा बढ़ी
 seo_title: वैष्णो देवी यात्रा फिर शुरू: कटरा, हाईवे और उड़ानें
-summary: मौसम सुधरने पर वैष्णो देवी यात्रा सोमवार, 28 दिसंबर को तीन दिन बाद फिर शुरू हुई। इस साल अब तक 94.70 लाख श्रद्धालु पहुंचे हैं। कश्मीर में बर्फबारी से जुड़े हादसों में कम से कम 10 मौतें हुई हैं।
+summary: मौसम सुधरने पर वैष्णो देवी यात्रा सोमवार, 28 दिसंबर को तीन दिन बाद फिर शुरू हुई। इस साल अब तक 94.70 लाख श्रद्धालु पहुंचे हैं। कश्मीर में बर्फबारी से जुड़े हादसों में कम से कम 11 मौतें हुई हैं।
 cat: desh
 district: 
 date: 2026-12-27 16:24
-updated: 2026-12-28 17:36
-sources: The Statesman (IANS)|https://www.thestatesman.com/india/j-kashmir-red-alert-highways-closed-1503679094.html;;The Kashmir Images|https://thekashmirimages.com/2026/12/27/with-flights-grounded-highways-closed-over-11000-passengers-travel-safely-amid-bad-weather-through-regular-special-trains/;;Oneindia|https://www.oneindia.com/india/kashmir-snowfall-turns-deadly-9-killed-tourists-among-victims-as-avalanches-disrupt-travel-8301215.html;;उदयपुर किरण|https://udaipurkiran.com/jammu-kashmir-weather-red-alert-nine-dead-december-27-2026/;;Kashmir Reader (PTI)|https://kashmirreader.com/2026/12/28/record-december-snowfall-leaves-kashmir-reeling/;;अमर उजाला|https://www.amarujala.com/jammu/50-000-pilgrims-stranded-at-vaishno-devi-one-foot-of-snow-disrupts-srinagar-airport-2026-12-28;;Punjab Kesari (IANS)|https://english.punjabkesari.com/india/mata-vaishno-devi-yatra-resumes-after-three-days
+updated: 2026-12-28 21:35
+sources: The Statesman (IANS)|https://www.thestatesman.com/india/j-kashmir-red-alert-highways-closed-1503679094.html;;The Kashmir Images|https://thekashmirimages.com/2026/12/27/with-flights-grounded-highways-closed-over-11000-passengers-travel-safely-amid-bad-weather-through-regular-special-trains/;;Oneindia|https://www.oneindia.com/india/kashmir-snowfall-turns-deadly-9-killed-tourists-among-victims-as-avalanches-disrupt-travel-8301215.html;;उदयपुर किरण|https://udaipurkiran.com/jammu-kashmir-weather-red-alert-nine-dead-december-27-2026/;;Kashmir Reader (PTI)|https://kashmirreader.com/2026/12/28/record-december-snowfall-leaves-kashmir-reeling/;;अमर उजाला|https://www.amarujala.com/jammu/50-000-pilgrims-stranded-at-vaishno-devi-one-foot-of-snow-disrupts-srinagar-airport-2026-12-28;;Punjab Kesari (IANS)|https://english.punjabkesari.com/india/mata-vaishno-devi-yatra-resumes-after-three-days;;Open Magazine (ANI)|https://openthemagazine.com/india/heavy-snowfall-kills-11-in-jk-leaves-7-missing-254-roads-blocked-in-himachal-pradesh
 tags: वैष्णो देवी यात्रा, कटरा, जम्मू-कश्मीर, बर्फबारी, हिमस्खलन, स्पेशल ट्रेन
 caption: सांकेतिक तस्वीर
 image_alt: बर्फ से ढके पहाड़ी रास्ते का दृश्य
@@ -23,7 +23,7 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 
 ## बर्फबारी से कितना नुकसान हुआ
 
-भारी बर्फबारी और बारिश से जुड़े हादसों में जम्मू-कश्मीर और लद्दाख में कम से कम 10 लोगों की जान जा चुकी है। यह आंकड़ा समाचार एजेंसी PTI का है। अमर उजाला ने दो दिन में 14 मौतें बताई हैं। शनिवार देर रात एक और हिमस्खलन के बाद छह लोग लापता हैं और भारी बर्फ से तलाश में दिक्कत आ रही है।
+भारी बर्फबारी और बारिश से जुड़े हादसों में जम्मू-कश्मीर और लद्दाख में कम से कम 10 लोगों की जान जाने का आंकड़ा समाचार एजेंसी PTI ने दिया था। ओपन मैगज़ीन की सोमवार सुबह की रिपोर्ट में अकेले जम्मू-कश्मीर में कम से कम 11 मौतें और सात लोग लापता बताए गए हैं। अमर उजाला ने दो दिन में 14 मौतें बताई हैं। शनिवार देर रात एक और हिमस्खलन के बाद पहले छह लोगों के लापता होने की खबर थी और भारी बर्फ से तलाश में दिक्कत आ रही है।
 
 ## 36 साल में दिसंबर की सबसे ज़्यादा बारिश
 
@@ -46,6 +46,8 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 ## रेलवे से मिली राहत
 
 सड़क और हवाई रास्ता रुकने पर रेलवे ही सबसे बड़ा सहारा बना है। शनिवार को नियमित और स्पेशल ट्रेनों से 11 हज़ार से ज़्यादा यात्रियों ने श्रीनगर और जम्मू के बीच सफर किया। रविवार के लिए भी श्रीनगर से श्री माता वैष्णो देवी कटरा तक दो स्पेशल ट्रेनें तय की गईं, पहली सुबह 9:30 बजे और दूसरी दोपहर 12 बजे।
+
+श्रीनगर मौसम केंद्र के मुताबिक पश्चिमी विक्षोभ कमज़ोर पड़ रहा है और मंगलवार, 29 दिसंबर से मौसम सूखा रहने का अनुमान है।
 
 ## सात ज़िलों में हिमस्खलन की चेतावनी
 
