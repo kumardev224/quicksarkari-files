@@ -4,6 +4,7 @@ summary: मुख्यमंत्री नायब सिंह सैन�
 cat: haryana
 district: kurukshetra
 date: 2026-12-27 18:50
+updated: 2026-12-28 05:54
 sources: Garima Times|https://garimatimes.in/massive-recruitment-for-government-jobs-in-haryana-in-the-new-year-cm-saini-says-the-government-will-issue-a-large-number-of-job-advertisements/;;Nation Press|https://www.nationpress.com/national/cm-saini-hssc-calendar-till-march-2027;;Him Satta|https://himsatta.com/haryana-government-accelerates-recruitment-drive-hssc-prepares-cet-stage-ii-for-14000-posts-8000-more-vacancies-expected/;;Adda247|https://www.adda247.com/exams/haryana/hssc-exam-calendar/;;Mission Gyan|https://blog.missiongyan.com/hssc-group-c-exam-date-2026/
 tags: हरियाणा सरकारी नौकरी, नायब सिंह सैनी, HSSC, CET, कुरुक्षेत्र
 image: haryana-new-year-2027-government-jobs-cm-saini-advertisements-v3.webp
@@ -45,3 +46,9 @@ HSSC ने 1 दिसंबर को परीक्षाओं का क�
 ## गांव को क्या मिला
 
 मुख्यमंत्री ने बीड़ सुजरा में पीने के पानी की पाइपलाइन और ट्यूबवेल के लिए 61 लाख रुपये और फिरनी के निर्माण के लिए 21 लाख रुपये की घोषणा की। सरपंच की बाकी मांगें संबंधित विभागों को भेजी जाएंगी।
+
+बेरथला गांव के विकास के लिए 21 लाख रुपये और फुटबॉल खिलाड़ियों की किट के लिए एक लाख रुपये देने की घोषणा भी हुई। यहां मुख्यमंत्री ने गांव वालों के साथ मन की बात कार्यक्रम सुना।
+
+## गन्ना किसानों के लिए क्या कहा
+
+मुख्यमंत्री ने दोहराया कि गन्ना किसानों को प्रति एकड़ 5001 रुपये बोनस मिलेगा और अगले साल गन्ने का भाव 450 रुपये प्रति क्विंटल तय किया गया है। बोनस की घोषणा दिसंबर में विधानसभा में हुई थी। किसान संगठन इससे ज़्यादा भाव मांग रहे हैं और 12 जनवरी को मुख्यमंत्री आवास घेरने का ऐलान कर चुके हैं।
