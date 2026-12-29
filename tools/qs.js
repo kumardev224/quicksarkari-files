@@ -231,7 +231,7 @@
     [/ (engineer|diploma|graduate engineer|executive trainee|je )/, 'ssc-je'],
     [/ (stenographer|steno|typist|data entry|deo|computer operator)/, 'typing-test'],
     [/ (court|high court|judicial|judiciary)/, 'supreme-court-of-india'],
-    [/ (teacher|tgt|pgt|prt|lecturer|tet | tre |shikshak|adhyapak)/, 'ctet'],
+    [/ (teacher|tgt|pgt|prt|lecturer|tet |tre |shikshak|adhyapak)/, 'ctet'],
     // level-based fallbacks (user 29.12.2026: match the job level — a 10th level job must get a 10th level exam)
     [/ (10th|matric|matriculation|peon|chowkidar|orderly|sweeper|safaiwala|mali|gardener|attendant|helper|khalasi|class iv|group c staff|cook|driver|watchman|multi tasking)/, 'ssc-mts'],
     [/ (accountant|auditor|assistant section officer|aso|tax assistant|inspector|graduate level|assistant manager|office assistant|assistant)/, 'ssc-cgl'],
