@@ -1,30 +1,34 @@
 title: हरियाणा में 31 दिसंबर तक बहुत घने कोहरे की चेतावनी, बारिश थमते ही 6 से 8 डिग्री गिरेगा पारा
 seo_title: हरियाणा मौसम: 31 दिसंबर तक घना कोहरा, गिरेगा पारा
-summary: मौसम विभाग ने 28 दिसंबर के लिए हरियाणा और पंजाब के 18 ज़िलों में घने से बहुत घने कोहरे का रेड अलर्ट दिया है। 29 से 31 दिसंबर तक रात और सुबह बहुत घना कोहरा रह सकता है और ठंड बढ़ेगी।
+summary: मौसम विभाग ने 29 दिसंबर को हरियाणा, पंजाब, चंडीगढ़ और दिल्ली में बहुत घने कोहरे की चेतावनी दी है। हरियाणा में 31 दिसंबर और 1 जनवरी को भी कोहरा रह सकता है और रात का पारा 6 से 8 डिग्री गिरने का अनुमान है।
 cat: mausam
 district: 
 date: 2026-12-27 16:29
-updated: 2026-12-28 06:35
-sources: UNI|https://www.uniindia.com/north-india/weather-punjab-haryana-dense-fog-imd/290937;;India TV|https://www.indiatvnews.com/news/india/imd-weather-warning-heavy-rain-snow-likely-in-j-k-himachal-hail-forecast-in-punjab-uttarakhand-2026-12-26-1062892;;उदयपुर किरण|https://udaipurkiran.com/haryana-punjab-weather-rain-orange-alert-december-27-2026/;;ETV Bharat|https://www.etvbharat.com/hi/state/warning-issued-for-rain-and-hailstorms-in-haryana-today-alert-in-place-for-fog-and-intense-cold-over-the-next-5-days-hrs26122700469;;अमर उजाला|https://www.amarujala.com/haryana/hisar/fog-alert-in-haryana-rain-expected-until-the-28th-likely-to-prove-beneficial-for-crops-2026-12-27
+updated: 2026-12-29 08:35
+sources: UNI|https://www.uniindia.com/north-india/weather-punjab-haryana-dense-fog-imd/290937;;India TV|https://www.indiatvnews.com/news/india/imd-weather-warning-heavy-rain-snow-likely-in-j-k-himachal-hail-forecast-in-punjab-uttarakhand-2026-12-26-1062892;;उदयपुर किरण|https://udaipurkiran.com/haryana-punjab-weather-rain-orange-alert-december-27-2026/;;ETV Bharat|https://www.etvbharat.com/hi/state/warning-issued-for-rain-and-hailstorms-in-haryana-today-alert-in-place-for-fog-and-intense-cold-over-the-next-5-days-hrs26122700469;;अमर उजाला|https://www.amarujala.com/haryana/hisar/fog-alert-in-haryana-rain-expected-until-the-28th-likely-to-prove-beneficial-for-crops-2026-12-27;;Aaj Samaaj|https://www.aajsamaaj.com/national/imd-weather-update-29-december-cold-day-conditions-in-himachal-fog-alert-in-delhi-punjab-haryana/548033/;;Khabar Fast|https://www.khabarfast.com/national-weather-update-fog-alert-issued-from-delhi-to-haryana-rain-snowfall-in-mountains-know-aaj-29-december-ka-mausam-here;;नवजीवन|https://www.navjivanindia.com/news/breaking-news-latest-news-update-todays-live-updates-29th-december-2026
 tags: मौसम, कोहरा, हरियाणा, रेड अलर्ट, बारिश
 top: 1
 caption: सोनीपत में हाईवे पर कोहरा (फ़ाइल फोटो)
 image_alt: सोनीपत में कोहरे से ढका हाईवे और गाड़ी
-image: haryana-punjab-dense-fog-red-alert-28-december-v3.webp
-photo: haryana-punjab-dense-fog-red-alert-28-december-v3-photo.webp
+image: haryana-punjab-dense-fog-red-alert-28-december-v4.webp
+photo: haryana-punjab-dense-fog-red-alert-28-december-v4-photo.webp
 credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
-हरियाणा और पंजाब में सोमवार, 28 दिसंबर की सुबह सफर मुश्किल हो सकता है। मौसम विभाग ने दोनों राज्यों के 18 ज़िलों में घने से बहुत घने कोहरे का रेड अलर्ट जारी किया है। विभाग के चंडीगढ़ केंद्र ने कहा है कि कोहरे से सड़क, रेल और हवाई यातायात प्रभावित हो सकता है।
+हरियाणा, पंजाब, चंडीगढ़ और दिल्ली-NCR में मंगलवार, 29 दिसंबर को भी बहुत घने कोहरे की चेतावनी है। मौसम विभाग के अनुमान के मुताबिक गुरुग्राम, फरीदाबाद, हिसार, रोहतक, करनाल और अंबाला समेत कई इलाकों में सुबह कोहरा रह सकता है। 31 दिसंबर और 1 जनवरी को भी इससे राहत के आसार कम हैं।
 
-यह दौर आज खत्म नहीं होगा। विभाग के मुताबिक 29 से 31 दिसंबर तक रात और सुबह बहुत घना कोहरा रह सकता है और 1 जनवरी को भी कोहरा बना रहेगा।
+इससे पहले विभाग ने 28 दिसंबर के लिए हरियाणा और पंजाब के 18 ज़िलों में घने से बहुत घने कोहरे का रेड अलर्ट जारी किया था। विभाग के चंडीगढ़ केंद्र ने कहा था कि कोहरे से सड़क, रेल और हवाई यातायात प्रभावित हो सकता है।
+
+## अब ठंडी हवा से बढ़ेगी सर्दी
+
+बारिश लाने वाला सिस्टम अब कमज़ोर पड़ चुका है और उत्तर-पश्चिम से आने वाली ठंडी हवा पारा गिरा सकती है। पड़ोसी दिल्ली में न्यूनतम तापमान 29 दिसंबर को 7 से 9 डिग्री और 30 दिसंबर को 5 से 7 डिग्री रहने का अनुमान है। दिन का पारा वहां 17 से 19 डिग्री के आसपास रह सकता है। दिसंबर के बाकी दिनों में हरियाणा, पंजाब और दिल्ली के लिए शीतलहर की चेतावनी भी है।
 
 ## रात का पारा 6 से 8 डिग्री गिरेगा
 
 बादलों के कारण इन दिनों रातें सामान्य से गर्म रही हैं। अमर उजाला की 27 दिसंबर की रिपोर्ट में हिसार का न्यूनतम तापमान 14.5 डिग्री और रोहतक का 14.4 डिग्री बताया गया, जो सामान्य से करीब 8 डिग्री ज़्यादा है। सबसे कम 7.5 डिग्री महेंद्रगढ़ में रहा। बारिश रुकने के बाद न्यूनतम तापमान 6 से 8 डिग्री तक गिर सकता है।
 
-## बारिश अभी थमी नहीं है
+## रविवार को था बारिश का अनुमान
 
-रविवार को जारी बुलेटिन के मुताबिक, पंजाब, हरियाणा और चंडीगढ़ में बारिश का दौर अगले 36 घंटे तक चल सकता है। कुछ जगह गरज के साथ बिजली चमकने और ओले गिरने की भी आशंका है।
+रविवार, 27 दिसंबर के बुलेटिन में पंजाब, हरियाणा और चंडीगढ़ में अगले 36 घंटे तक बारिश का दौर चलने का अनुमान था। कुछ जगह बिजली चमकने और ओले गिरने की आशंका भी जताई गई थी।
 
 हरियाणा कृषि विश्वविद्यालय, हिसार के मौसम वैज्ञानिक डॉ. मदन खीचड़ ने रविवार को प्रदेश के ज़्यादातर इलाकों में बारिश का अनुमान जताया। इनमें सिरसा, फतेहाबाद, हिसार, भिवानी, चरखी दादरी, पंचकूला, अंबाला, यमुनानगर, कुरुक्षेत्र, कैथल, करनाल, पानीपत, सोनीपत, रोहतक और जींद शामिल हैं।
 
@@ -32,7 +36,6 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 
 | तारीख | अनुमान |
 |---|---|
-| 28 दिसंबर | कुछ इलाकों में हल्की बारिश, सुबह घना कोहरा |
 | 29 से 31 दिसंबर | रात और सुबह बहुत घना कोहरा, ठंड बढ़ेगी |
 | 1 जनवरी | कोहरा जारी रहने के आसार |
 
@@ -49,4 +52,4 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 
 ## रेड और ऑरेंज अलर्ट का फर्क
 
-मौसम विभाग चार रंगों में चेतावनी देता है। हरा मतलब कोई खतरा नहीं, पीला मतलब मौसम पर नज़र रखें। ऑरेंज अलर्ट का मतलब है तैयार रहें, जबकि रेड अलर्ट सबसे ऊपर का स्तर है और इसमें सावधानी के कदम तुरंत उठाने होते हैं। हरियाणा और पंजाब में बारिश और ओलों के लिए 27 और 28 दिसंबर का ऑरेंज अलर्ट है, जबकि कोहरे के लिए रेड अलर्ट दिया गया है।
+मौसम विभाग चार रंगों में चेतावनी देता है। हरा मतलब कोई खतरा नहीं, पीला मतलब मौसम पर नज़र रखें। ऑरेंज अलर्ट का मतलब है तैयार रहें, जबकि रेड अलर्ट सबसे ऊपर का स्तर है और इसमें सावधानी के कदम तुरंत उठाने होते हैं। हरियाणा और पंजाब में बारिश और ओलों के लिए 27 और 28 दिसंबर का ऑरेंज अलर्ट था, जबकि 28 दिसंबर को कोहरे के लिए रेड अलर्ट दिया गया था।
