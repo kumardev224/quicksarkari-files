@@ -111,7 +111,9 @@
   // ---------- saving ----------
   // small:true  -> date-preserving save (snippet 36 qs_conv), for link fill-ins / typo / format fixes
   // small:false -> normal REST save (changes "Updated" time) — only for real updates (new stage, new result, date change)
-  QS.save = async function (id, content, { small = false, title, extra } = {}) {
+  QS.save = async function (id, content, { small = false, title, extra, seo } = {}) {
+    // user 29.12.2026: a title change must ALWAYS update the Rank Math meta title + description too
+    if (title && !(seo && seo.desc)) throw new Error('Title change needs {seo:{desc, kw}} — update the meta title and description in the same save.');
     if (small) {
       if (title || extra) throw new Error('Small save cannot change title/categories (would bump date). Use REST for real updates.');
       const cur = (await fetch('/wp-json/wp/v2/posts/' + id + '?context=edit&_fields=content', { headers: N() }).then(r => r.json())).content.raw;
@@ -125,6 +127,7 @@
       if (!r.id) throw new Error('REST save failed: ' + JSON.stringify(r).slice(0, 300));
     }
     const link = (await fetch('/wp-json/wp/v2/posts/' + id + '?_fields=link,modified', { headers: N() }).then(r => r.json()));
+    if (title && seo) await window._seo(id, title, seo.desc, seo.kw || '');
     // user 29.12.2026: clear the page cache after each update (LiteSpeed Toolbox > Purge by URL: post + home + daily updates)
     try { link.purged = await QS.purge([link.link, location.origin + '/', location.origin + '/daily-govt-job-updates/']); } catch (e) { link.purged = 'FAILED ' + e.message; }
     return link;

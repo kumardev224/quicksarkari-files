@@ -113,3 +113,6 @@ Never repeat this mistake.
 
 ## Page cache (user 29.12.2026)
 Clear the LiteSpeed page cache after every post update. `QS.save` now does it itself (`QS.purge([post, home, daily-govt-job-updates])`, Toolbox > Purge by URL); check `.purged === 200` in its result. For new posts created by a direct REST POST (not QS.save), call `QS.purge([link, home, daily])` yourself.
+
+## Meta title and description (user 29.12.2026: "you forgot to change the meta title and description")
+Whenever a post's title changes (new stage, new update), the Rank Math meta title AND meta description must be updated in the same save. `QS.save(id, h, {title, seo:{desc, kw}})` now refuses a title change without `seo` and calls `_seo` itself. New posts: call `_seo` right after creating. After saving, check the live page `<title>` and `meta[name=description]`.
