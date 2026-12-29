@@ -2571,6 +2571,26 @@
   [
    24321,
    "DSSSB MTS 812/24 marks + e-dossier: rebuild"
+  ],
+  [
+   5323,
+   "EMRS ESSE 2025 DV: full rebuild, venue table kept"
+  ],
+  [
+   11329,
+   "UPSC CMS 2026 written result: rebuild, 2923 qualified"
+  ],
+  [
+   8292,
+   "NCERT non-teaching: rebuild with 47-post table"
+  ],
+  [
+   23824,
+   "UGC NET June 2026 result: rebuild"
+  ],
+  [
+   23743,
+   "Rewari Court Steno result: rebuild, lists kept"
   ]
  ],
  "skipped": [
@@ -3171,11 +3191,6 @@
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [],
   "6": [
-   5323,
-   11329,
-   8292,
-   23824,
-   23743,
    23650,
    23621,
    16991,
