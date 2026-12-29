@@ -4,8 +4,8 @@ summary: मोटर वाहन संशोधन बिल में ओव
 cat: desh
 date: 2026-12-29 06:24
 tags: ओवरस्पीडिंग जुर्माना, ई-बाइक 16 साल, मोटर वाहन संशोधन बिल 2026, ड्राइविंग लाइसेंस, चालान
-image: motor-vehicles-bill-2026-overspeeding-fine-ebike-16-years-other-state-vehicle.webp
-photo: motor-vehicles-bill-2026-overspeeding-fine-ebike-16-years-other-state-vehicle-photo.webp
+image: motor-vehicles-bill-2026-overspeeding-fine-ebike-16-years-other-state-vehicle-v2.webp
+photo: motor-vehicles-bill-2026-overspeeding-fine-ebike-16-years-other-state-vehicle-v2-photo.webp
 image_alt: खुले मैदान में खड़ा सफेद इलेक्ट्रिक स्कूटर
 caption: सांकेतिक तस्वीर
 credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
