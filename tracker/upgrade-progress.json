@@ -2599,6 +2599,18 @@
   [
    23621,
    "UPTET 2026 result: rebuild with stats, age fixed"
+  ],
+  [
+   16991,
+   "SBI Apprentice result: rebuild, state table"
+  ],
+  [
+   21668,
+   "HTET July 2026 result: rebuild, dates corrected"
+  ],
+  [
+   41669,
+   "(user) RVUNL JE Electrical DV list + search box added"
   ]
  ],
  "skipped": [
@@ -3199,8 +3211,6 @@
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [],
   "6": [
-   16991,
-   21668,
    20640,
    23124,
    23104,
