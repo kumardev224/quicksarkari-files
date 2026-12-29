@@ -12,7 +12,7 @@ window.G453 = (function () {
       dates: [['Notification Date', '30.07.2026'], ['Apply Start Date', '01.08.2026 (2:00 PM)'], ['Last Date to Apply', '15.08.2026 (11:59 PM)'], ['Provisional Answer Key cum Response Sheet', '18.11.2026'], ['Final Answer Key', R('29.12.2026')], ['Result', 'To be notified']],
       fees: [['General (Unreserved)', 'Rs. 500/-'], ['SC / ST / SEBC / EWS / All Women / PwD / Ex-Servicemen', 'Rs. 400/-'], ['Refund', 'Fee refunded to candidates who appear in the exam']],
       age: '18 to 33 years as on 15.08.2026; upper age relaxation as per Gujarat Government rules',
-      tables: [{ head: ['Post Name', 'Vacancy', 'Qualification'], rows: [['Additional Assistant Engineer (Electrical), Class-3', '2', 'Diploma in Electrical Engineering (Diploma in Electrical and Electronics Engineering is treated as equivalent); basic computer knowledge; Gujarati / Hindi'], [B('Total'), B('2'), '']] }],
+      tables: [{ head: ['Post Name', 'Vacancy', 'Qualification'], rows: [['Additional Assistant Engineer (Electrical), Class-3', '2', 'Diploma in Electrical Engineering (Diploma in Electrical and Electronics Engineering is treated as equivalent); basic computer knowledge; Gujarati / Hindi']] }],
       vacNote: 'Pay: Rs. 49,600 per month fixed for the first five years; thereafter Level-7 (Rs. 39,900 – 1,26,600) on satisfactory service.',
       patTitle: 'GSSSB AAE (Electrical) Exam Pattern and Marking',
       pattern: [{ head: ['Part', 'Subject', 'Questions / Marks'], rows: [['Part-A', 'Reasoning, Data Interpretation, Quantitative Aptitude, Constitution, Current Affairs, Gujarati and English Comprehension', '90'], ['Part-B', 'Concerned subject (Electrical)', '120'], [B('Total'), '', B('210')]] }],

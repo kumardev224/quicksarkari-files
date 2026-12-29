@@ -12,7 +12,7 @@ window.G423 = (function () {
       dates: [['Notification Date', '06.06.2026'], ['Apply Start Date', '06.06.2026 (2:00 PM)'], ['Last Date to Apply (Extended)', '13.07.2026'], ['Fee Last Date (Extended)', '15.07.2026'], ['Final Result', R('29.12.2026')]],
       fees: [['General (Unreserved)', 'Rs. 500/-'], ['SC / ST / SEBC / EWS / All Women / PwD / Ex-Servicemen', 'Rs. 400/-'], ['Refund', 'Fee refunded to candidates who appear in the exam']],
       age: '18 to 35 years as on 20.06.2026; upper age relaxation as per Gujarat Government rules',
-      tables: [{ head: ['Post Name', 'Vacancy', 'Qualification'], rows: [['Junior Udyog Nirikshak (Junior Industries Inspector), Class-3', '60', 'B.E. / B.Tech (except Civil), or Diploma in Engineering / Technology (except Civil) with about 2 years of practical experience as laid down in the notification; computer knowledge; Gujarati / Hindi'], [B('Total'), B('60'), '']] }],
+      tables: [{ head: ['Post Name', 'Vacancy', 'Qualification'], rows: [['Junior Udyog Nirikshak (Junior Industries Inspector), Class-3', '60', 'B.E. / B.Tech (except Civil), or Diploma in Engineering / Technology (except Civil) with about 2 years of practical experience as laid down in the notification; computer knowledge; Gujarati / Hindi']] }],
       vacNote: 'Pay: Rs. 40,800 per month fixed for the first five years; thereafter Level-5 (Rs. 29,200 – 92,300) on satisfactory service.',
       patTitle: 'GSSSB Junior Industries Inspector Cut Off Marks 2026 (Final, out of 210)',
       pattern: [{ head: ['Category', 'Common', 'Female'], rows: [['General', '168.00', '144.25'], ['EWS', '165.00', '143.25'], ['SEBC', '161.50', '130.50'], ['SC', '161.00', '142.25'], ['ST', '146.75', '121.50'], ['Ex-Serviceman', '106.50', '–']] }],
