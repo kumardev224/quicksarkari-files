@@ -9,8 +9,8 @@ window.ALPR = (function () {
   const T = (cls, inner) => `<!-- wp:table {"hasFixedLayout":false,"className":"${cls}"} -->\n<figure class="wp-block-table ${cls}"><table>${inner}</table></figure>\n<!-- /wp:table -->\n\n`;
   function zoneTable() {
     const dec = ZONES.filter(z => DEC[z]), rest = ZONES.filter(z => !DEC[z]);
-    const rows = dec.map(z => `<tr><td>RRB ${z} (${DEC[z][0]})</td><td><a href="${DEC[z][1]}" target="_blank" rel="noopener"><strong>Result &amp; Cut Off PDF</strong></a></td></tr>`).concat(rest.map(z => `<tr><td>RRB ${z}</td><td>Available Soon</td></tr>`));
-    return T('qs-tbl', '<thead><tr><th>RRB Zone</th><th>Result PDF</th></tr></thead><tbody>' + rows.join('') + '</tbody>');
+    const rows = dec.map(z => `<tr><td>RRB ${z} (${DEC[z][0]})</td><td><a href="${DEC[z][1]}" target="_blank" rel="noopener"><strong>Result PDF</strong></a></td><td><a href="${DEC[z][3] || DEC[z][1]}" target="_blank" rel="noopener"><strong>Cut Off PDF</strong></a></td></tr>`).concat(rest.map(z => `<tr><td>RRB ${z}</td><td>Result Awaited</td><td>Result Awaited</td></tr>`));
+    return T('qs-tbl', '<thead><tr><th>RRB Zone</th><th>Result PDF</th><th>Cut Off PDF</th></tr></thead><tbody>' + rows.join('') + '</tbody>');
   }
   function spec(widget) {
     const dec = ZONES.filter(z => DEC[z]);
@@ -32,7 +32,7 @@ window.ALPR = (function () {
       stepsTitle: 'How to Check RRB ALP Result 2026',
       steps: ['Enter your 14-digit roll number in the result search box below and click Check Result.', 'Or open the Result PDF of your RRB from the zone wise table and press Ctrl + F to find your roll number.', 'Check the category wise normalised cut-off marks of your RRB.', 'Open the Score Card link (from 30.12.2026) and log in with your Registration Number and Date of Birth to see your marks.', 'If shortlisted, prepare for CBT-2 and watch for the exam city slip about 10 days before the exam.'],
       widget: widget + zoneTable(),
-      links: [['RRB ALP CBT-1 Score Card (from 30.12.2026)', 'Score Card', SC], ['RRB Ajmer ALP Result & Cut Off (29.12.2026)', 'Result PDF', DEC['Ajmer'][1]], ['RRB ALP Answer Key 2026', 'Answer Key', 'https://quicksarkari.com/rrb-alp-answer-key-2026/'], ['RRB ALP Recruitment 2026 (CEN 01/2026)', 'Notification', 'https://quicksarkari.com/railway-rrb-alp-recruitment-cen-01-2026/'], ['RRB ALP Syllabus & Exam Pattern', 'Syllabus', 'https://quicksarkari.com/rrb-alp-syllabus-exam-pattern-selection-process/'], ['Official Website', 'RRB Ajmer', 'https://www.rrbajmer.gov.in/']],
+      links: [['RRB ALP CBT-1 Score Card (from 30.12.2026)', 'Score Card', SC], ['RRB ALP Answer Key 2026', 'Answer Key', 'https://quicksarkari.com/rrb-alp-answer-key-2026/'], ['RRB ALP Recruitment 2026 (CEN 01/2026)', 'Notification', 'https://quicksarkari.com/railway-rrb-alp-recruitment-cen-01-2026/'], ['RRB ALP Syllabus & Exam Pattern', 'Syllabus', 'https://quicksarkari.com/rrb-alp-syllabus-exam-pattern-selection-process/'], ['Official Website', 'RRB Ajmer', 'https://www.rrbajmer.gov.in/']],
       hiH: 'RRB ALP रिजल्ट 2026: हिंदी में जानकारी',
       hi: 'रेलवे भर्ती बोर्ड ने CEN 01/2026 के तहत असिस्टेंट लोको पायलट (ALP) के 14,627 पदों की CBT-1 परीक्षा (03 से 05 नवंबर 2026) का रिजल्ट जारी करना शुरू कर दिया है। RRB अजमेर ने 29.12.2026 को रिजल्ट जारी किया है, जिसमें 10,650 उम्मीदवारों को CBT-2 के लिए शॉर्टलिस्ट किया गया है। UR का कट-ऑफ 73.1758 है। उम्मीदवार 30.12.2026 से 15 दिन तक रजिस्ट्रेशन नंबर और जन्मतिथि से अपना स्कोर कार्ड देख सकते हैं। CBT-2 परीक्षा 02 और 03 फरवरी 2027 को संभावित है। बाकी RRB के रिजल्ट जारी होते ही इसी पेज पर जोड़े जाएंगे।',
       other: [['Roll Number', '14 digits; list in ascending order, not merit'], ['Score Card', 'Login with Registration Number and Date of Birth, from 30.12.2026 for 15 days'], ['CBT-2 Intimation', 'Through website, SMS and email about 10 days before the exam'], ['Candidature', 'Provisional; RRB may cancel it at any stage for wrong data or malpractice']],
