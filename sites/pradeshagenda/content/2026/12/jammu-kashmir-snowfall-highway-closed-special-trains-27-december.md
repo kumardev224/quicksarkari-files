@@ -1,19 +1,27 @@
-title: वैष्णो देवी यात्रा तीन दिन बाद फिर शुरू, कटरा में पंजीकरण की कतारें, नए साल के लिए सुरक्षा बढ़ी
-seo_title: वैष्णो देवी यात्रा फिर शुरू: कटरा, हाईवे और उड़ानें
-summary: मौसम सुधरने पर वैष्णो देवी यात्रा सोमवार, 28 दिसंबर को तीन दिन बाद फिर शुरू हुई। इस साल अब तक 94.70 लाख श्रद्धालु पहुंचे हैं। कश्मीर में बर्फबारी से जुड़े हादसों में कम से कम 11 मौतें हुई हैं।
+title: जम्मू-श्रीनगर हाईवे चार दिन बाद आंशिक रूप से खुला, माछिल में हिमस्खलन से चार जवानों की मौत
+seo_title: जम्मू-श्रीनगर हाईवे आंशिक रूप से खुला, माछिल में 4 जवानों की मौत
+summary: जम्मू-श्रीनगर हाईवे सोमवार शाम फंसी गाड़ियों के लिए खुला और श्रीनगर से उड़ानें भी शुरू हुईं। माछिल सेक्टर में हिमस्खलन से चार जवानों की जान गई। वैष्णो देवी यात्रा भी फिर चल रही है।
 cat: desh
 district: 
 date: 2026-12-27 16:24
-updated: 2026-12-28 21:35
-sources: The Statesman (IANS)|https://www.thestatesman.com/india/j-kashmir-red-alert-highways-closed-1503679094.html;;The Kashmir Images|https://thekashmirimages.com/2026/12/27/with-flights-grounded-highways-closed-over-11000-passengers-travel-safely-amid-bad-weather-through-regular-special-trains/;;Oneindia|https://www.oneindia.com/india/kashmir-snowfall-turns-deadly-9-killed-tourists-among-victims-as-avalanches-disrupt-travel-8301215.html;;उदयपुर किरण|https://udaipurkiran.com/jammu-kashmir-weather-red-alert-nine-dead-december-27-2026/;;Kashmir Reader (PTI)|https://kashmirreader.com/2026/12/28/record-december-snowfall-leaves-kashmir-reeling/;;अमर उजाला|https://www.amarujala.com/jammu/50-000-pilgrims-stranded-at-vaishno-devi-one-foot-of-snow-disrupts-srinagar-airport-2026-12-28;;Punjab Kesari (IANS)|https://english.punjabkesari.com/india/mata-vaishno-devi-yatra-resumes-after-three-days;;Open Magazine (ANI)|https://openthemagazine.com/india/heavy-snowfall-kills-11-in-jk-leaves-7-missing-254-roads-blocked-in-himachal-pradesh
-tags: वैष्णो देवी यात्रा, कटरा, जम्मू-कश्मीर, बर्फबारी, हिमस्खलन, स्पेशल ट्रेन
+updated: 2026-12-29 05:35
+sources: The Statesman (IANS)|https://www.thestatesman.com/india/j-kashmir-red-alert-highways-closed-1503679094.html;;The Kashmir Images|https://thekashmirimages.com/2026/12/27/with-flights-grounded-highways-closed-over-11000-passengers-travel-safely-amid-bad-weather-through-regular-special-trains/;;Oneindia|https://www.oneindia.com/india/kashmir-snowfall-turns-deadly-9-killed-tourists-among-victims-as-avalanches-disrupt-travel-8301215.html;;उदयपुर किरण|https://udaipurkiran.com/jammu-kashmir-weather-red-alert-nine-dead-december-27-2026/;;Kashmir Reader (PTI)|https://kashmirreader.com/2026/12/28/record-december-snowfall-leaves-kashmir-reeling/;;अमर उजाला|https://www.amarujala.com/jammu/50-000-pilgrims-stranded-at-vaishno-devi-one-foot-of-snow-disrupts-srinagar-airport-2026-12-28;;Punjab Kesari (IANS)|https://english.punjabkesari.com/india/mata-vaishno-devi-yatra-resumes-after-three-days;;Open Magazine (ANI)|https://openthemagazine.com/india/heavy-snowfall-kills-11-in-jk-leaves-7-missing-254-roads-blocked-in-himachal-pradesh;;Kashmir Observer|https://kashmirobserver.net/2026/12/28/kashmir-in-snow-grip-19-dead-life-disrupted/;;Kashmir Observer (हाईवे)|https://kashmirobserver.net/2026/12/28/nh-44-partially-reopens-flights-resume-in-kashmir/;;Kashmir Life|https://kashmirlife.net/in-48-hours-snow-fury-claims-19-lives-across-jammu-kashmir-6-missing-467642/;;Kashmir Reader (PTI) 29 दिसंबर|https://kashmirreader.com/2026/12/29/jmu-sgr-nh-reopened-for-traffic-after-four-days-closure/;;Kashmir Vision (PTI)|https://kashmirvision.in/2026/12/29/snowfall-aftermath-bodies-of-four-soldiers-recovered-after-avalanches/;;Deccan Chronicle|https://www.deccanchronicle.com/nation/three-soldiers-bodies-recovered-after-avalanche-in-jks-machil-2018041
+tags: जम्मू-श्रीनगर हाईवे, माछिल, जम्मू-कश्मीर, बर्फबारी, हिमस्खलन, वैष्णो देवी यात्रा
 caption: सांकेतिक तस्वीर
 image_alt: बर्फ से ढके पहाड़ी रास्ते का दृश्य
-image: jammu-kashmir-snowfall-highway-closed-special-trains-27-december-v4.webp
-photo: jammu-kashmir-snowfall-highway-closed-special-trains-27-december-v4-photo.webp
+image: jammu-kashmir-snowfall-highway-closed-special-trains-27-december-v5.webp
+photo: jammu-kashmir-snowfall-highway-closed-special-trains-27-december-v5-photo.webp
 credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
-माता वैष्णो देवी की यात्रा सोमवार, 28 दिसंबर को तीन दिन बाद फिर शुरू हो गई। समाचार एजेंसी IANS के मुताबिक मौसम सुधरने पर श्राइन बोर्ड ने इसकी घोषणा की। भारी बारिश के कारण शुक्रवार शाम से यात्रा रोक दी गई थी।
+जम्मू-श्रीनगर राष्ट्रीय राजमार्ग चार दिन बंद रहने के बाद सोमवार, 28 दिसंबर की शाम आंशिक रूप से खोल दिया गया। अभी रास्ते में फंसी गाड़ियों को ही निकाला जा रहा है। उधर कुपवाड़ा के माछिल सेक्टर में हिमस्खलन की चपेट में आए चार जवानों के शव सोमवार को मिले।
+
+## माछिल में चार जवानों की जान गई
+
+समाचार एजेंसी PTI के मुताबिक हिमस्खलन रविवार को नियंत्रण रेखा के पास अग्रिम इलाके में आया था। जान गंवाने वालों में दो जूनियर कमीशंड अफसर भी हैं। सोमवार को ही गुरेज़ के तुलैल इलाके से एक भाई और बहन के शव निकाले गए।
+
+## वैष्णो देवी यात्रा फिर शुरू
+
+माता वैष्णो देवी की यात्रा भी सोमवार को तीन दिन बाद फिर शुरू हो गई। समाचार एजेंसी IANS के मुताबिक मौसम सुधरने पर श्राइन बोर्ड ने इसकी घोषणा की। भारी बारिश के कारण शुक्रवार शाम से यात्रा रोक दी गई थी।
 
 अमर उजाला ने रविवार को करीब 50 हज़ार श्रद्धालुओं के कटरा में रुके होने की खबर दी थी। अब RFID पंजीकरण केंद्रों पर कतारें लगी हैं और पुलिस ने लोगों से धैर्य रखने और नियम मानने की अपील की है।
 
@@ -23,7 +31,9 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 
 ## बर्फबारी से कितना नुकसान हुआ
 
-भारी बर्फबारी और बारिश से जुड़े हादसों में जम्मू-कश्मीर और लद्दाख में कम से कम 10 लोगों की जान जाने का आंकड़ा समाचार एजेंसी PTI ने दिया था। ओपन मैगज़ीन की सोमवार सुबह की रिपोर्ट में अकेले जम्मू-कश्मीर में कम से कम 11 मौतें और सात लोग लापता बताए गए हैं। अमर उजाला ने दो दिन में 14 मौतें बताई हैं। शनिवार देर रात एक और हिमस्खलन के बाद पहले छह लोगों के लापता होने की खबर थी और भारी बर्फ से तलाश में दिक्कत आ रही है।
+मौतों के आंकड़े अलग-अलग हैं। PTI ने घाटी में हाल की बर्फबारी से जुड़े हादसों में 16 मौतें बताई हैं। कश्मीर ऑब्ज़र्वर और कश्मीर लाइफ ने यह संख्या 19 दी है, और उनकी सूची में लद्दाख के मीनामर्ग का हादसा भी शामिल है। दोनों के मुताबिक छह लोग लापता हैं। अधिकारियों के अनुसार करीब 70 मकानों को नुकसान पहुंचा है।
+
+सोनमर्ग में करीब 600 लोग फंसे थे। पुलिस प्रवक्ता के मुताबिक इनमें से 200 से ज़्यादा पर्यटकों को सोमवार को सुरक्षित निकाला गया।
 
 ## 36 साल में दिसंबर की सबसे ज़्यादा बारिश
 
@@ -31,23 +41,24 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 
 ## कहां क्या हुआ
 
-बांदीपोरा के गुरेज़ में रात के समय हिमस्खलन एक गांव पर आ गिरा, जिसमें एक बच्चे समेत तीन लोगों की मौत हुई। रामबन के बनिहाल में हाईवे पर एक गाड़ी पर बड़ी चट्टान गिरने से ओडिशा के चार पर्यटक मारे गए। लद्दाख के मीनामर्ग में श्रीनगर-लेह हाईवे पर हिमस्खलन से दो लोगों की जान गई।
+बांदीपोरा के गुरेज़ में रात के समय हिमस्खलन एक गांव पर आ गिरा, जिसमें एक बच्चे समेत तीन लोगों की मौत हुई। रामबन के बनिहाल में हाईवे पर एक गाड़ी पर बड़ी चट्टान गिरने से ओडिशा के चार पर्यटक मारे गए। लद्दाख के मीनामर्ग में श्रीनगर-लेह हाईवे पर हिमस्खलन से तीन लोगों की जान गई।
 
 गुरेज़ में हिमस्खलन शनिवार तड़के करीब 1:45 बजे आया। इससे तीन परिवारों के आठ मकानों को नुकसान पहुंचा। मीनामर्ग में 19 लोगों को बचा लिया गया। तुलैल में सेना के एक कैंप के पास बर्फ में दबे दो जवान भी सुरक्षित निकाल लिए गए।
 
 ## रास्ते और उड़ानें
 
-सड़क और उड़ानों की यह स्थिति रविवार और सोमवार सुबह तक की रिपोर्टों पर आधारित है। हाईवे खुलने की पुष्टि अभी नहीं मिली है।
+यह स्थिति सोमवार रात तक की रिपोर्टों पर आधारित है।
 
-- **सड़क:** जम्मू-श्रीनगर राष्ट्रीय राजमार्ग शुक्रवार दोपहर से बंद था। रामबन के पास पत्थर गिर रहे थे और सड़क में दरारें आई थीं। मुगल रोड और किश्तवाड़-सिंथन-अनंतनाग मार्ग भी बंद थे।
-- **उड़ान:** रविवार को श्रीनगर हवाई अड्डे की सभी उड़ानें रद्द रहीं। अमर उजाला के मुताबिक सोमवार की भी नौ उड़ानें रद्द हैं।
+- **जम्मू-श्रीनगर हाईवे:** सोमवार शाम दोनों तरफ फंसी गाड़ियों को निकलने दिया गया। PTI के मुताबिक आम यातायात खोलने पर फैसला मंगलवार सुबह हालात देखकर होगा।
+- **बंद सड़कें:** मुगल रोड, किश्तवाड़-सिंथन-अनंतनाग और श्रीनगर-सोनमर्ग-गुमरी मार्ग।
+- **उड़ान:** श्रीनगर से उड़ानें तीन दिन बाद शुरू हुईं। सोमवार को 18 उड़ानों से 3,361 यात्रियों ने सफर किया, हालांकि कई उड़ानें रद्द भी रहीं।
 - **वैष्णो देवी यात्रा:** सोमवार, 28 दिसंबर को फिर शुरू।
 
 ## रेलवे से मिली राहत
 
-सड़क और हवाई रास्ता रुकने पर रेलवे ही सबसे बड़ा सहारा बना है। शनिवार को नियमित और स्पेशल ट्रेनों से 11 हज़ार से ज़्यादा यात्रियों ने श्रीनगर और जम्मू के बीच सफर किया। रविवार के लिए भी श्रीनगर से श्री माता वैष्णो देवी कटरा तक दो स्पेशल ट्रेनें तय की गईं, पहली सुबह 9:30 बजे और दूसरी दोपहर 12 बजे।
+सड़क और हवाई रास्ता रुकने पर रेलवे ही सबसे बड़ा सहारा बना। शनिवार को नियमित और स्पेशल ट्रेनों से 11 हज़ार से ज़्यादा यात्रियों ने श्रीनगर और जम्मू के बीच सफर किया। रविवार के लिए भी श्रीनगर से श्री माता वैष्णो देवी कटरा तक दो स्पेशल ट्रेनें तय की गईं, पहली सुबह 9:30 बजे और दूसरी दोपहर 12 बजे।
 
-श्रीनगर मौसम केंद्र के मुताबिक पश्चिमी विक्षोभ कमज़ोर पड़ रहा है और मंगलवार, 29 दिसंबर से मौसम सूखा रहने का अनुमान है।
+श्रीनगर मौसम केंद्र के मुताबिक मंगलवार, 29 दिसंबर को मौसम ठंडा और ज़्यादातर सूखा रहेगा। 3 और 4 जनवरी को फिर बारिश और बर्फबारी का अनुमान है।
 
 ## सात ज़िलों में हिमस्खलन की चेतावनी
 
