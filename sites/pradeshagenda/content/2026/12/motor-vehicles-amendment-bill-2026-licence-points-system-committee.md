@@ -4,6 +4,7 @@ summary: नितिन गडकरी ने मोटर वाहन सं
 cat: desh
 district: 
 date: 2026-12-28 16:33
+updated: 2026-12-29 06:24
 sources: Business Standard|https://www.business-standard.com/india-news/motor-vehicles-national-highways-amendment-bills-referred-to-standing-committees-126122800514_1.html;;INVC|https://www.internationalnewsandviews.com/gadkari-introduces-motor-vehicles-bill-in-lok-sabha-with-points-system-for/;;UNI|https://www.uniindia.com/national/three-key-bills-on-highways-motor-vehicles-and-tobacco-board-introduced-in-lok-sabha-amid-opposition/291763
 tags: मोटर वाहन संशोधन बिल 2026, ड्राइविंग लाइसेंस, नितिन गडकरी, लोकसभा, ट्रैफिक नियम
 caption: सांकेतिक तस्वीर
@@ -32,6 +33,8 @@ INVC की रिपोर्ट में बिल के ये प्रस
 - **मालवाहक वाहन:** 3,000 किलो से ज़्यादा और 18,500 किलो तक के वाहन को अपने ही राज्य में चलने के लिए परमिट नहीं चाहिए होगा। खतरनाक सामान ढोने वाले वाहन इस छूट से बाहर रहेंगे।
 - **परमिट की अवधि:** ज़्यादातर परमिट पांच की जगह 10 साल तक के लिए लिए जा सकेंगे।
 - **हादसे का मुआवज़ा:** फैसले के खिलाफ अपील तभी होगी जब विवाद कम से कम 5 लाख रुपये का हो। अभी यह सीमा 1 लाख रुपये है।
+
+ओवरस्पीडिंग के जुर्माने का भी नया ढांचा प्रस्तावित है। किस वाहन पर कितना जुर्माना लगेगा, [पूरी तालिका यहां देखें](/desh/motor-vehicles-bill-2026-overspeeding-fine-ebike-16-years-other-state-vehicle/)।
 
 ## विपक्ष की आपत्ति, गडकरी का जवाब
 
