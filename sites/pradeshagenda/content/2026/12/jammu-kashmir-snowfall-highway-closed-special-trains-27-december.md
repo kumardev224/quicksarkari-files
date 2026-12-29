@@ -1,19 +1,21 @@
-title: जम्मू-श्रीनगर हाईवे चार दिन बाद आंशिक रूप से खुला, माछिल में हिमस्खलन से चार जवानों की मौत
-seo_title: जम्मू-श्रीनगर हाईवे आंशिक रूप से खुला, माछिल में 4 जवानों की मौत
-summary: जम्मू-श्रीनगर हाईवे सोमवार शाम फंसी गाड़ियों के लिए खुला और श्रीनगर से उड़ानें भी शुरू हुईं। माछिल सेक्टर में हिमस्खलन से चार जवानों की जान गई। वैष्णो देवी यात्रा भी फिर चल रही है।
+title: जम्मू-कश्मीर में बर्फबारी से जुड़े हादसों में मौतें बढ़कर 23, गुरेज़ में मंगलवार को छह शव मिले
+seo_title: जम्मू-कश्मीर बर्फबारी: मौतें बढ़कर 23, गुरेज़ में छह शव मिले
+summary: जम्मू-कश्मीर में बर्फबारी और हिमस्खलन से जुड़े हादसों में मौतों की संख्या 23 हो गई है। गुरेज़ में मंगलवार को छह लोगों के शव मिले। जम्मू-श्रीनगर हाईवे सोमवार शाम फंसी गाड़ियों के लिए खोला गया था।
 cat: desh
 district: 
 date: 2026-12-27 16:24
-updated: 2026-12-29 05:35
-sources: The Statesman (IANS)|https://www.thestatesman.com/india/j-kashmir-red-alert-highways-closed-1503679094.html;;The Kashmir Images|https://thekashmirimages.com/2026/12/27/with-flights-grounded-highways-closed-over-11000-passengers-travel-safely-amid-bad-weather-through-regular-special-trains/;;Oneindia|https://www.oneindia.com/india/kashmir-snowfall-turns-deadly-9-killed-tourists-among-victims-as-avalanches-disrupt-travel-8301215.html;;उदयपुर किरण|https://udaipurkiran.com/jammu-kashmir-weather-red-alert-nine-dead-december-27-2026/;;Kashmir Reader (PTI)|https://kashmirreader.com/2026/12/28/record-december-snowfall-leaves-kashmir-reeling/;;अमर उजाला|https://www.amarujala.com/jammu/50-000-pilgrims-stranded-at-vaishno-devi-one-foot-of-snow-disrupts-srinagar-airport-2026-12-28;;Punjab Kesari (IANS)|https://english.punjabkesari.com/india/mata-vaishno-devi-yatra-resumes-after-three-days;;Open Magazine (ANI)|https://openthemagazine.com/india/heavy-snowfall-kills-11-in-jk-leaves-7-missing-254-roads-blocked-in-himachal-pradesh;;Kashmir Observer|https://kashmirobserver.net/2026/12/28/kashmir-in-snow-grip-19-dead-life-disrupted/;;Kashmir Observer (हाईवे)|https://kashmirobserver.net/2026/12/28/nh-44-partially-reopens-flights-resume-in-kashmir/;;Kashmir Life|https://kashmirlife.net/in-48-hours-snow-fury-claims-19-lives-across-jammu-kashmir-6-missing-467642/;;Kashmir Reader (PTI) 29 दिसंबर|https://kashmirreader.com/2026/12/29/jmu-sgr-nh-reopened-for-traffic-after-four-days-closure/;;Kashmir Vision (PTI)|https://kashmirvision.in/2026/12/29/snowfall-aftermath-bodies-of-four-soldiers-recovered-after-avalanches/;;Deccan Chronicle|https://www.deccanchronicle.com/nation/three-soldiers-bodies-recovered-after-avalanche-in-jks-machil-2018041
+updated: 2026-12-29 23:35
+sources: The Statesman (IANS)|https://www.thestatesman.com/india/j-kashmir-red-alert-highways-closed-1503679094.html;;The Kashmir Images|https://thekashmirimages.com/2026/12/27/with-flights-grounded-highways-closed-over-11000-passengers-travel-safely-amid-bad-weather-through-regular-special-trains/;;Oneindia|https://www.oneindia.com/india/kashmir-snowfall-turns-deadly-9-killed-tourists-among-victims-as-avalanches-disrupt-travel-8301215.html;;उदयपुर किरण|https://udaipurkiran.com/jammu-kashmir-weather-red-alert-nine-dead-december-27-2026/;;Kashmir Reader (PTI)|https://kashmirreader.com/2026/12/28/record-december-snowfall-leaves-kashmir-reeling/;;अमर उजाला|https://www.amarujala.com/jammu/50-000-pilgrims-stranded-at-vaishno-devi-one-foot-of-snow-disrupts-srinagar-airport-2026-12-28;;Punjab Kesari (IANS)|https://english.punjabkesari.com/india/mata-vaishno-devi-yatra-resumes-after-three-days;;Open Magazine (ANI)|https://openthemagazine.com/india/heavy-snowfall-kills-11-in-jk-leaves-7-missing-254-roads-blocked-in-himachal-pradesh;;Kashmir Observer|https://kashmirobserver.net/2026/12/28/kashmir-in-snow-grip-19-dead-life-disrupted/;;Kashmir Observer (हाईवे)|https://kashmirobserver.net/2026/12/28/nh-44-partially-reopens-flights-resume-in-kashmir/;;Kashmir Life|https://kashmirlife.net/in-48-hours-snow-fury-claims-19-lives-across-jammu-kashmir-6-missing-467642/;;Kashmir Reader (PTI) 29 दिसंबर|https://kashmirreader.com/2026/12/29/jmu-sgr-nh-reopened-for-traffic-after-four-days-closure/;;Kashmir Vision (PTI)|https://kashmirvision.in/2026/12/29/snowfall-aftermath-bodies-of-four-soldiers-recovered-after-avalanches/;;Deccan Chronicle|https://www.deccanchronicle.com/nation/three-soldiers-bodies-recovered-after-avalanche-in-jks-machil-2018041;;Business Standard (PTI) 29 दिसंबर रात|https://www.business-standard.com/india-news/snowfall-avalanches-batter-north-india-23-killed-in-jammu-and-kashmir-126122901220_1.html
 tags: जम्मू-श्रीनगर हाईवे, माछिल, जम्मू-कश्मीर, बर्फबारी, हिमस्खलन, वैष्णो देवी यात्रा
 caption: सांकेतिक तस्वीर
-image_alt: बर्फ से ढके पहाड़ी रास्ते का दृश्य
-image: jammu-kashmir-snowfall-highway-closed-special-trains-27-december-v5.webp
-photo: jammu-kashmir-snowfall-highway-closed-special-trains-27-december-v5-photo.webp
+image_alt: बर्फबारी के बीच पहाड़ी ढलान पर बने मकान
+image: jammu-kashmir-snowfall-highway-closed-special-trains-27-december-v6.webp
+photo: jammu-kashmir-snowfall-highway-closed-special-trains-27-december-v6-photo.webp
 credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
-जम्मू-श्रीनगर राष्ट्रीय राजमार्ग चार दिन बंद रहने के बाद सोमवार, 28 दिसंबर की शाम आंशिक रूप से खोल दिया गया। अभी रास्ते में फंसी गाड़ियों को ही निकाला जा रहा है। उधर कुपवाड़ा के माछिल सेक्टर में हिमस्खलन की चपेट में आए चार जवानों के शव सोमवार को मिले।
+जम्मू-कश्मीर में बर्फबारी और हिमस्खलन से जुड़े हादसों में मौतों की संख्या बढ़कर 23 हो गई है। समाचार एजेंसी PTI की मंगलवार, 29 दिसंबर की रात की रिपोर्ट के मुताबिक बांदीपोरा ज़िले के गुरेज़ में मंगलवार को छह लोगों के शव मिले, जिनमें पांच महिलाएं या लड़कियां हैं। मुख्यमंत्री उमर अब्दुल्ला ने हालात पर समीक्षा बैठक की।
+
+जम्मू-श्रीनगर राष्ट्रीय राजमार्ग चार दिन बंद रहने के बाद सोमवार, 28 दिसंबर की शाम आंशिक रूप से खोला गया था। उस समय रास्ते में फंसी गाड़ियों को ही निकाला जा रहा था। उधर कुपवाड़ा के माछिल सेक्टर में हिमस्खलन की चपेट में आए चार जवानों के शव सोमवार को मिले।
 
 ## माछिल में चार जवानों की जान गई
 
@@ -31,7 +33,7 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 
 ## बर्फबारी से कितना नुकसान हुआ
 
-मौतों के आंकड़े अलग-अलग हैं। PTI ने घाटी में हाल की बर्फबारी से जुड़े हादसों में 16 मौतें बताई हैं। कश्मीर ऑब्ज़र्वर और कश्मीर लाइफ ने यह संख्या 19 दी है, और उनकी सूची में लद्दाख के मीनामर्ग का हादसा भी शामिल है। दोनों के मुताबिक छह लोग लापता हैं। अधिकारियों के अनुसार करीब 70 मकानों को नुकसान पहुंचा है।
+PTI के मुताबिक मंगलवार रात तक मौतों की संख्या 23 है। इससे पहले सोमवार तक के आंकड़े अलग-अलग थे: PTI ने घाटी में 16 मौतें बताई थीं, जबकि कश्मीर ऑब्ज़र्वर और कश्मीर लाइफ ने 19, जिनमें लद्दाख के मीनामर्ग का हादसा भी शामिल था। अधिकारियों के अनुसार करीब 70 मकानों को नुकसान पहुंचा है।
 
 सोनमर्ग में करीब 600 लोग फंसे थे। पुलिस प्रवक्ता के मुताबिक इनमें से 200 से ज़्यादा पर्यटकों को सोमवार को सुरक्षित निकाला गया।
 
@@ -58,7 +60,9 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 
 सड़क और हवाई रास्ता रुकने पर रेलवे ही सबसे बड़ा सहारा बना। शनिवार को नियमित और स्पेशल ट्रेनों से 11 हज़ार से ज़्यादा यात्रियों ने श्रीनगर और जम्मू के बीच सफर किया। रविवार के लिए भी श्रीनगर से श्री माता वैष्णो देवी कटरा तक दो स्पेशल ट्रेनें तय की गईं, पहली सुबह 9:30 बजे और दूसरी दोपहर 12 बजे।
 
-श्रीनगर मौसम केंद्र के मुताबिक मंगलवार, 29 दिसंबर को मौसम ठंडा और ज़्यादातर सूखा रहेगा। 3 और 4 जनवरी को फिर बारिश और बर्फबारी का अनुमान है।
+मौसम विभाग के मुताबिक 2 से 4 जनवरी के बीच हिमालयी इलाकों में फिर बारिश और बर्फबारी हो सकती है।
+
+हिमाचल के चंबा में भी मंगलवार को हिमस्खलन हुआ, जिसमें [पांच मजदूर लापता हैं](/desh/chamba-churah-avalanche-five-forest-workers-missing/)।
 
 ## सात ज़िलों में हिमस्खलन की चेतावनी
 
