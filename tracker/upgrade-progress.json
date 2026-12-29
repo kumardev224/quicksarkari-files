@@ -2547,7 +2547,31 @@
   11273,
   15348,
   24963,
-  17139
+  17139,
+  [
+   24863,
+   "RRB JE CEN 05/2025 CBT-2 result (zone table kept, dates fixed from CEN)"
+  ],
+  [
+   19536,
+   "Rajasthan Police SI PET result: full rebuild"
+  ],
+  [
+   24538,
+   "UPSSSC JA 08-Exam/2023 final result: rebuild"
+  ],
+  [
+   24485,
+   "PGIMER Nursing Officer CBT result: rebuild"
+  ],
+  [
+   24479,
+   "AFCAT 02/2026 result rebuild"
+  ],
+  [
+   24321,
+   "DSSSB MTS 812/24 marks + e-dossier: rebuild"
+  ]
  ],
  "skipped": [
   [
@@ -3147,12 +3171,6 @@
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [],
   "6": [
-   24863,
-   19536,
-   24538,
-   24485,
-   24479,
-   24321,
    5323,
    11329,
    8292,
