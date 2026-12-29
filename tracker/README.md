@@ -116,3 +116,6 @@ Clear the LiteSpeed page cache after every post update. `QS.save` now does it it
 
 ## Meta title and description (user 29.12.2026: "you forgot to change the meta title and description")
 Whenever a post's title changes (new stage, new update), the Rank Math meta title AND meta description must be updated in the same save. `QS.save(id, h, {title, seo:{desc, kw}})` now refuses a title change without `seo` and calls `_seo` itself. New posts: call `_seo` right after creating. After saving, check the live page `<title>` and `meta[name=description]`.
+
+## RRB official website (user 29.12.2026, told many times)
+All RRB zones: https://rrb.indianrailways.gov.in/ — results, cut-offs, notices are there. NEVER open or link old zonal sites (rrbgkp.gov.in, rrbbilaspur.gov.in, rrbajmer.gov.in ...).
