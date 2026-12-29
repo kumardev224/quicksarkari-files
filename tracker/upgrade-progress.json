@@ -2591,6 +2591,14 @@
   [
    23743,
    "Rewari Court Steno result: rebuild, lists kept"
+  ],
+  [
+   23650,
+   "RRB NTPC Grad CBT-2 result: rebuild, zone table cleaned"
+  ],
+  [
+   23621,
+   "UPTET 2026 result: rebuild with stats, age fixed"
   ]
  ],
  "skipped": [
@@ -3191,8 +3199,6 @@
   "note": "cat 4 and 6 lists recompute from site; skip 40022/24734 CPRI",
   "4": [],
   "6": [
-   23650,
-   23621,
    16991,
    21668,
    20640,
