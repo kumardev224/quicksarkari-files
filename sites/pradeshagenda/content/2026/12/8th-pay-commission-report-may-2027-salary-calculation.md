@@ -3,7 +3,8 @@ seo_title: 8वां वेतन आयोग: फिटमेंट फैक
 summary: केंद्र ने 27 दिसंबर तक आठवें वेतन आयोग का कोई फिटमेंट फैक्टर तय नहीं किया है। आयोग की रिपोर्ट मई 2027 के आसपास आनी है। अलग-अलग मांग और अनुमान पर सैलरी कितनी बनेगी, समझिए।
 cat: desh
 date: 2026-12-27 18:16
-sources: Upstox|https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-from-level-1-to-18-how-much-can-basic-pay-rise-under-5-fitment-factor-scenarios/article-205322/;;PSU Connect|https://www.psuconnect.in/news/8th-pay-commission-latest-update-december-2026-when-will-the-report-come-and-salary-hike-begin/68928;;Savvy HRMS|https://savvyhrms.com/blog/8th-pay-commission/;;Careers360|https://news.careers360.com/cabinet-approves-tor-of-8th-pay-commission-benefit-50-lakh-employees-and-69-lakh-pensioners/amp
+updated: 2026-12-29 17:35
+sources: Upstox|https://upstox.com/news/personal-finance/latest-updates/8th-pay-commission-from-level-1-to-18-how-much-can-basic-pay-rise-under-5-fitment-factor-scenarios/article-205322/;;PSU Connect|https://www.psuconnect.in/news/8th-pay-commission-latest-update-december-2026-when-will-the-report-come-and-salary-hike-begin/68928;;Savvy HRMS|https://savvyhrms.com/blog/8th-pay-commission/;;Careers360|https://news.careers360.com/cabinet-approves-tor-of-8th-pay-commission-benefit-50-lakh-employees-and-69-lakh-pensioners/amp;;Dynamite News|https://hindi.dynamitenews.com/business/8th-pay-commission-pension-update-central-government-pensioners
 tags: 8वां वेतन आयोग, फिटमेंट फैक्टर, केंद्रीय कर्मचारी, महंगाई भत्ता
 image: 8th-pay-commission-report-may-2027-salary-calculation-v3.webp
 photo: 8th-pay-commission-report-may-2027-salary-calculation-v3-photo.webp
@@ -18,6 +19,10 @@ image_alt: 500 रुपये के नोट और सिक्के
 आयोग 3 नवंबर 2025 को बना था और उसे सिफारिशें देने के लिए 18 महीने मिले थे। इस हिसाब से रिपोर्ट मई 2027 के आसपास आनी चाहिए। इसकी अध्यक्ष सुप्रीम कोर्ट की पूर्व जज रंजना प्रकाश देसाई हैं। रिपोर्ट आने के बाद सरकार उस पर फैसला लेगी, जिसमें और समय लग सकता है।
 
 इसका असर करीब 50 लाख केंद्रीय कर्मचारियों और 69 लाख पेंशनरों पर पड़ेगा।
+
+## पेंशन पर लोकसभा में सरकार का जवाब
+
+वित्त राज्य मंत्री पंकज चौधरी ने एक लिखित जवाब में कहा है कि पेंशन भी आयोग के विचार के विषयों में शामिल है। सवाल 28 दिसंबर को लोकसभा में पूछा गया था। सरकार ने पेंशन बढ़ने का कोई वादा या रकम नहीं बताई है। इसी जवाब में [NPS की लंबित शिकायतों](/business/nps-pension-complaints-46306-resolved-443-pending-lok-sabha/) का ब्योरा भी है।
 
 ## फिटमेंट फैक्टर से कैसे बनती है सैलरी
 
