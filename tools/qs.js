@@ -168,9 +168,9 @@
   };
 
   // Paras exam pages (from parasmocktest.com/exams, 23.12.2026) → label used in the Telegram line "✅ <Exam> Mock Tests 👇"
-  QS.parasNames = {'hssc':'HSSC','allahabad-high-court':'Allahabad High Court','bhel':'BHEL','bsf-constable-tradesman':'BSF Constable Tradesman','cat':'CAT','cisf':'CISF','computer':'Computer','concor':'CONCOR','ctet':'CTET','current-affairs':'Current Affairs','dsssb':'DSSSB','gims-greater-noida':'GIMS Greater Noida','hartron-deo':'HARTRON DEO','haryana-gk':'Haryana GK','htet':'HTET','indian-coast-guard-cgept':'Indian Coast Guard','isro':'ISRO','krcl':'KRCL','mp-high-court-assistant-grade-iii':'MP High Court Assistant','ncl':'NCL','ncrtc':'NCRTC','punjab-haryana-high-court-clerk':'Punjab & Haryana High Court Clerk','rrb-ntpc-graduate':'RRB NTPC Graduate','rrb-ntpc-undergraduate':'RRB NTPC Undergraduate','rrb-station-master':'RRB Station Master','rrb-group-d':'RRB Group D','rpsc-ras':'RPSC RAS','rrb-je':'RRB JE','rrb-paramedical':'RRB Paramedical','rrb-technician':'RRB Technician','rssb':'RSSB','skau-kurukshetra':'SKAU Kurukshetra','ssc-chsl':'SSC CHSL','ssc-cpo':'SSC CPO','ssc-gd':'SSC GD','ssc-je':'SSC JE','ssc-mts':'SSC MTS','supreme-court-of-india':'Supreme Court','typing-test':'Typing','up-police':'UP Police','upessc-prt':'UPESSC PRT','uppsc-pcs':'UPPSC PCS','upsc-epfo':'UPSC EPFO','upsssc':'UPSSSC'};
+  QS.parasNames = {'hssc':'HSSC','allahabad-high-court':'Allahabad High Court','bhel':'BHEL','bsf-constable-tradesman':'BSF Constable Tradesman','cat':'CAT','cisf':'CISF','computer':'Computer','concor':'CONCOR','ctet':'CTET','current-affairs':'Current Affairs','dsssb':'DSSSB','gims-greater-noida':'GIMS Greater Noida','hartron-deo':'HARTRON DEO','haryana-gk':'Haryana GK','htet':'HTET','indian-coast-guard-cgept':'Indian Coast Guard','isro':'ISRO','krcl':'KRCL','mp-high-court-assistant-grade-iii':'MP High Court Assistant','ncl':'NCL','ncrtc':'NCRTC','punjab-haryana-high-court-clerk':'Punjab & Haryana High Court Clerk','rrb-ntpc-graduate':'RRB NTPC Graduate','rrb-ntpc-undergraduate':'RRB NTPC Undergraduate','rrb-station-master':'RRB Station Master','rrb-group-d':'RRB Group D','rpsc-ras':'RPSC RAS','rrb-je':'RRB JE','rrb-paramedical':'RRB Paramedical','rrb-technician':'RRB Technician','rssb':'RSSB','skau-kurukshetra':'SKAU Kurukshetra','ssc-chsl':'SSC CHSL','ssc-cpo':'SSC CPO','ssc-gd':'SSC GD','ssc-je':'SSC JE','ssc-mts':'SSC MTS','supreme-court-of-india':'Supreme Court','typing-test':'Typing','up-police':'UP Police','upessc-prt':'UPESSC PRT','uppsc-pcs':'UPPSC PCS','upsc-epfo':'UPSC EPFO','upsssc':'UPSSSC','bel':'BEL','rrb-ministerial-isolated':'RRB Ministerial & Isolated','ssc-cgl':'SSC CGL','ugc-net':'UGC NET','english':'English','maths':'Maths','reasoning':'Reasoning','general-awareness':'General Awareness','general-science':'General Science','hindi':'Hindi'};
   // subject-only pages are never auto-matched from a post
-  QS.parasSlugs = Object.keys(QS.parasNames).filter(s => !['computer','current-affairs','haryana-gk','typing-test'].includes(s));
+  QS.parasSlugs = Object.keys(QS.parasNames).filter(s => !['computer','current-affairs','haryana-gk','typing-test','english','maths','reasoning','general-awareness','general-science','hindi'].includes(s));
   // Relevance map (user rule 24.12.2026): pick the most relevant Paras exam for every update — by exam, board,
   // state, centre/state level, profession or eligibility. NEVER the home page (user rule 25.12.2026): fallback is /exams/current-affairs.
   // Order matters: most specific first. Each entry: [regex on " teaser + post url " (lowercase, words), slug].
@@ -185,26 +185,30 @@
     [/ gims /, 'gims-greater-noida'],
     [/ isro | vssc | sdsc | ursc | lpsc | iprc /, 'isro'],
     [/ bhel /, 'bhel'],
+    [/ bel | bharat electronics /, 'bel'],
+    [/ ugc net | csir net | net jrf | ugc csir /, 'ugc-net'],
     [/ concor /, 'concor'],
     [/ ncrtc | namo bharat | rrts | metro rail /, 'ncrtc'],
     [/ konkan railway | krcl /, 'krcl'],
     [/ ncl | northern coalfields | coal india | coalfields | secl | wcl | mcl | bccl | ccl | ecl | nmdc | moil /, 'ncl'],
     [/ cisf /, 'cisf'],
     [/ ibps | sbi | rbi | nabard | sidbi | bank | insurance | lic | uiic | niacl | nicl | oicl | gic /, 'rrb-ntpc-graduate'],
-    [/ (bsf|crpf|itbp|ssb|cisf) .{0,30}(tradesman|tradesmen) /, 'bsf-constable-tradesman'],
+    [/ (bsf|crpf|itbp|ssb|cisf|assam rifles) .{0,40}(tradesman|tradesmen) /, 'bsf-constable-tradesman'],
     [/ epfo | esic .{0,20}(udc|ssa|steno)/, 'upsc-epfo'],
     [/ ctet /, 'ctet'],
     [/ htet | (haryana|hpsc|hssc).{0,40}(teacher|pgt|tgt|prt|jbt|lecturer) /, 'htet'],
     [/ upessc | uptet | up tet | (up|uttar pradesh).{0,30}(prt|tgt|pgt|assistant teacher|shikshak) /, 'upessc-prt'],
     [/ rpsc ras | ras pre | ras mains | rpsc /, 'rpsc-ras'],
     [/ rssb | rsmssb | rajasthan (cet|patwari|police|staff|vdo|ldc|jen) | rajasthan .{0,30}(recruitment|bharti) /, 'rssb'],
-    [/ uppsc | ukpsc | bpsc | mppsc | cgpsc | hpsc | ppsc | jpsc | opsc | wbpsc | gpsc | mpsc | tnpsc | appsc | tspsc | kpsc | (upper|lower|combined state|state civil) .{0,10}(pcs|services) | pcs /, 'uppsc-pcs'],
+    // user 29.12.2026: PCS page ONLY for state civil services / PCS-type exams — never just because the board is a PSC (WBPSC Clerkship got PCS)
+    [/ pcs | cce | combined (state|competitive) | state (civil )?services? (exam|examination|pre|prelims|mains)| civil services | wbcs | ras /, 'uppsc-pcs'],
     [/ up police | uppbpb | uttar pradesh police /, 'up-police'],
     [/ upsssc | up pet | uppet | lekhpal | uttar pradesh .{0,30}(subordinate|vdo|gram vikas)/, 'upsssc'],
     [/ dsssb | dda | delhi development | delhi (govt|government|subordinate) | ndmc | mcd /, 'dsssb'],
     [/ hssc | haryana (cet|police|gram sachiv|patwari|clerk|staff)| hpsc | haryana .{0,30}(recruitment|bharti|vacancy) /, 'hssc'],
     [/ rrb ntpc .{0,20}(undergraduate|ug)| ntpc ug | ntpc undergraduate | cen 0?6 2024 /, 'rrb-ntpc-undergraduate'],
-    [/ rrb ntpc | ntpc graduate | section controller | isolated categor/, 'rrb-ntpc-graduate'],
+    [/ ministerial | isolated /, 'rrb-ministerial-isolated'],
+    [/ rrb ntpc | ntpc graduate | section controller /, 'rrb-ntpc-graduate'],
     [/ station master /, 'rrb-station-master'],
     [/ rrb je | railway (je|junior engineer)| depot material superintendent | chemical .{0,10}metallurgical assistant /, 'rrb-je'],
     [/ rrb (technician|alp)| assistant loco pilot | rrb .{0,20}technician /, 'rrb-technician'],
@@ -214,7 +218,10 @@
     [/ ssc cpo | delhi police (si|sub inspector)| capf (si|sub inspector)| (police|sub) inspector | police si /, 'ssc-cpo'],
     [/ ssc je | junior engineer | (je|jen) (civil|electrical|mechanical)| sub engineer /, 'ssc-je'],
     [/ ssc mts | multi tasking | havaldar | mts /, 'ssc-mts'],
-    [/ ssc chsl | ssc cgl | ssc (steno|stenographer|selection post|jht)| ldc | udc | junior assistant | lower division clerk | upper division clerk | clerk /, 'ssc-chsl'],
+    [/ ssc cgl | cgl /, 'ssc-cgl'],
+    [/ ssc chsl | ssc (steno|stenographer|selection post|jht)| ldc | udc | junior assistant | lower division (clerk|assistant) | upper division clerk | clerk | clerks | clerkship | lda /, 'ssc-chsl'],
+    // user 29.12.2026: any other railway update gets a railway page, never Current Affairs
+    [/ rrb | rrc | railway | railways /, 'rrb-ntpc-graduate'],
     [/ cat | iim cat /, 'cat'],
     [/ npcil | nuclear power | barc | stipendiary trainee /, 'rrb-technician'],
     [/ deled | d el ed | b ed | bed admission /, 'ctet'],
@@ -224,7 +231,11 @@
     [/ (engineer|diploma|graduate engineer|executive trainee|je )/, 'ssc-je'],
     [/ (stenographer|steno|typist|data entry|deo|computer operator)/, 'typing-test'],
     [/ (court|high court|judicial|judiciary)/, 'supreme-court-of-india'],
-    [/ (teacher|tgt|pgt|prt|lecturer|tet )/, 'ctet']
+    [/ (teacher|tgt|pgt|prt|lecturer|tet )/, 'ctet'],
+    // level-based fallbacks (user 29.12.2026: match the job level — a 10th level job must get a 10th level exam)
+    [/ (10th|matric|matriculation|peon|chowkidar|orderly|sweeper|safaiwala|mali|gardener|attendant|helper|khalasi|class iv|group c staff|cook|driver|watchman|multi tasking)/, 'ssc-mts'],
+    [/ (accountant|auditor|assistant section officer|aso|tax assistant|inspector|graduate level|assistant manager|office assistant|assistant)/, 'ssc-cgl'],
+    [/ (12th|10 2|intermediate|higher secondary)/, 'ssc-chsl']
   ];
   QS.paras = function (kw) {
     const k = ' ' + kw.toLowerCase().replace(/https?:\/\/quicksarkari\.com\//g, ' ').replace(/[^a-z0-9]+/g, ' ') + ' ';
