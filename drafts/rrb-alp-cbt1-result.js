@@ -20,11 +20,12 @@ window.ALPR = (function () {
     c += T('qs-txt', '<tbody><tr><td class="has-text-align-left" data-align="left">These are the normalised cut-off marks (out of 100) of the candidates shortlisted for CBT-2 in each RRB. The candidature of all shortlisted candidates is provisional; being called for CBT-2 does not give any right to appointment. Cut-off of other RRBs will be added when they are declared.</td></tr></tbody>');
     return c;
   }
-  // insert the cut-off section right after the Important Dates table
+  // user 29.12: cut-off section goes just above the Important Links section (heading + search box + zone table + links)
   function build(widget) {
     const h = QSB.build(spec(widget));
-    const i = h.indexOf('<!-- /wp:table -->', h.indexOf('Important Dates</h')) + '<!-- /wp:table -->'.length;
-    return h.slice(0, i) + '\n\n' + cutoff() + h.slice(i);
+    const j = h.indexOf('Important Links</h3>');
+    const i = h.lastIndexOf('<!-- wp:heading', j);
+    return h.slice(0, i) + cutoff() + h.slice(i);
   }
   function spec(widget) {
     const dec = ZONES.filter(z => DEC[z]);
