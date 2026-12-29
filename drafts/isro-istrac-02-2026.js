@@ -17,7 +17,7 @@ window.IST = (function () {
       fees: [['Technical Assistant / Scientific Assistant / Library Assistant', 'Rs. 750/- (Rs. 500/- refundable)'], ['Technician-B / Draughtsman-B / Cook-A', 'Rs. 500/- (Rs. 400/- refundable)']],
       feeNote: 'The processing fee was refunded only to candidates who appeared in the CBT.',
       age: '18 to 35 years as on 20.07.2026. Age relaxation as per rules',
-      tables: [{ head: ['Post Name (Post Code)', 'Vacancy', 'Pay Level', 'Qualification'], rows: RES.map(r => [r[0].replace(/ – \d+$/, ' (' + code(r) + ')'), r[1], PAY[code(r)], QUAL[code(r)]]).concat([[B('Total'), B('26'), '', '']]) }],
+      tables: [{ head: ['Post Name', 'Vacancy', 'Pay Level', 'Qualification'], rows: RES.map(r => [r[0].replace(/ – \d+$/, ''), r[1], PAY[code(r)], QUAL[code(r)]]).concat([[B('Total'), B('26'), '', '']]) }],
       vacNote: 'Pay is the initial pay in the pay matrix, plus admissible allowances.',
       patTitle: 'ISRO ISTRAC Result 2026: Post-wise Selected Candidates',
       pattern: [{ head: ['Post Name (Post Code)', 'Vacancy', 'Selected', 'Result PDF'], rows: RES.map(r => [r[0], r[1], r[2], `<a href="${P}${r[3]}_Final_Result_2026_QuickSarkari.pdf">Result PDF</a>`]).concat([[B('Total'), B('26'), B('24'), '']]) }],
