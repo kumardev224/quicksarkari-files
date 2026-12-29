@@ -105,3 +105,8 @@ Never repeat this mistake.
 - Done automatically by tools/qrmark.py: pdf_links(src,dst,skip=(form page indexes)) adds it to PDFs (auto-detects form pages; pass skip=... for scanned forms with no text layer), and qr_image / qr_place add it to images. Always look at the result.
 
 - USER RULE CHANGE (22.12.2026 14:46): zone/part additions MAY update the modified date now — do NOT QS.setmod back anymore (earlier 21.12 rule withdrawn). RRB JE 39937 now has all 21 RRBs (63,174 rolls). NTPC Grad 39704: 10 zones (3,245) incl. Ajmer 345.
+
+## Paras page in Telegram alerts (user correction 29.12.2026)
+- Always call `QS.paras(<full post title> + ' ' + <post URL>)` — never a short keyword like 'rrb isolated' or 'mp police' (short keywords fell through to Current Affairs).
+- Match the exam AND the job level: railway updates → an RRB page (Isolated/Ministerial → rrb-ministerial-isolated), clerk/clerkship → ssc-chsl, 10th level (peon, MTS, orderly, chowkidar) → ssc-mts, graduate-level accountant/assistant/inspector → ssc-cgl. The PCS page is ONLY for PCS / state civil services / CCE exams, never just because the board is a PSC.
+- Before sending, look at the chosen page: if it does not fit the post's exam or level, pick the closest one from parasmocktest.com/exams by hand. Current Affairs only when nothing fits (e.g. school admissions).
