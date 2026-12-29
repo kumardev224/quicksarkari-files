@@ -125,10 +125,21 @@
       if (!r.id) throw new Error('REST save failed: ' + JSON.stringify(r).slice(0, 300));
     }
     const link = (await fetch('/wp-json/wp/v2/posts/' + id + '?_fields=link,modified', { headers: N() }).then(r => r.json()));
-    const hh = await fetch(link.link + '?nc=' + Date.now()).then(r => r.text());
-    const pu = new DOMParser().parseFromString(hh, 'text/html').querySelector('a[href*="qs_cache_purge_this"]');
-    if (pu) await fetch(pu.href);
+    // user 29.12.2026: clear the page cache after each update (LiteSpeed Toolbox > Purge by URL: post + home + daily updates)
+    try { link.purged = await QS.purge([link.link, location.origin + '/', location.origin + '/daily-govt-job-updates/']); } catch (e) { link.purged = 'FAILED ' + e.message; }
     return link;
+  };
+  // LiteSpeed purge by URL list (works on quicksarkari.com wp-admin tab); returns HTTP status
+  QS.purge = async function (urls) {
+    urls = [].concat(urls);
+    const t = await fetch('/wp-admin/admin.php?page=litespeed-toolbox', { credentials: 'include' }).then(r => r.text());
+    const f = [...new DOMParser().parseFromString(t, 'text/html').querySelectorAll('form')].find(f => f.querySelector('input[name=LSCWP_CTRL][value=PURGE_BY]'));
+    if (!f) throw new Error('LiteSpeed purge form not found');
+    const fd = new FormData();
+    fd.append('LSCWP_CTRL', 'PURGE_BY'); fd.append('LSCWP_NONCE', f.querySelector('input[name=LSCWP_NONCE]').value);
+    fd.append('_wp_http_referer', '/wp-admin/admin.php?page=litespeed-toolbox'); fd.append('purgeby', '3');
+    fd.append('purgebylist', urls.map(u => u.replace(/^https?:\/\/[^/]+/, '')).join('\n'));
+    return (await fetch('/wp-admin/admin.php?page=litespeed-toolbox', { method: 'POST', body: fd, credentials: 'include' })).status;
   };
 
   // restore "Updated" time (local Y-m-d H:i:s) without touching anything else

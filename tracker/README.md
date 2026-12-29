@@ -110,3 +110,6 @@ Never repeat this mistake.
 - Always call `QS.paras(<full post title> + ' ' + <post URL>)` — never a short keyword like 'rrb isolated' or 'mp police' (short keywords fell through to Current Affairs).
 - Match the exam AND the job level: railway updates → an RRB page (Isolated/Ministerial → rrb-ministerial-isolated), clerk/clerkship → ssc-chsl, 10th level (peon, MTS, orderly, chowkidar) → ssc-mts, graduate-level accountant/assistant/inspector → ssc-cgl. The PCS page is ONLY for PCS / state civil services / CCE exams, never just because the board is a PSC.
 - Before sending, look at the chosen page: if it does not fit the post's exam or level, pick the closest one from parasmocktest.com/exams by hand. Current Affairs only when nothing fits (e.g. school admissions).
+
+## Page cache (user 29.12.2026)
+Clear the LiteSpeed page cache after every post update. `QS.save` now does it itself (`QS.purge([post, home, daily-govt-job-updates])`, Toolbox > Purge by URL); check `.purged === 200` in its result. For new posts created by a direct REST POST (not QS.save), call `QS.purge([link, home, daily])` yourself.
