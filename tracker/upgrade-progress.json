@@ -3413,5 +3413,5 @@
   "17620": "RBI Assistant mains result: RBI opportunities page shows CAPTCHA; check for LPT/final result with RBI group",
   "20229": "NEET PG result: natboard.edu.in Cloudflare check 26.12; retry later"
  },
- "paused": "PAUSED by user 26.12.2026 16:21 IST (weekly limit). Resume only when user says continue. Next ids: [24863, 19536, 24538, 24485, 24479, 24321, 5323, 11329]"
+ "paused": "RESUMED by user 29.12.2026 09:48 IST ('start updating the posts pending in QS format; no thin content'). Helpers now in tools/upg.js (_pp, _go)."
 }
