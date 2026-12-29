@@ -15,14 +15,15 @@ window._go = async function (id, spec, o = {}) {
   const L = QS.lint(h, T, { kind: o.kind || 'job', cats: o.cats || p.categories, primary: o.primary || (o.cats || p.categories)[0], rootOk: o.rootOk, offline: o.offline });
   if (L.length && !o.force) return 'STOP lint: ' + JSON.stringify(L);
   let r;
+  if (o.title && o.title !== p.title.raw && !o.seo) return 'STOP: title changes need o.seo [title, desc, kw] (user 29.12.2026)';
   if (o.title && o.title !== p.title.raw || o.cats) {
-    r = await QS.save(id, h, { title: o.title });
+    r = await QS.save(id, h, o.title ? { title: o.title, seo: { desc: o.seo[1], kw: o.seo[2] } } : { title: p.title.raw, seo: { desc: (o.seo || [])[1] || '-', kw: '' } });
     if (o.cats) await QS.setCats(id, o.cats, o.primary || o.cats[0]);
     await QS.setmod(id, mod.replace('T', ' '));
   } else {
     r = await QS.save(id, h, { small: true });
   }
-  if (o.seo) await _seo(id, o.seo[0], o.seo[1], o.seo[2]);
+  if (o.seo) await _seo(id, o.seo[0] || T, o.seo[1], o.seo[2]);
   const after = await fetch('/wp-json/wp/v2/posts/' + id + '?_fields=modified,link', { headers: { 'X-WP-Nonce': _n } }).then(r => r.json());
   return 'SAVED ' + id + ' ' + after.link + ' mod ' + mod + ' -> ' + after.modified + (L.length ? ' (forced, lint: ' + JSON.stringify(L) + ')' : '');
 };
