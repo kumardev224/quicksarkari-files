@@ -44,8 +44,8 @@ window.QSB = (function () {
     c += Array.isArray(s.sel) ? KV(s.sel, ['Stage', 'Details']) : TB(s.sel.head, s.sel.rows);
     c += H3(s.stepsTitle);
     c += ST(s.steps);
-    if (s.widget) c += s.widget;
     c += H3('Important Links');
+    if (s.widget) c += s.widget; // user 29.12: search box goes between the Important Links heading and its table (below the WhatsApp follow box)
     c += T('qs-links', '<tbody>' + s.links.map(x => L(x[0], x[1], x[2])).join('') + JOIN + '</tbody>');
     c += '</div>\n<!-- /wp:group -->\n\n';
     c += H2(s.hiH);
