@@ -1,0 +1,35 @@
+// NLC GET Advt 10/2026 — DV / PI call letter (29.12.2026)
+window.NLCG = (function () {
+  const R = QSB.red, B = x => `<strong>${x}</strong>`;
+  const CL = 'https://web.nlcindia.in/call_letter_rec102026/index.php';
+  function spec() {
+    return {
+      lu: `NLC India has released the ${R('Document Verification / Personal Interview call letter')} for Graduate Executive Trainee (Advt. No. 10/2026) on 29.12.2026 for ${R('GET – Mechanical (Area-1, Area-2), Electrical (Area-3, Area-4) and Civil (Area-2, Area-4)')}. Shortlisted candidates can download it from the link below; the date, time and venue are given in the call letter. Call letters for the other disciplines and areas will be released later.`,
+      luDate: '29.12.2026', k: 'NLC GET Recruitment 2026', short: 'NLC GET 2026',
+      intro: `NLC India Limited (NLCIL), a Navratna PSU, is recruiting 143 Graduate Executive Trainees through GATE 2025 scores under Advt. No. 10/2026 – Mechanical (66), Electrical (44), Civil (23) and Mining (10) – across four areas: thermal power stations, mines, renewable energy / projects and services. Online registration ran from 13.11.2026 to 14.12.2026 (final submission by 16.12.2026). On 29.12.2026, NLCIL released the call letter for Document Verification and Personal Interview for GET – Mechanical (Area-1 and Area-2), Electrical (Area-3 and Area-4) and Civil (Area-2 and Area-4). Candidates shortlisted on their GATE 2025 score can download it by logging in on the NLC call letter portal. Selection is on GATE score, document verification and interview, followed by a medical examination; the CTC is about Rs. 14.50 lakh with a Rs. 3 lakh service bond.`,
+      ov: [['Total Posts', '143'], ['DV / PI Call Letter', R('Out (29.12.2026)')], ['Pay', 'Rs. 50,000 – 1,60,000 (E-2)']],
+      banner: ['NLC India Limited (NLCIL)', 'NLC GET Recruitment 2026 – Interview Call Letter', 'Advt. No. 10/2026 – 143 Posts', 'DV / PI Call Letter Out: 29.12.2026'],
+      overview: [['Recruitment Organization', 'NLC India Limited (NLCIL)'], ['Advt. No.', '10/2026'], ['Post Name', 'GET – Mechanical, Electrical, Civil, Mining'], ['Total Posts', B('143')], ['Pay', 'Rs. 50,000 – 1,60,000 (E-2 grade); CTC about Rs. 14.50 lakh per annum'], ['Selection', 'GATE 2025 score, Document Verification, Personal Interview'], ['Job Location', 'NLCIL units – thermal stations, mines, renewable energy and services (incl. NTPL Tuticorin, NUPPL Ghatampur)'], ['Official Website', 'nlcindia.in']],
+      dates: [['Notification Date', '04.11.2026'], ['Apply Start Date', '13.11.2026'], ['Last Date for Registration', '14.12.2026'], ['Final Submission', '16.12.2026'], ['DV / PI Call Letter (Mech. Area-1, 2; Elect. Area-3, 4; Civil Area-2, 4)', R('29.12.2026')], ['DV / PI for Other Disciplines / Areas', 'To be notified'], ['DV / PI Date', 'As given in the call letter']],
+      fees: [['UR / EWS / OBC', 'Rs. 854'], ['SC / ST / PwD / ESM', 'Rs. 354'], ['Mode of Payment', 'Online (SBI Collect)']],
+      age: 'Maximum 30 years as on 01.11.2026; relaxation as per rules',
+      tables: [{ head: ['Post Name', 'Vacancy', 'Eligibility'], rows: [['GET – Mechanical', '66', 'B.E. / B.Tech in Mechanical (60%; 50% for SC / ST) + GATE 2025 (ME)'], ['GET – Electrical', '44', 'B.E. / B.Tech in Electrical / EEE / Power (60%; 50% for SC / ST) + GATE 2025 (EE)'], ['GET – Civil', '23', 'B.E. / B.Tech in Civil (60%; 50% for SC / ST) + GATE 2025 (CE)'], ['GET – Mining', '10', 'B.E. / B.Tech in Mining (60%; 50% for SC / ST) + GATE 2025 (MN)'], [B('Total'), B('143'), '']] }, { head: ['Area', 'Mechanical', 'Electrical', 'Civil', 'Mining', 'Total'], rows: [['Area 1 – Thermal Power Stations', '40', '30', '10', '-', '80'], ['Area 2 – Mines & Allied Services', '20', '5', '2', '10', '37'], ['Area 3 – Renewable Energy, Projects & Planning', '6', '5', '7', '-', '18'], ['Area 4 – Services & Support', '-', '4', '4', '-', '8'], [B('Total'), '66', '44', '23', '10', B('143')]] }],
+      vacNote: 'Only GATE 2025 scores are valid. A service bond of Rs. 3,00,000 applies to serve at least 3 years after training.',
+      patTitle: 'NLC GET 2026 DV / Interview Call Letter Status',
+      pattern: [{ head: ['Discipline', 'Area', 'Call Letter'], rows: [['GET – Mechanical', 'Area-1, Area-2', R('Released (29.12.2026)')], ['GET – Electrical', 'Area-3, Area-4', R('Released (29.12.2026)')], ['GET – Civil', 'Area-2, Area-4', R('Released (29.12.2026)')], ['GET – Mechanical', 'Area-3', 'Awaited'], ['GET – Electrical', 'Area-1, Area-2', 'Awaited'], ['GET – Civil', 'Area-1, Area-3', 'Awaited'], ['GET – Mining', 'Area-2', 'Awaited']] }],
+      patNote: 'Only candidates shortlisted on the basis of GATE 2025 score in the area applied for can download the call letter.',
+      selTitle: 'NLC GET Recruitment 2026 Selection Process',
+      sel: [['Stage 1', 'Shortlisting on GATE 2025 score (area-wise)'], ['Stage 2', 'Document verification'], ['Stage 3', 'Personal interview'], ['Stage 4', 'Medical examination']],
+      stepsTitle: 'How to Download NLC GET Interview Call Letter 2026',
+      steps: ['Open the NLC GET DV / PI Call Letter link in the Important Links below.', 'Log in with your registration details and date of birth.', 'Download and print the call letter; check the date, time and venue.', 'Take the call letter, GATE 2025 scorecard, original certificates and photo ID to the document verification and interview.'],
+      links: [['NLC GET DV / PI Call Letter (29.12.2026)', 'Call Letter', CL], ['NLC GET Advt. No. 10/2026', 'Notification', 'https://quicksarkari.com/wp-content/uploads/2026/11/NLC-GET-Recruitment-2026-Notification-PDF.pdf'], ['Official Website (Current Openings)', 'NLCIL', 'https://www.nlcindia.in/website/en/careers/jobs/currentopenings.html']],
+      hiH: 'NLC GET भर्ती 2026: हिंदी में जानकारी',
+      hi: 'NLC इंडिया लिमिटेड ने GATE 2025 के माध्यम से ग्रेजुएट एग्जीक्यूटिव ट्रेनी (विज्ञापन 10/2026) के 143 पदों के लिए डॉक्यूमेंट वेरिफिकेशन और पर्सनल इंटरव्यू का कॉल लेटर 29.12.2026 को जारी किया है। यह कॉल लेटर मैकेनिकल (एरिया-1, 2), इलेक्ट्रिकल (एरिया-3, 4) और सिविल (एरिया-2, 4) के शॉर्टलिस्ट उम्मीदवारों के लिए है। बाकी विषयों और एरिया के कॉल लेटर बाद में जारी होंगे। तारीख, समय और स्थान कॉल लेटर में दिए गए हैं।',
+      other: [['Documents for DV', 'Call letter, GATE 2025 scorecard, original certificates, photo ID'], ['Bond', 'Rs. 3 lakh for 3 years after training']],
+      related: [['https://quicksarkari.com/nlc-junior-engineer-trainee-recruitment-2026/', 'NLC Junior Engineer Trainee Recruitment 2026']],
+      faqs: [['Is the NLC GET 2026 interview call letter out?', 'Yes, on 29.12.2026 for Mechanical (Area-1, 2), Electrical (Area-3, 4) and Civil (Area-2, 4).'], ['How many posts are there?', '143 posts.'], ['Which GATE score is valid?', 'Only GATE 2025.'], ['Is the NLC GET result out?', 'Not yet; the result will come after the document verification and interview.'], ['What is the CTC?', 'About Rs. 14.50 lakh per annum.']],
+      source: 'NLC India Advt. No. 10/2026 and the call letter notice on the NLCIL Current Openings page (29.12.2026).', checked: '29.12.2026'
+    };
+  }
+  return { spec };
+})();
