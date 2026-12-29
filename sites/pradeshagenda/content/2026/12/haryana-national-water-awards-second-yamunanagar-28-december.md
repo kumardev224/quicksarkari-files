@@ -4,8 +4,8 @@ summary: सातवें राष्ट्रीय जल पुरस्�
 cat: haryana
 district: yamunanagar
 date: 2026-12-28 11:36
-updated: 2026-12-28 20:35
-sources: PIB|https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349455&reg=48&lang=2;;अमर उजाला|https://www.amarujala.com/haryana/chandigarh-haryana/haryana-secured-third-position-in-best-state-category-under-jal-jeevan-mission-2026-12-28
+updated: 2026-12-29 15:35
+sources: PIB|https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349455&reg=48&lang=2;;अमर उजाला|https://www.amarujala.com/haryana/chandigarh-haryana/haryana-secured-third-position-in-best-state-category-under-jal-jeevan-mission-2026-12-28;;The Tribune|https://www.tribuneindia.com/news/haryana/haryana-ranks-3rd-in-jal-jeevan-mission-2nd-in-water-resource-management/
 tags: राष्ट्रीय जल पुरस्कार, हरियाणा, यमुनानगर, जल जीवन मिशन, जल शक्ति मंत्रालय
 image: haryana-national-water-awards-second-yamunanagar-28-december.webp
 photo: haryana-national-water-awards-second-yamunanagar-28-december-photo.webp
@@ -16,6 +16,8 @@ image_alt: चंडीगढ़ की सुखना झील
 सातवें राष्ट्रीय जल पुरस्कारों में हरियाणा को तीन सम्मान मिले हैं। जल संसाधन प्रबंधन में राज्य देश में दूसरे स्थान पर है और जल जीवन मिशन में तीसरे पर। ज़िलों की सूची में यमुनानगर ने जल जीवन मिशन के लिए उत्तर क्षेत्र में दूसरा स्थान पाया है।
 
 सोमवार, 28 दिसंबर को नई दिल्ली के विज्ञान भवन में राष्ट्रपति द्रौपदी मुर्मू ने जल जीवन मिशन वाला पुरस्कार हरियाणा के जनस्वास्थ्य मंत्री रणबीर गंगवा को सौंपा। अमर उजाला के मुताबिक गंगवा ने कहा कि गांवों में पेयजल का ढांचा आधुनिक बनाया जाएगा और पानी की गुणवत्ता की निगरानी मज़बूत होगी। विजेताओं के नाम केंद्रीय मंत्री सी.आर. पाटिल ने 14 दिसंबर को घोषित किए थे।
+
+जल संसाधन प्रबंधन का पुरस्कार सिंचाई एवं जल संसाधन मंत्री श्रुति चौधरी ने लिया। The Tribune के मुताबिक उन्होंने 5,714 करोड़ रुपये के "वॉटर सिक्योर हरियाणा" कार्यक्रम का ज़िक्र किया। इसमें 678 नहरों का सुधार, 620 खालों का पुनर्निर्माण, 120 सूक्ष्म सिंचाई परियोजनाओं को बेहतर करना और 147 जलाशयों का विकास शामिल है।
 
 ## राज्यों में कौन कहां रहा
 
