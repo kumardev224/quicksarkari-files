@@ -119,3 +119,5 @@ Whenever a post's title changes (new stage, new update), the Rank Math meta titl
 
 ## RRB official website (user 29.12.2026, told many times)
 All RRB zones: https://rrb.indianrailways.gov.in/ — results, cut-offs, notices are there. NEVER open or link old zonal sites (rrbgkp.gov.in, rrbbilaspur.gov.in, rrbajmer.gov.in ...).
+
+- RRB ALP CBT-1 zone results (user 30.12.2026): the "Cut Off PDF" link must ALWAYS be a separate ONE-PAGE branded PDF with only the cut-off page (extract it from the result PDF; drop other channels' promo pages), never the whole result PDF. DEC entry = [count, resultPDF, cutoffs, cutoffPDF].
