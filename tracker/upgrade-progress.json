@@ -3959,6 +3959,10 @@
   {
    "id": 30647,
    "why": "HSSC 8000 posts: only Chairman announcement of 28.10.2026, no notification as of 30.12.2026 (same type as 35175). Rebuild when the notification comes."
+  },
+  {
+   "id": 23369,
+   "why": "Federal Bank Sales Officer: private bank, vacancy number not given, closed 31.08.2026 - cannot be filled properly."
   }
  ],
  "followup_rootOk": [
@@ -4161,7 +4165,67 @@
   "TMC 119/2026 (26065): exam dates/shortlists of other posts",
   "UKSSSC Technician exam 14.03.2027 (25809); Scaler physical date (24808) not verified",
   "ITBP posts 25556/25207/25115: official site blocked in browser, later stage not verified",
-  "PSSSB Advt 13/2026 (25599) exam date"
+  "PSSSB Advt 13/2026 (25599) exam date",
+  {
+   "what": "BOI SO (6853): final result",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "CSIR CSIO (1053): exam 08.01.2027, result, driver test",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "MPESB Group 3: admit card (exam from 20.01.2027)",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "PMBI (24311) result",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "BOB SO/Wealth Exec (24296) result",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "BBMB Hindi Translator (23782) result",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "SBC Group C (23205) result",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "CTET official key/result",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "UKPSC PCS prelims result",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "Bihar BSFC CBT date",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "UKPSC Vet Officer exam 01-02.05.2027",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "HNBGU (23019) written test date",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "CSIR HQ Technician (23069) trade test date",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "UPPSC Asst Professor (23209) screening exam date",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "AAI NR Apprentice (22906) DV list",
+   "added": "2026-12-30"
+  }
  ],
  "remaining_25dec": {
   "5": [],
@@ -4412,7 +4476,7 @@
   "17620": "RBI Assistant mains result: RBI opportunities page shows CAPTCHA; check for LPT/final result with RBI group",
   "20229": "NEET PG result: natboard.edu.in Cloudflare check 26.12; retry later"
  },
- "paused": "RESUMED by user 29.12.2026 09:48 IST ('start updating the posts pending in QS format; no thin content'). Helpers now in tools/upg.js (_pp, _go).",
+ "paused": "Batch 4 closed 30.12.2026: 52 saved. Next queue starts at 22771.",
  "scan_30dec": {
   "when": "2026-12-30 05:45 IST",
   "criterion": "published, not Mock Test (22); full QS Format = content has qs-h AND Hindi (हिंदी) section AND FAQs",
