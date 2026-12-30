@@ -4725,6 +4725,122 @@
   {
    "what": "DSSSB ASO 804/26 Tier-1 result (20744, 10646)",
    "added": "2026-12-30"
+  },
+  {
+   "what": "SVPUAT exam date",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "IHMCL Systems Engineer result",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "JNU non-teaching exam date",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "BPSSC SI 09/2026 and Company Commander 08/2026 prelims dates",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "BPSSC ASI Technical (16742) new exam date",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "IUAC written test",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "JKSSB PWD exact exam date",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "Lakshmibai College exam",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "UP PCS 2026 prelims result",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "CCRUM CBT",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "BFUHS (18950) result / High Court order",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "A&N CHSL and Matric trade tests",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "IITK Junior Technician / JTS (18507) result",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "PSPCL ALM fresh notice",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "IAF MTS test",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "Cabinet Secretariat SFO interview",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "Delhi Cantt AE Mechanical (19432)",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "Chandigarh Teacher (18410) exam notification",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "UKMSSB 196 (18473) exam date",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "CSIR NPL (17948), CIMFR (17062), CEERI (17190) trade tests",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "DSSSB 03/26 and 01/26 results: ASO/AE/Legal Jan 2027, JE Feb 2027 (18223, 10646)",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "Navy 02/2027 Stage-II (18300)",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "RPSC RAS Mains 01-02.05.2027 (17802)",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "BRO 899 exam date (13362); LDC PET 01 and 04.02.2027, UDC PET 25.01.2027 (16753)",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "CDM (18095) and DSSC (16915) tests",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "SGPGIMS 47 posts CBT (16055)",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "NTPC EET Mining final result (16420)",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "DPHCL shortlist (17177)",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "SECR Bilaspur (16623) / Nagpur (17020) next standby list",
+   "added": "2026-12-30"
   }
  ],
  "remaining_25dec": {
@@ -4976,7 +5092,7 @@
   "17620": "RBI Assistant mains result: RBI opportunities page shows CAPTCHA; check for LPT/final result with RBI group",
   "20229": "NEET PG result: natboard.edu.in Cloudflare check 26.12; retry later"
  },
- "paused": "Batch 5 closed 30.12.2026: 56 saved. Left 909 (LJ 320, Result 233, EduNews 95, Syllabus 51, Admit 40, Admission 36, Calendar 23, AK 13, Other 98). Next queue starts at 20581.",
+ "paused": "Batch 6 closed 30.12.2026: 50 saved. Next queue starts at 16069 (check category), 16086, 15880, 15890, 15968...",
  "scan_30dec": {
   "when": "2026-12-30 05:45 IST",
   "criterion": "published, not Mock Test (22); full QS Format = content has qs-h AND Hindi (हिंदी) section AND FAQs",
