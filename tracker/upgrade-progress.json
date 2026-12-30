@@ -2764,6 +2764,86 @@
   [
    39824,
    "NLC Apprentice 05/2026: MISSED UPDATE added (apply link live 23.12, detailed advt, stipend corrected 16678/13974); mod kept, no Telegram"
+  ],
+  [
+   39170,
+   "30.12 rebuild (upg2)"
+  ],
+  [
+   39176,
+   "30.12 rebuild (upg2)"
+  ],
+  [
+   35326,
+   "SVSU: missed notices (extensions, syllabus, revised qualification) added"
+  ],
+  [
+   35236,
+   "RRC SWR GDCE: revised CBT pattern + correction window added"
+  ],
+  [
+   35225,
+   "INSA: renaming corrigendum added"
+  ],
+  [
+   35245,
+   "30.12 rebuild (upg2)"
+  ],
+  [
+   35221,
+   "30.12 rebuild (upg2)"
+  ],
+  [
+   35218,
+   "30.12 rebuild (upg2)"
+  ],
+  [
+   35202,
+   "30.12 rebuild (upg2)"
+  ],
+  [
+   35167,
+   "CUSB: exam scheme + eligibility lists added (22.12)"
+  ],
+  [
+   4844,
+   "AFMS MO: interview shortlist added"
+  ],
+  [
+   34480,
+   "30.12 rebuild (upg2)"
+  ],
+  [
+   23233,
+   "30.12 rebuild (upg2)"
+  ],
+  [
+   35049,
+   "OSSSC Ophthalmic: MISSED extension to 31.12.2026 added (org 2307)"
+  ],
+  [
+   35112,
+   "WBPSC English Steno: MISSED exam date 17.01.2027 + admit card 07.01.2027 added, moved to Admit Card (cat 4)"
+  ],
+  [
+   35091,
+   "J&K Bank PO/BA: exam postponed status"
+  ],
+  [
+   5765,
+   "30.12 rebuild (upg2)"
+  ],
+  [
+   35068,
+   "30.12 rebuild (upg2)"
+  ],
+  [
+   35149,
+   "30.12 rebuild (upg2)"
+  ],
+  [
+   35143,
+   "30.12 rebuild (upg2)"
   ]
  ],
  "skipped": [
@@ -2979,7 +3059,8 @@
   "Queue now selected by: cat posts lacking Hindi heading (हिंदी में) or FAQ and not in _ids.json; next cat-5 old ones: 12967,5142,5675,5511,5702,5447,5510,4869,320,6488,5420,1945,1484,1284,937,753,697,431,388,112, then mid-2026 ones 14554,20326,19679,15913,24569,24409,11826,10118,22889,12418,13635,11867,4658,18173,17855",
   "26.12: capture window._m<id> BEFORE posting featured_media (the POST bumps modified); restore with QS.setmod if needed",
   "26.12: always open the official recruitment page for a newer stage BEFORE rebuilding (PNB LBO had LLPT/interview schedule + call letters not in post).",
-  "26.12: never type a Related link slug from memory in _patch/QSB - fetch the post link first (two wrong guessed slugs fixed: PNB, UCO)."
+  "26.12: never type a Related link slug from memory in _patch/QSB - fetch the post link first (two wrong guessed slugs fixed: PNB, UCO).",
+  "30.12: for every closed Nov post, open the official recruitment page first: 8 of ~20 had missed notices (extensions, exam dates, revised patterns)."
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt",
@@ -3216,6 +3297,10 @@
   {
    "id": 6482,
    "why": "DSSSB Result hub page (tentative result schedule + many posts) - ask user how to format hub pages (like 36902 Army hub)"
+  },
+  {
+   "id": 35175,
+   "why": "RSSB Tax Assistant (300 posts coming soon): only a Chairman update; all dates / eligibility 'expected'; RSSB site returns 500. Rebuild when notification comes."
   }
  ],
  "followup_rootOk": [
@@ -3367,6 +3452,11 @@
   {
    "post": 23086,
    "what": "ISRO LPSC 02/2026: exam time/venue + admit card (test 31.01.2027)",
+   "added": "2026-12-30"
+  },
+  {
+   "post": 35112,
+   "what": "WBPSC English Stenographer admit card from 07.01.2027 (psc.wb.gov.in), exam 17.01.2027",
    "added": "2026-12-30"
   }
  ],

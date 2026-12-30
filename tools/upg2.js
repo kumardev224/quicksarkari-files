@@ -18,7 +18,7 @@
   const dt = s => s.replace(new RegExp('\\b(' + mk + ')\\.? (\\d{1,2})(?:st|nd|rd|th)?,? (20\\d\\d)\\b', 'gi'), (_, m, d, y) => z(d) + '.' + z(M[m.toLowerCase()]) + '.' + y)
     .replace(new RegExp('\\b(\\d{1,2})(?:st|nd|rd|th)? (' + mk + ')\\.?,? (20\\d\\d)\\b', 'gi'), (_, d, m, y) => z(d) + '.' + z(M[m.toLowerCase()]) + '.' + y);
   const onText = (h, f) => h.split(/(<!--[\s\S]*?-->|<[^>]+>)/).map((x, i) => i % 2 ? x : f(x)).join('');
-  const slash = h => onText(h, x => x.replace(/\S+/g, w => /https?:|www\.|\.(in|com|org|gov|nic|edu|ac)\b|&[a-z#0-9]+;\/|N\/A/i.test(w) ? w : w.replace(/([A-Za-z\).])\/(?=[A-Za-z\(])/g, '$1 / ')));
+  const slash = h => onText(h, x => x.replace(/\S+/g, w => /https?:|www\.|\.(in|com|org|gov|nic|edu|ac)\b|&[a-z#0-9]+;\/|N\/A|\d/i.test(w) ? w : w.replace(/([A-Za-z\).])\/(?=[A-Za-z\(])/g, '$1 / ')));
   window._slash = slash;
   function blocks(s) {
     const out = [], rx = /<!-- wp:([\w\/-]+)(?: (\{[\s\S]*?\}))? (?:\/-->|-->\s*([\s\S]*?)\s*<!-- \/wp:\1 -->)/g; let m;
