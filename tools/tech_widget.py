@@ -10,7 +10,9 @@ for z,g in d.items():
         code=rolls[0][:2]
         assert all(r[:2]==code for r in rolls),(z,gr)
         CODE[z]=code
-D=json.dumps(Z,separators=(',',':'));C=json.dumps({v:k for k,v in CODE.items()},separators=(',',':'))
+rev={v:k for k,v in CODE.items() if k not in Z}
+for z in Z: rev[CODE[z]]=z
+D=json.dumps(Z,separators=(',',':'));C=json.dumps(rev,separators=(',',':'))
 css='.qsrt{border:2px solid #0f2b4c;border-radius:10px;padding:14px;margin:0 0 18px;background:#f7f9fc}.qsrt label{display:block;font-weight:700;color:#0f2b4c;margin-bottom:8px}.qsrt .r{display:flex;gap:8px;flex-wrap:wrap}.qsrt input{flex:1 1 200px;min-width:0;padding:10px 12px;font-size:17px;border:1px solid #9aa9bd;border-radius:8px;letter-spacing:1px}.qsrt button{flex:0 0 auto;padding:10px 18px;font-size:16px;font-weight:700;background:#f47a1f;color:#fff;border:0;border-radius:8px;cursor:pointer}.qsrt .o{margin-top:12px;font-size:16px;line-height:1.6}.qsrt .ok{background:#e6f6ec;border:1px solid #1f9d55;color:#145c34;padding:10px 12px;border-radius:8px}.qsrt .no{background:#fdecec;border:1px solid #d92d20;color:#8a1c14;padding:10px 12px;border-radius:8px}.qsrt .na{background:#fff7e6;border:1px solid #f0a020;color:#7a4a00;padding:10px 12px;border-radius:8px}.qsrt small{display:block;margin-top:8px;color:#55657a}'
 G={'I':'Technician Grade-I Signal','III':'Technician Grade-III'}
 js='''(function(){var D=%s,C=%s,G={"I":"Technician Grade-I Signal","III":"Technician Grade-III"},S={};
