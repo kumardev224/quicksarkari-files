@@ -1,20 +1,21 @@
-title: स्पाइसजेट बंद नहीं होगी, चेयरमैन का कर्मचारियों से वादा; गुरुग्राम में वेतन और PF पर प्रदर्शन
-seo_title: स्पाइसजेट संकट: गुरुग्राम में प्रदर्शन, उड़ानें 31 दिसंबर तक बंद
-summary: गुरुग्राम में स्पाइसजेट के कर्मचारियों ने बकाया वेतन और PF को लेकर सोमवार को भी प्रदर्शन किया। चेयरमैन अजय सिंह ने कहा कि कंपनी बंद नहीं होगी। उड़ानें 31 दिसंबर तक बंद हैं।
+title: स्पाइसजेट की उड़ानें अब 21 जनवरी तक बंद, गुरुग्राम में वेतन और PF पर कर्मचारियों का प्रदर्शन
+seo_title: स्पाइसजेट संकट: गुरुग्राम में प्रदर्शन, उड़ानें 21 जनवरी तक बंद
+summary: गुरुग्राम में स्पाइसजेट के कर्मचारियों ने बकाया वेतन और PF को लेकर सोमवार को भी प्रदर्शन किया। चेयरमैन अजय सिंह ने कहा कि कंपनी बंद नहीं होगी। उड़ानें अब 21 जनवरी तक बंद रहेंगी।
 cat: business
 district: gurugram
 date: 2026-12-29 14:34
-sources: Daily Pioneer (PTI)|https://dailypioneer.com/business/spicejet-will-not-shut-down-ajay-singh-tells-staff-says-talks-on-with-several-investors;;Outlook India|https://www.outlookindia.com/national/what-went-wrong-with-spicejet-financial-crisis-flight-suspension-dgca;;Aaj Tak|https://aajtak.in/india/news/story/spicejet-airline-crisis-employees-protest-gurugram-headquarters-unpaid-salaries-ntc-vdot-dskc-2733333-2026-12-28;;Free Press Journal|https://www.freepressjournal.in/business/spicejet-employees-break-through-gurugram-office-gate-as-protests-over-unpaid-salaries-pf-dues-intensify
+updated: 2026-12-30 07:35
+sources: Daily Pioneer (PTI)|https://dailypioneer.com/business/spicejet-will-not-shut-down-ajay-singh-tells-staff-says-talks-on-with-several-investors;;Outlook India|https://www.outlookindia.com/national/what-went-wrong-with-spicejet-financial-crisis-flight-suspension-dgca;;Aaj Tak|https://aajtak.in/india/news/story/spicejet-airline-crisis-employees-protest-gurugram-headquarters-unpaid-salaries-ntc-vdot-dskc-2733333-2026-12-28;;Free Press Journal|https://www.freepressjournal.in/business/spicejet-employees-break-through-gurugram-office-gate-as-protests-over-unpaid-salaries-pf-dues-intensify;;Indian Opinion (NDTV, ABP Live, Orissa Post)|https://indianopinion.org/spicejet-extends-flight-suspension-until-january-21
 tags: स्पाइसजेट, गुरुग्राम, वेतन, PF, एयरलाइन
 caption: दिल्ली एयरपोर्ट का टर्मिनल (फ़ाइल फोटो)
 image_alt: दिल्ली एयरपोर्ट के टर्मिनल में गेट के पास खड़े यात्री
-image: spicejet-gurugram-protest-salary-pf-flights-suspended-31-december.webp
-photo: spicejet-gurugram-protest-salary-pf-flights-suspended-31-december-photo.webp
+image: spicejet-gurugram-protest-salary-pf-flights-suspended-31-december-v2.webp
+photo: spicejet-gurugram-protest-salary-pf-flights-suspended-31-december-v2-photo.webp
 credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
 गुरुग्राम में स्पाइसजेट के मुख्यालय पर कर्मचारियों ने सोमवार, 28 दिसंबर को भी बकाया वेतन और भविष्य निधि (PF) के पैसे के लिए प्रदर्शन किया। उसी दिन कंपनी के चेयरमैन अजय सिंह ने कर्मचारियों की ऑनलाइन बैठक में कहा कि एयरलाइन बंद नहीं होगी। वेतन किस तारीख को मिलेगा और उड़ानें कब शुरू होंगी, यह उन्होंने नहीं बताया।
 
-स्पाइसजेट की उड़ानें 5 दिसंबर से रुकी हैं। कंपनी ने इन्हें 31 दिसंबर तक बंद रखा है और यह अवधि पहले दो बार बढ़ चुकी है।
+स्पाइसजेट की उड़ानें 5 दिसंबर से रुकी हैं। पहले इन्हें 31 दिसंबर तक बंद रखा गया था। अब यह रोक 21 जनवरी 2027 तक बढ़ा दी गई है। NDTV के मुताबिक यह तीसरी बार है जब अवधि बढ़ी है।
 
 ## कर्मचारियों की शिकायत क्या है
 
@@ -42,4 +43,4 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 
 अजय सिंह ने अगली बैठक 10 से 15 दिन में होने की उम्मीद जताई है। पायलटों के संगठन ALPA इंडिया ने DGCA से मांग की है कि ज़रूरी स्टाफ का वेतन और PF जमा होने तक नियमित उड़ानों की इजाज़त न दी जाए।
 
-31 दिसंबर के बाद उड़ानें शुरू होंगी या रोक फिर बढ़ेगी, इस पर कंपनी का फैसला अभी सामने नहीं आया है। जिनके पास जनवरी का टिकट है, वे घर से निकलने से पहले एयरलाइन से उड़ान की स्थिति ज़रूर पूछ लें।
+21 जनवरी के बाद उड़ानें पक्के तौर पर शुरू होंगी, ऐसी कोई तारीख कंपनी ने नहीं दी है। जिनके पास जनवरी का टिकट है, वे घर से निकलने से पहले एयरलाइन से उड़ान की स्थिति ज़रूर पूछ लें।

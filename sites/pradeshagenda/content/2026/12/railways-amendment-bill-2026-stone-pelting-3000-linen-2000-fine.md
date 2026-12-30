@@ -1,25 +1,29 @@
-title: राज्यसभा से पास हुआ रेल बिल: ट्रेन पर पत्थर फेंका तो 3000, चादर ले गए तो 2000 रुपये जुर्माना
+title: संसद से पास हुआ रेल बिल: ट्रेन पर पत्थर फेंका तो 3000, चादर ले गए तो 2000 रुपये जुर्माना
 seo_title: रेल संशोधन बिल 2026: पत्थरबाज़ी पर 3000 जुर्माना
-summary: राज्यसभा ने सोमवार को रेल संशोधन बिल 2026 पास कर दिया। इसमें पत्थर फेंकने, डिब्बे की सीट तोड़ने और चादर ले जाने पर जुर्माने का प्रस्ताव है। ट्रेन पलटाने की साज़िश की जांच NIA को मिल सकेगी।
+summary: लोकसभा ने भी मंगलवार रात रेल संशोधन बिल 2026 पास कर दिया। इसमें पत्थर फेंकने, डिब्बे की सीट तोड़ने और चादर ले जाने पर जुर्माने का प्रस्ताव है। ट्रेन पलटाने की साज़िश की जांच NIA को मिल सकेगी।
 cat: desh
 district: 
 date: 2026-12-28 13:35
-updated: 2026-12-29 06:39
-sources: NationPress|https://www.nationpress.com/national/rail-bill-indian-rupee3000-fine-for-stone-pelting-nia-role;;India TV (PTI)|https://www.indiatvnews.com/news/india/rs-3k-fine-for-stone-pelting-rs-2k-for-linen-theft-what-vaishnaw-says-on-railways-amendment-bill-2026-12-26-1062931;;Indian Opinion|https://indianopinion.org/railways-bill-proposes-rs-3000-penalty-for-stone-pelting;;Particle|https://particle.news/story/cabinet-clears-railways-amendment-bill-to-tighten-security-and-create-highspeed-regime;;Business Standard (PTI)|https://www.business-standard.com/india-news/vaishnaw-introduces-railways-bill-seeks-stricter-penalties-safety-reforms-126122800579_1.html;;Deccan Herald|https://www.deccanherald.com/india/union-government-introduces-railways-amendment-bill-in-rajya-sabha-discussions-postponed-amid-opposition-objection-4269879;;DD News (ANI)|https://ddnews.gov.in/en/rajya-sabha-passes-railways-amendment-bill-2026-vaishnaw-rules-out-bullet-train-privatisation-claims/;;Siasat (PTI)|https://www.siasat.com/rs-passes-railways-bill-despite-demand-for-house-panel-review-3609897/
+updated: 2026-12-30 07:35
+sources: NationPress|https://www.nationpress.com/national/rail-bill-indian-rupee3000-fine-for-stone-pelting-nia-role;;India TV (PTI)|https://www.indiatvnews.com/news/india/rs-3k-fine-for-stone-pelting-rs-2k-for-linen-theft-what-vaishnaw-says-on-railways-amendment-bill-2026-12-26-1062931;;Indian Opinion|https://indianopinion.org/railways-bill-proposes-rs-3000-penalty-for-stone-pelting;;Particle|https://particle.news/story/cabinet-clears-railways-amendment-bill-to-tighten-security-and-create-highspeed-regime;;Business Standard (PTI)|https://www.business-standard.com/india-news/vaishnaw-introduces-railways-bill-seeks-stricter-penalties-safety-reforms-126122800579_1.html;;Deccan Herald|https://www.deccanherald.com/india/union-government-introduces-railways-amendment-bill-in-rajya-sabha-discussions-postponed-amid-opposition-objection-4269879;;DD News (ANI)|https://ddnews.gov.in/en/rajya-sabha-passes-railways-amendment-bill-2026-vaishnaw-rules-out-bullet-train-privatisation-claims/;;Siasat (PTI)|https://www.siasat.com/rs-passes-railways-bill-despite-demand-for-house-panel-review-3609897/;;Deccan Herald (PTI)|https://www.deccanherald.com/india/ls-railway-bill-pass-4271746
 tags: रेल संशोधन बिल 2026, भारतीय रेलवे, पत्थरबाज़ी, अश्विनी वैष्णव, NIA
 caption: सांकेतिक तस्वीर
-image_alt: भारतीय रेलवे स्टेशन पर खड़ी ट्रेनें
-image: railways-amendment-bill-2026-stone-pelting-3000-linen-2000-fine.webp
-photo: railways-amendment-bill-2026-stone-pelting-3000-linen-2000-fine-photo.webp
+image_alt: प्लेटफॉर्म पर खड़ा भारतीय रेलवे का इंजन
+image: railways-amendment-bill-2026-stone-pelting-3000-linen-2000-fine-v2.webp
+photo: railways-amendment-bill-2026-stone-pelting-3000-linen-2000-fine-v2-photo.webp
 credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
-ट्रेन पर पत्थर फेंकने या डिब्बे की सीट तोड़ने पर 3,000 रुपये और एसी कोच की चादर जैसी चीज़ें साथ ले जाने पर 2,000 रुपये का जुर्माना लग सकता है। यह प्रस्ताव रेल संशोधन बिल 2026 में है, जिसे राज्यसभा ने सोमवार, 28 दिसंबर को ध्वनि मत से पास कर दिया। बिल उसी दिन विपक्ष की आपत्तियों के बीच पेश हुआ था।
+ट्रेन पर पत्थर फेंकने या डिब्बे की सीट तोड़ने पर 3,000 रुपये और एसी कोच की चादर जैसी चीज़ें साथ ले जाने पर 2,000 रुपये का जुर्माना लग सकता है। यह प्रस्ताव रेल संशोधन बिल 2026 में है, जो अब संसद के दोनों सदनों से पास हो चुका है। लोकसभा ने इसे मंगलवार, 29 दिसंबर की देर रात ध्वनि मत से पास किया। राज्यसभा एक दिन पहले, 28 दिसंबर को इसे मंज़ूरी दे चुकी थी।
 
-ये नियम अभी लागू नहीं हुए हैं। बिल को अब लोकसभा से पास होना होगा और फिर राष्ट्रपति की मंज़ूरी मिलनी होगी।
+ये नियम अभी लागू नहीं हुए हैं। बिल को अब राष्ट्रपति की मंज़ूरी मिलनी होगी और फिर अधिसूचना जारी होगी।
+
+## लोकसभा में करीब पांच घंटे चली बहस
+
+समाचार एजेंसी PTI के मुताबिक लोकसभा में बिल पर करीब पांच घंटे चर्चा हुई। जवाब में रेल मंत्री अश्विनी वैष्णव ने कहा कि हाई स्पीड रेल कॉरिडोर का निजीकरण नहीं होगा और रेलवे से जुड़े सभी मामलों पर संसद की निगरानी बनी रहेगी। उन्होंने यह भरोसा भी दिया कि बिजली उत्पादन पर राज्यों के अधिकार इस बिल से नहीं छिनेंगे।
 
 ## राज्यसभा में विपक्ष ने क्या कहा
 
-कांग्रेस सांसद जयराम रमेश ने बिल लाने के तरीके पर आपत्ति जताई। उनका कहना था कि शीतकालीन सत्र के लिए सरकार ने जिन आठ बिलों की सूची दी थी, उनमें यह बिल नहीं था और सरकार जल्दबाज़ी कर रही है। माकपा के जॉन ब्रिटास, वी शिवदासन और ए ए रहीम ने भी विरोध किया।
+बिल राज्यसभा में सोमवार को ही पेश हुआ और उसी दिन पास भी हो गया। कांग्रेस सांसद जयराम रमेश ने बिल लाने के तरीके पर आपत्ति जताई। उनका कहना था कि शीतकालीन सत्र के लिए सरकार ने जिन आठ बिलों की सूची दी थी, उनमें यह बिल नहीं था और सरकार जल्दबाज़ी कर रही है। माकपा के जॉन ब्रिटास, वी शिवदासन और ए ए रहीम ने भी विरोध किया।
 
 DMK के तिरुचि शिवा समेत विपक्ष ने बिल को संसद की स्थायी समिति के पास भेजने की मांग की, लेकिन यह नहीं मानी गई। विपक्षी सांसदों के संशोधन भी ध्वनि मत से खारिज हो गए। AAP के संजय सिंह ने कहा कि 1990 में रेलवे में 17 लाख कर्मचारी थे, जो अब 12 लाख रह गए हैं।
 
@@ -55,6 +59,6 @@ DMK के तिरुचि शिवा समेत विपक्ष न�
 
 ## यात्रियों के लिए इसका मतलब
 
-हरियाणा से रोज़ बड़ी संख्या में लोग दिल्ली, अंबाला और चंडीगढ़ की तरफ ट्रेन से सफर करते हैं। बिल पास हुआ तो एसी कोच में मिली चादर, कंबल या तौलिया उतरते समय सीट पर ही छोड़ना ज़रूरी होगा, गलती से बैग में रख लेना भी महंगा पड़ सकता है। रेल लाइन के पास रहने वाले परिवार बच्चों को भी समझाएं कि चलती ट्रेन पर कुछ फेंकना खेल नहीं है, इससे यात्री घायल हो सकते हैं।
+हरियाणा से रोज़ बड़ी संख्या में लोग दिल्ली, अंबाला और चंडीगढ़ की तरफ ट्रेन से सफर करते हैं। नियम लागू होने के बाद एसी कोच में मिली चादर, कंबल या तौलिया उतरते समय सीट पर ही छोड़ना ज़रूरी होगा, गलती से बैग में रख लेना भी महंगा पड़ सकता है। रेल लाइन के पास रहने वाले परिवार बच्चों को भी समझाएं कि चलती ट्रेन पर कुछ फेंकना खेल नहीं है, इससे यात्री घायल हो सकते हैं।
 
-जुर्माना न भरने पर क्या होगा और नियम कब से लागू होंगे, यह लोकसभा से बिल पास होने और कानून की अधिसूचना आने के बाद ही साफ होगा।
+जुर्माना न भरने पर क्या होगा और नियम कब से लागू होंगे, यह राष्ट्रपति की मंज़ूरी और कानून की अधिसूचना आने के बाद ही साफ होगा।
