@@ -27,3 +27,18 @@ window._go = async function (id, spec, o = {}) {
   const after = await fetch('/wp-json/wp/v2/posts/' + id + '?_fields=modified,link', { headers: { 'X-WP-Nonce': _n } }).then(r => r.json());
   return 'SAVED ' + id + ' ' + after.link + ' mod ' + mod + ' -> ' + after.modified + (L.length ? ' (forced, lint: ' + JSON.stringify(L) + ')' : '');
 };
+
+// _tail(id, t, o): append Hindi/Other/FAQ/Source tail to a 22.12-layout post, keep modified date
+window._tail = async function (id, t, o = {}) {
+  const p = window._cur && window._cur.id === id ? window._cur : await fetch('/wp-json/wp/v2/posts/' + id + '?context=edit&_fields=id,title,content,modified,categories', { headers: { 'X-WP-Nonce': _n } }).then(r => r.json());
+  let raw = p.content.raw.trim();
+  if (/हिंदी/.test(raw) && /FAQ/.test(raw)) return 'SKIP already has tail';
+  t.checked = t.checked || '30.12.2026';
+  let h = raw + '\n\n' + QSB.tail(t);
+  if (o.post) h = o.post(h);
+  const L = QS.lint(h, p.title.raw, { kind: o.kind || 'job', cats: p.categories, primary: p.categories[0], rootOk: o.rootOk, offline: o.offline });
+  if (L.length && !o.force) { window._th = h; return 'STOP lint: ' + JSON.stringify(L); }
+  await QS.save(id, h, { small: true });
+  const a = await fetch('/wp-json/wp/v2/posts/' + id + '?_fields=modified', { headers: { 'X-WP-Nonce': _n } }).then(r => r.json());
+  return 'SAVED ' + id + ' mod ' + p.modified + ' -> ' + a.modified + (L.length ? ' forced ' + JSON.stringify(L) : '');
+};
