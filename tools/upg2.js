@@ -70,6 +70,7 @@
     let ds = s.dates || kvsec(by.dates).map(r => [r[0], dt(r[1])]);
     if (s.datesFix) ds = ds.map(r => r[0] in s.datesFix ? [r[0], s.datesFix[r[0]]] : r).filter(r => r[1] !== null);
     if (s.datesAdd) ds = ds.concat(s.datesAdd);
+    ds = ds.map(r => /to be updated|update soon/i.test(r[1]) ? [r[0], 'Notify Soon'] : r);
     ds = ds.map(r => /last date/i.test(r[0]) && !/<mark/.test(r[1]) ? [r[0], RED(r[1])] : r);
     if (!ds.length) warn.push('NO dates'); c += H(2, 'Important Dates') + KV(ds, ['Event', 'Date']);
     const fs = s.fees || kvsec(by.fees); if (!s.fees && !fs.length && by.fees) { by.fees.forEach(x => { }); }
