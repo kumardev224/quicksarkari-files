@@ -6,6 +6,7 @@ district:
 sources: NationPress|https://www.nationpress.com/national/modis-ministers-meet-trade-pacts-in-focus;;Observer Voice|https://observervoice.com/todays-school-assembly-news-headlines-30-december-2026-258410/
 tags: नरेंद्र मोदी, मंत्रिपरिषद, व्यापार समझौता, वाणिज्य मंत्रालय
 date: 2026-12-30 08:36
+top: 2026-12-30 08:45
 image: pm-modi-council-of-ministers-meeting-trade-deals-30-december.webp
 photo: pm-modi-council-of-ministers-meeting-trade-deals-30-december-photo.webp
 credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा

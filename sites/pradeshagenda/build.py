@@ -76,7 +76,8 @@ def main():
         hx=f'<meta property="article:published_time" content="{p.iso}"><meta property="article:modified_time" content="{p.uiso}"><meta property="article:section" content="{CATD[p.cat]}">'
         write(p.url,'post.html',p=p,A=A,title=(p.seo_title or p.title),ogtitle=p.title,desc=p.summary,ogtype='article',ogimg=p.share,headx=hx,crumbs=cr,related=rel,side=old[:6],schema=[art,bc(cr+[(p.title,p.url)])])
     # home
-    top=[p for p in posts if p.top]; lead=(top or posts or [None])[0]; rest=[p for p in posts if p is not lead]; ag=rest[:6]; lat=rest[6:14]
+    now=datetime.now(IST).replace(tzinfo=None); at=lambda p:(p.d if p.top=='1' else dt(p.top)).replace(tzinfo=None)   # `top: YYYY-MM-DD HH:MM` = lead of the homepage from that time, for 6 hours only
+    top=sorted((p for p in posts if p.top and 0<=(now-at(p)).total_seconds()<6*3600),key=at,reverse=True); lead=(top or posts or [None])[0]; rest=[p for p in posts if p is not lead]; ag=rest[:6]; lat=rest[6:14]
     blocks=[(s,n,[p for p in posts if p.cat==s and p is not lead][:4]) for s,n in C.CATS]; blocks=[b for b in blocks if b[2]] if len(posts)>14 else []
     write('/','home.html',title=f'{C.NAME}: हरियाणा और देश की ताज़ा खबरें हिंदी में',desc=C.DESC,posts=posts,lead=lead,agenda=ag,latest=lat,blocks=blocks,mod=posts[0].uiso if posts else None,schema=[J(org),J({"@type":"WebSite","name":C.NAME,"alternateName":[C.NAME_EN,"pradeshagenda.com"],"url":C.SITE+"/","inLanguage":"hi","publisher":{"@id":C.SITE+"/#org"}})])
     for s,n in C.CATS: listing(f'/{s}/',f'{n} की खबरें',f'{n} की ताज़ा खबरें हिंदी में | {C.NAME}',C.CAT_DESC[s],[p for p in posts if p.cat==s or (s=='haryana' and p.district)],[('होम','/'),(n,None)],showdist=s=='haryana')
