@@ -17,3 +17,6 @@ window._get=async(url,name)=>{const r=await fetch('/wp-json/qs/v1/fetch',{method
 window._stg=async m=>{const o=[];for(const k in m){const t=await _get(m[k],'stg_up_'+k+'.pdf');try{const j=JSON.parse(t);if(j.id){_S.push(j.id);o.push(k+' '+j.id+' '+j.bytes)}else o.push(k+' '+t.slice(0,150))}catch(e){o.push(k+' '+t.slice(0,150))}}return o.join('\n')};
 window._del=id=>fetch('/wp-json/wp/v2/media/'+id+'?force=true',{method:'DELETE',headers:{'X-WP-Nonce':_n}}).then(r=>id+' '+r.status);
 window._clr=async()=>{const r=[];for(const i of _S)r.push(await _del(i));_S=[];return r};
+
+// .org tab: upload branded repo PDFs 2026/12/<name>_QuickSarkari.pdf → window._upO([names])
+window._upO=async a=>{const o=[];for(const n of a)o.push(await _get('https://raw.githubusercontent.com/kumardev224/quicksarkari-files/main/2026/12/'+n+'_QuickSarkari.pdf',n+'_QuickSarkari.pdf'));return o.join('\n')};
