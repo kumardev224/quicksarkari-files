@@ -2620,7 +2620,19 @@
   22966,
   22925,
   22760,
-  22756
+  22756,
+  [
+   40115,
+   "GNDU 15/2026: rebuilt, category table from PDF"
+  ],
+  [
+   26922,
+   "JKSSB JE Mechanical: rebuilt from PDF"
+  ],
+  [
+   39917,
+   "CGPSC SI Mains: rebuilt from Hindi advt (OCR); title changed, form closed"
+  ]
  ],
  "skipped": [
   [
@@ -3498,5 +3510,6 @@
    "other": 8
   },
   "note": "Earlier note \"Latest Jobs queue finished\" was wrong: 599 Latest Jobs posts (incl. 22 Dec batch made before the 23.12 format) still lack Hindi/FAQs. Recompute the list in seed with this criterion before each night run."
- }
+ },
+ "method_30dec": "tools/upg2.js: _up(id,spec) parses the old post, rebuilds full QS Format, keeps modified date. Official PDFs: curl from quicksarkari.org/.com works in workspace; other sites via .org qs/v1/fetch as stg_ file, then delete. Hindi scans: tesseract hin."
 }
