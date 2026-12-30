@@ -3453,10 +3453,7 @@
  ],
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ... | Latest Jobs queue finished; now Admit Card (cat 4) modified_before 2026-12-20, modified desc, skipping posts already with Hindi + FAQs",
- "next": [
-  11019,
-  36459
- ],
+ "next": "Batch 4: Latest Jobs from 2649, 24700, 24672, 24661, 24498, 24483 ... (batch 3 closed 30.12.2026, 56 posts)",
  "lessons": [
   "verify every new official URL opens (rcfltd /hr/recruitment was 404)",
   "store spec in window._s before lint so fixes do not need resending",
@@ -3946,7 +3943,17 @@
    "post": 26950,
    "what": "IRCON Apprentice A01/2026: merit list",
    "added": "2026-12-30"
-  }
+  },
+  "MP Police Driver (25892): exam from 04.01.2027 - admit card due any day on esb.mp.gov.in/tacs -> Admit Card stage",
+  "CPRI admit card (post 40022, CBT 09-10.01.2027)",
+  "Naval Dockyard Karwar apprentice (26048): written exam January 2027, exact date on e-admit card",
+  "DAV CBT (25096): PEC release on davrecruit.davcmc.in",
+  "HPPSC MO (25069): result/answer key of 06.12.2026 exam",
+  "DTL AM (24942): official site certificate error, last date (15 days from Employment News) not verified",
+  "TMC 119/2026 (26065): exam dates/shortlists of other posts",
+  "UKSSSC Technician exam 14.03.2027 (25809); Scaler physical date (24808) not verified",
+  "ITBP posts 25556/25207/25115: official site blocked in browser, later stage not verified",
+  "PSSSB Advt 13/2026 (25599) exam date"
  ],
  "remaining_25dec": {
   "5": [],
