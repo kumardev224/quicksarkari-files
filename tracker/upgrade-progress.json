@@ -4877,6 +4877,18 @@
   {
    "what": "SECR Bilaspur (16623) / Nagpur (17020) next standby list",
    "added": "2026-12-30"
+  },
+  {
+   "what": "JTGLCCE 2026 prelims exam date (15792)",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "KRCL executive written exam / result (16069)",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "NTPC AO Environment written test (15890)",
+   "added": "2026-12-30"
   }
  ],
  "remaining_25dec": {
@@ -5128,7 +5140,7 @@
   "17620": "RBI Assistant mains result: RBI opportunities page shows CAPTCHA; check for LPT/final result with RBI group",
   "20229": "NEET PG result: natboard.edu.in Cloudflare check 26.12; retry later"
  },
- "paused": "Batch 6 closed 30.12.2026: 50 saved. Next queue starts at 16069 (check category), 16086, 15880, 15890, 15968...",
+ "paused": "Batch 7 running 30.12.2026: 9 saved (16069,16086,15880,15890,15968,15721,15792,15620,15511). HOLD: auto mode blocked fetching PDFs through the quicksarkari.org media relay (_stg) for sites the workspace cannot reach. Do NOT use _stg for such sites unless the user approves / allows the domains in Settings > Capabilities. 15551 SECR Raipur waits: DV/joining lists for DRM Raipur on oldsecr.indianrailways.gov.in, WRS list 15.09.2026 (241 selected of 281, joining 21-22.09.2026). Next: 15551 then queue below it.",
  "scan_30dec": {
   "when": "2026-12-30 05:45 IST",
   "criterion": "published, not Mock Test (22); full QS Format = content has qs-h AND Hindi (हिंदी) section AND FAQs",
