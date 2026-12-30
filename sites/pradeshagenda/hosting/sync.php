@@ -11,6 +11,13 @@ $have=(int)@file_get_contents($dir.'/seq');
 $b=$api?get($api,['Accept: application/vnd.github.raw+json']):null; $L=json_decode((string)($b??get($raw.'latest.json')),true);
 if(!isset($L['packs'])){lg('no list');exit(1);}
 $todo=json_decode((string)@file_get_contents($dir.'/notify.json'),true)?:['u'=>[],'n'=>0];
+// Telegram channel alerts. The bot token is only in telegram.txt next to this file (never in GitHub); no token = no alerts.
+$tok=trim((string)@file_get_contents($dir.'/telegram.txt')); if(!preg_match('/^\d+:[\w-]{30,}$/',$tok)){ if($tok!=='')lg('telegram: telegram.txt does not hold a valid token'); $tok=''; }
+$chat='@pradeshagenda'; $tg=json_decode((string)@file_get_contents($dir.'/tgqueue.json'),true)?:[];
+$bot=function($m,$b)use($tok){$c=curl_init((getenv('PA_TG')?:'https://api.telegram.org').'/bot'.$tok.'/'.$m);curl_setopt_array($c,[CURLOPT_RETURNTRANSFER=>1,CURLOPT_TIMEOUT=>30,CURLOPT_POST=>1,CURLOPT_POSTFIELDS=>json_encode($b,JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES),CURLOPT_HTTPHEADER=>['Content-Type: application/json']]);return json_decode((string)curl_exec($c),true)?:['ok'=>false,'error_code'=>0,'description'=>'no answer'];};
+if($tok && @file_get_contents($dir.'/tgcheck')!==($h=hash('sha256',$tok))){ // new token: check it without posting anything
+  $a=$bot('getMe',[]); if(!$a['ok']) lg('telegram: token refused: '.$a['description']); else { $b=$bot('getChatMember',['chat_id'=>$chat,'user_id'=>$a['result']['id']]); $can=$b['ok']&&!empty($b['result']['can_post_messages']);
+    lg('telegram: bot @'.$a['result']['username'].($can?' is ready to post in ':' cannot post yet in ').$chat.($can?'':' ('.($b['description']??$b['result']['status']??'').')')); if($can) file_put_contents($dir.'/tgcheck',$h); } }
 foreach($L['packs'] as $p){
   if($p['seq']<=$have) continue;
   if($have && $p['seq']!==$have+1 && empty($p['full'])){lg('gap before '.$p['seq']);exit(1);}
@@ -24,6 +31,8 @@ foreach($L['packs'] as $p){
   if(is_file($web.'/default.php')) unlink($web.'/default.php');
   file_put_contents($dir.'/seq',$p['seq']); $have=$p['seq']; lg('published '.$p['seq']);
   foreach($p['urls']??[] as $u) if(is_string($u)&&preg_match('~^/[a-z0-9/-]*$~',$u)) $todo['u'][$u]=1;
+  if($tok) foreach($p['alerts']??[] as $x) if(isset($x['u'],$x['t'],$x['s'],$x['k'])&&is_string($x['u'])&&preg_match('~^/[a-z0-9/-]+/$~',$x['u'])){ $tg[$x['u']]=$x+['at'=>time(),'n'=>0]; }
+  if($tok) file_put_contents($dir.'/tgqueue.json',json_encode($tg,JSON_UNESCAPED_UNICODE));
   $todo['n']=0; $todo['w']=$todo['i']=false; file_put_contents($dir.'/notify.json',json_encode($todo));
 }
 // Tell the search engines about new and updated stories: WebSub (Google reads the feed), IndexNow (Bing and others). Retried up to 5 runs.
@@ -35,4 +44,16 @@ if($todo['u']){
   lg('notify '.count($todo['u']).' urls: websub '.$w.', indexnow '.$i);
   $todo['w']=$w>=200&&$w<300; $todo['i']=$i>=200&&$i<300; $todo['n']++;
   if(($todo['w']&&$todo['i'])||$todo['n']>=5) @unlink($dir.'/notify.json'); else file_put_contents($dir.'/notify.json',json_encode($todo));
+}
+if($tok && $tg){
+  $e=fn($x)=>htmlspecialchars((string)$x,ENT_NOQUOTES);
+  foreach($tg as $u=>$x){
+    $link='https://pradeshagenda.com'.$u;
+    $r=$bot('sendMessage',['chat_id'=>$chat,'parse_mode'=>'HTML','text'=>($x['k']==='upd'?'🔄 <b>अपडेट: ':'📰 <b>').$e($x['t'])."</b>\n\n".$e($x['s'])."\n\n👉 पूरी खबर: ".$link,'link_preview_options'=>['url'=>$link,'prefer_large_media'=>true,'show_above_text'=>true]]);
+    if($r['ok']){ unset($tg[$u]); lg('telegram sent '.$u); }
+    else { $tg[$u]['n']++; lg('telegram failed '.$u.': '.$r['description']); if($tg[$u]['n']>=12||time()-$x['at']>7200) unset($tg[$u]); }
+    if($tg) file_put_contents($dir.'/tgqueue.json',json_encode($tg,JSON_UNESCAPED_UNICODE)); else @unlink($dir.'/tgqueue.json');
+    if(!$r['ok']&&in_array($r['error_code'],[0,401,403,429],true)) break;   // try again in the next run
+    sleep(2);
+  }
 }

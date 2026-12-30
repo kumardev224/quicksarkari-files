@@ -49,3 +49,4 @@ python3 -c "from assets import posters; posters([('fog-highway-sonipat',['घन
 - Published mistake: correct it at once, add `correction:` with what changed.
 
 Push notifications: the last lines of `static/site.js`, marked "QS Push ... (keep this line)", load the owner's own push tool (dkmalik.in) and show the subscribe box. NEVER remove or change them, also when rewriting site.js. Files named by that tool on the server are not ours; leave them alone.
+- Telegram: after each release the host posts every new story to @pradeshagenda by itself, and an old story again only when its `updated:` time changed (title + summary + link). So change `updated` only when there is real new information for readers; for a typo or small fix leave it as it is. The title and summary must make sense alone. Never put the bot token in any file here.

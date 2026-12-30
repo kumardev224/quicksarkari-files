@@ -10,3 +10,5 @@ Newsroom rules for writing: NEWSROOM.md. Photo library: `stock/` (Pexels, free l
 Story field `photo: x-photo.webp` (made by `assets.posters`) = clean photo used for og:image and NewsArticle schema; `image:` is what the page shows.
 
 Push notifications: the last lines of `static/site.js`, marked "QS Push ... (keep this line)", load the owner's own push tool (dkmalik.in) and show the subscribe box. NEVER remove or change them, also when rewriting site.js. Files named by that tool on the server are not ours; leave them alone.
+
+Telegram alerts: `alerts` in pkg/latest.json (made by release.py from new stories and changed `updated:` times) are posted by `hosting/sync.php` to @pradeshagenda. The bot token is only on the host, in telegram.txt next to sync.php (outside public_html). Results are in sync.log.
