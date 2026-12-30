@@ -11,4 +11,5 @@
 {% if p.taglinks %}<div class="tags">{% for n,u in p.taglinks %}<a href="{{ u }}">{{ n }}</a>{% endfor %}</div>{% endif %}
 <p class="t">खबर में कोई गलती दिखे तो <a class="k" href="mailto:{{ C.MAIL }}?subject={{ ('सुधार: '+p.slug)|urlencode }}">हमें बताएं</a>।</p>
 {% if related %}<section class="sec"><div class="sh"><h2>ये भी पढ़ें</h2></div><div class="g" style="grid-template-columns:repeat(2,minmax(0,1fr))">{% for r in related %}{{ m.card(r) }}{% endfor %}</div></section>{% endif %}</article>
+<div id="nx" data-c="{{ p.cat }}" data-d="{{ p.district or '' }}"><a class="nb" href="/taza-khabar/">सभी ताज़ा खबरें देखें</a></div>
 <aside>{{ m.agenda('ताज़ा खबरें',side,'latest') }}</aside></div>{% endblock %}

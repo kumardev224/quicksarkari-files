@@ -49,3 +49,15 @@ footer{background:var(--ink);color:#c9cdd5;font-size:16px;padding:26px 0 20px}fo
 @media(max-width:860px){.home,.art{grid-template-columns:minmax(0,1fr);gap:20px}.g{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 14px}.dist{grid-template-columns:repeat(4,minmax(0,1fr))}footer .f{grid-template-columns:1fr;gap:18px}}
 @media(max-width:560px){body{font-size:16.5px}.logo{font-size:26px}.meta-top time{display:none}.lead h2{font-size:25px}.art h1{font-size:28px}.sum{font-size:18px}.c h3{font-size:16.5px}.l a{grid-template-columns:118px 1fr;gap:12px}.l h3{font-size:17px}.l p{display:none}.dist{grid-template-columns:repeat(3,minmax(0,1fr))}.dist a,.dist span{padding:8px 4px 6px;font-size:16px}nav.main a{padding:7px 9px 5px}main{padding-top:14px}}
 .jn{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}.jn a{display:flex;align-items:center;justify-content:center;gap:9px;color:#fff;border-radius:6px;padding:10px 12px;font-weight:600;font-size:17px;line-height:1.2;text-align:center}.jn a span{padding-top:3px}.jn svg{flex:none}.jw{background:#0b7a3e}.jt{background:#1673ad}.jn a:hover{filter:brightness(1.12)}.jb{background:var(--soft);border-radius:8px;padding:14px}.jb p{grid-column:1/-1;margin:0;font-weight:600;font-size:19px;text-align:center}@media(max-width:480px){.jn{gap:8px}.jn a{font-size:15px;padding:9px 8px;gap:6px}}
+.art>aside{grid-column:2;grid-row:1/span 2;align-self:start;position:sticky;top:16px}
+#nx{grid-column:1;min-width:0}
+.nxa{margin-bottom:44px}
+.nl{display:flex;align-items:center;gap:12px;margin:0 0 16px;font-weight:800;font-size:18px;line-height:1.3}
+.nl span{background:var(--red);color:#fff;border-radius:4px;padding:7px 12px 4px}
+.nl:after{content:"";flex:1;height:3px;background:var(--red)}
+.art .nt{font-size:33px;margin-bottom:12px}
+.nt a:hover{color:var(--red)}
+.nb{display:block;text-align:center;border:2px solid var(--ink);border-radius:4px;padding:13px 14px 9px;font-weight:800;font-size:18px}
+.nb:hover{background:var(--ink);color:#fff}
+@media(max-width:860px){.art>aside{grid-column:1;grid-row:auto;position:static}.art #nx{margin-top:16px}}
+@media(max-width:560px){.art .nt{font-size:28px}}

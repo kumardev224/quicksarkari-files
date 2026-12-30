@@ -92,6 +92,7 @@ def main():
     # data + feeds
     dump=lambda n,o:(OUT/n).write_text(json.dumps(o,ensure_ascii=False,separators=(',',':')),'utf-8')
     dump('latest.json',[{'t':p.title,'u':p.url} for p in posts[:12]]); dump('search.json',[{'t':p.title,'u':p.url,'s':p.summary,'k':' '.join([p.label,CATD[p.cat],p.slug.replace('-',' '),*p.tags])} for p in posts[:4000]])
+    nx=[p for p in posts if (now-p.d.replace(tzinfo=None)).days<3]; dump('next.json',[{'u':p.url,'c':p.cat,'d':p.district or ''} for p in (nx if len(nx)>=12 else posts[:12])][:150])   # site.js: next stories under a story
     dump('news.json',[{'u':C.SITE+p.url,'t':p.title,'d':p.iso,'s':int(p.d.timestamp())} for p in posts[:1000]])
     X=lambda s:html.escape(str(s))
     def feed(path,title,ps,hub=''):
