@@ -3657,7 +3657,11 @@
   "8281 UP Police Computer Operator: no newer stage found (exam proposed Oct/Nov 2026)",
   "7957 Nainital Bank: separate later SO recruitment (Scale I-III, online test 04.10.2026, interview 26-28.10.2026, result out) has no post on site",
   "2519 Union Bank Wealth Manager: recruitment cancelled 17.03.2026; post kept in Admit Card category (no 'cancelled' category) - user may want a different category",
-  "437 IOB LBO 2025 exam-date post duplicates 722 (same small recruitment, now final result) - merging/redirecting needs user's permission"
+  "437 IOB LBO 2025 exam-date post duplicates 722 (same small recruitment, now final result) - merging/redirecting needs user's permission",
+  {
+   "id": 25721,
+   "note": "No decision needed: admit card stage post already exists (39662, 18.12.2026). Upgrade 25721 in batch 5 as the notification post, link 39662 on top of Important Links, keep modified date, no retitle to admit card stage."
+  }
  ],
  "method": "window._pp(id) reads post; build spec with QSB (tools/qsbuild.js); window._go(id,spec,{title?,primary,rootOk,seo,cats}) lints, saves keeping modified date (small save, or title save + QS.setmod), sets SEO.",
  "queue_source": "Latest Jobs (cat 3) modified_before 2026-12-20, orderby modified desc; next after 38461: 39777, 36836, 38995, 39758, 39746, 39740, 39743, 39737, 39735, 38279, 39732, 37482, 39692, 39501, 39706, ... | Latest Jobs queue finished; now Admit Card (cat 4) modified_before 2026-12-20, modified desc, skipping posts already with Hindi + FAQs",
@@ -3743,10 +3747,6 @@
   {
    "id": 37711,
    "why": "NSKTU Tirupati 11 posts: post says Check Notification for age/qualification; prospectuses (TEACHING.pdf, AOAP-1.pdf, ADP-2.pdf at nsktu.ac.in/storage/2026/12/) not reachable from workspace; also a status-update notice 11.12.2026 on the vacancies page"
-  },
-  {
-   "id": 25721,
-   "why": "Punjab Courts Clerk 1270 (Advt 37C/SSSC/PB/2026): MISSED UPDATE - SSSC notice No. 866 dated 18.12.2026: CBT 13.01.2027-16.01.2027, e-admit cards 06.01.2027, mock test link from 28.12.2026 (sssc.gov.in/storage/notices/09TngxFtoK6iLCHsNC7m71V7qa1ZHEONYDivepPV.pdf). Big recruitment -> needs decision: new admit-card stage post vs add to this post + move to Admit Card category"
   },
   {
    "id": 37168,
