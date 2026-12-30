@@ -23,7 +23,7 @@ def fm(f): return dict(x.split(':',1) for x in f.read_text('utf-8').split('\n---
 fms={f"/{m['cat'].strip()}/{f.stem}/":{k:v.strip() for k,v in m.items()} for f in (R/'content').rglob('*.md') for m in [fm(f)]}
 upd={u:m.get('updated') or m['date'] for u,m in fms.items()}; ou=st.get('upd'); now=datetime.now(timezone(timedelta(hours=5,minutes=30))).replace(tzinfo=None)
 fresh=lambda u:now-datetime.strptime(upd[u],'%Y-%m-%d %H:%M')<timedelta(hours=6)
-alerts=[{'u':u,'k':'new' if u not in ou else 'upd','t':fms[u]['title'],'s':fms[u]['summary']} for u in sorted(upd,key=upd.get) if ou.get(u)!=upd[u] and fresh(u)] if ou is not None else []
+alerts=[{'u':u,'k':'new' if u not in ou else 'upd','t':fms[u]['title'],'s':fms[u]['summary'],'i':'/media/'+fms[u]['image']} for u in sorted(upd,key=upd.get) if ou.get(u)!=upd[u] and fresh(u)] if ou is not None else []
 e={'seq':q,'urls':urls,'alerts':alerts,'file':name,'sha256':hashlib.sha256((K/name).read_bytes()).hexdigest(),'del':de}
 if full:
     e['full']=True

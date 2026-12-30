@@ -49,7 +49,14 @@ if($tok && $tg){
   $e=fn($x)=>htmlspecialchars((string)$x,ENT_NOQUOTES);
   foreach($tg as $u=>$x){
     $link='https://pradeshagenda.com'.$u;
-    $r=$bot('sendMessage',['chat_id'=>$chat,'parse_mode'=>'HTML','text'=>($x['k']==='upd'?'🔄 <b>अपडेट: ':'📰 <b>').$e($x['t'])."</b>\n\n".$e($x['s'])."\n\n👉 पूरी खबर: ".$link,'link_preview_options'=>['url'=>$link,'prefer_large_media'=>true,'show_above_text'=>true]]);
+    $txt=($x['k']==='upd'?'🔄 <b>अपडेट: ':'📰 <b>').$e($x['t'])."</b>\n\n".$e($x['s'])."\n\n👉 पूरी खबर: ".$link; $r=['ok'=>false]; $im=$web.($x['i']??'');
+    if(preg_match('~^/media/[a-z0-9-]+\.webp$~',$x['i']??'')&&is_file($im)){ // the story's own poster as the photo, text as its caption
+      $jpg=$dir.'/tgphoto.jpg'; $g=function_exists('imagecreatefromwebp')?@imagecreatefromwebp($im):false; $ok=$g&&imagejpeg($g,$jpg,92);
+      $c=curl_init((getenv('PA_TG')?:'https://api.telegram.org').'/bot'.$tok.'/sendPhoto'); curl_setopt_array($c,[CURLOPT_RETURNTRANSFER=>1,CURLOPT_TIMEOUT=>60,CURLOPT_POST=>1,CURLOPT_POSTFIELDS=>['chat_id'=>$chat,'parse_mode'=>'HTML','caption'=>$txt,'photo'=>$ok?new CURLFile($jpg,'image/jpeg','photo.jpg'):new CURLFile($im,'image/webp','photo.webp')]]);
+      $r=json_decode((string)curl_exec($c),true)?:['ok'=>false,'error_code'=>0,'description'=>'no answer']; @unlink($jpg);
+      if(!$r['ok']) lg('telegram photo failed '.$u.($ok?' (jpg)':' (webp)').': '.$r['description']);
+    }
+    if(!$r['ok']&&($r['error_code']??400)===400) $r=$bot('sendMessage',['chat_id'=>$chat,'parse_mode'=>'HTML','text'=>$txt,'link_preview_options'=>['url'=>$link,'prefer_large_media'=>true,'show_above_text'=>true]]);
     if($r['ok']){ unset($tg[$u]); lg('telegram sent '.$u); }
     else { $tg[$u]['n']++; lg('telegram failed '.$u.': '.$r['description']); if($tg[$u]['n']>=12||time()-$x['at']>7200) unset($tg[$u]); }
     if($tg) file_put_contents($dir.'/tgqueue.json',json_encode($tg,JSON_UNESCAPED_UNICODE)); else @unlink($dir.'/tgqueue.json');
