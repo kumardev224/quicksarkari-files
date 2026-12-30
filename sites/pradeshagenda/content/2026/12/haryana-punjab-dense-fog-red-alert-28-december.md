@@ -1,19 +1,39 @@
-title: हरियाणा में शीतलहर: नारनौल में पारा 4.3 डिग्री, आज 15 ज़िलों में घने कोहरे का अलर्ट
-seo_title: हरियाणा मौसम: नारनौल 4.3 डिग्री, 15 ज़िलों में कोहरा
-summary: पहाड़ों की बर्फबारी के बाद हरियाणा में रात का तापमान 2 से 8 डिग्री तक गिर गया है। 30 दिसंबर को 15 ज़िलों में कुछ जगह घना से बहुत घना कोहरा रह सकता है। बारिश के आसार 3 जनवरी के बाद हैं।
+title: हरियाणा में शीतलहर: भिवानी और रोहतक में पारा 3 डिग्री, 2 जनवरी तक सूखी ठंड के आसार
+seo_title: हरियाणा मौसम: भिवानी-रोहतक में 3 डिग्री, शीतलहर जारी
+summary: 30 दिसंबर की सुबह हरियाणा में भिवानी और रोहतक 3 डिग्री के साथ सबसे ठंडे रहे। हिसार और करनाल में पारा 4 डिग्री रहा। 2 जनवरी तक मौसम सूखा रहने और 3 जनवरी के बाद बारिश के आसार हैं।
 cat: mausam
 district: 
 date: 2026-12-27 16:29
-updated: 2026-12-30 06:36
-sources: UNI|https://www.uniindia.com/north-india/weather-punjab-haryana-dense-fog-imd/290937;;India TV|https://www.indiatvnews.com/news/india/imd-weather-warning-heavy-rain-snow-likely-in-j-k-himachal-hail-forecast-in-punjab-uttarakhand-2026-12-26-1062892;;उदयपुर किरण|https://udaipurkiran.com/haryana-punjab-weather-rain-orange-alert-december-27-2026/;;ETV Bharat|https://www.etvbharat.com/hi/state/warning-issued-for-rain-and-hailstorms-in-haryana-today-alert-in-place-for-fog-and-intense-cold-over-the-next-5-days-hrs26122700469;;अमर उजाला|https://www.amarujala.com/haryana/hisar/fog-alert-in-haryana-rain-expected-until-the-28th-likely-to-prove-beneficial-for-crops-2026-12-27;;Aaj Samaaj|https://www.aajsamaaj.com/national/imd-weather-update-29-december-cold-day-conditions-in-himachal-fog-alert-in-delhi-punjab-haryana/548033/;;Khabar Fast|https://www.khabarfast.com/national-weather-update-fog-alert-issued-from-delhi-to-haryana-rain-snowfall-in-mountains-know-aaj-29-december-ka-mausam-here;;नवजीवन|https://www.navjivanindia.com/news/breaking-news-latest-news-update-todays-live-updates-29th-december-2026;;उदयपुर किरण (29 दिसंबर)|https://udaipurkiran.com/haryana-weather-cold-day-alert-seven-districts-december-29-2026/;;UNI (29 दिसंबर)|https://www.uniindia.com/north-india/weather-haryana-temps-drop/292828;;The Tribune|https://www.tribuneindia.com/news/chandigarh/cold-to-tighten-grip-on-chandigarh/;;अमर उजाला (30 दिसंबर)|https://www.amarujala.com/haryana/hisar/minimum-temperature-drops-to-8-degrees-due-to-snowfall-in-the-mountains-haryana-state-hit-by-cold-wave-hisar-news-c-21-hsr1020-1019076-2026-12-30;;News Nation|https://www.newsnationtv.com/india/kal-ka-mausam-30-december-2026-delhi-punjab-up-dense-fog-imd-alert-12960713
+updated: 2026-12-30 19:35
+sources: UNI|https://www.uniindia.com/north-india/weather-punjab-haryana-dense-fog-imd/290937;;India TV|https://www.indiatvnews.com/news/india/imd-weather-warning-heavy-rain-snow-likely-in-j-k-himachal-hail-forecast-in-punjab-uttarakhand-2026-12-26-1062892;;उदयपुर किरण|https://udaipurkiran.com/haryana-punjab-weather-rain-orange-alert-december-27-2026/;;ETV Bharat|https://www.etvbharat.com/hi/state/warning-issued-for-rain-and-hailstorms-in-haryana-today-alert-in-place-for-fog-and-intense-cold-over-the-next-5-days-hrs26122700469;;अमर उजाला|https://www.amarujala.com/haryana/hisar/fog-alert-in-haryana-rain-expected-until-the-28th-likely-to-prove-beneficial-for-crops-2026-12-27;;Aaj Samaaj|https://www.aajsamaaj.com/national/imd-weather-update-29-december-cold-day-conditions-in-himachal-fog-alert-in-delhi-punjab-haryana/548033/;;Khabar Fast|https://www.khabarfast.com/national-weather-update-fog-alert-issued-from-delhi-to-haryana-rain-snowfall-in-mountains-know-aaj-29-december-ka-mausam-here;;नवजीवन|https://www.navjivanindia.com/news/breaking-news-latest-news-update-todays-live-updates-29th-december-2026;;उदयपुर किरण (29 दिसंबर)|https://udaipurkiran.com/haryana-weather-cold-day-alert-seven-districts-december-29-2026/;;UNI (29 दिसंबर)|https://www.uniindia.com/north-india/weather-haryana-temps-drop/292828;;The Tribune|https://www.tribuneindia.com/news/chandigarh/cold-to-tighten-grip-on-chandigarh/;;अमर उजाला (30 दिसंबर)|https://www.amarujala.com/haryana/hisar/minimum-temperature-drops-to-8-degrees-due-to-snowfall-in-the-mountains-haryana-state-hit-by-cold-wave-hisar-news-c-21-hsr1020-1019076-2026-12-30;;News Nation|https://www.newsnationtv.com/india/kal-ka-mausam-30-december-2026-delhi-punjab-up-dense-fog-imd-alert-12960713;;Time TV (30 दिसंबर)|https://timetv.news/severe-cold-continues-in-haryana-mercury-drops-to-3-degrees-in-bhiwani/
 tags: मौसम, कोल्ड डे, कोहरा, हरियाणा, रेड अलर्ट, बारिश
 caption: सांकेतिक तस्वीर
-image_alt: सर्दी में अलाव के चारों ओर हाथ सेंकते लोग
-image: haryana-punjab-dense-fog-red-alert-28-december-v5.webp
-photo: haryana-punjab-dense-fog-red-alert-28-december-v5-photo.webp
+image_alt: सर्दी में दुकान पर केतली से चाय बनाता दुकानदार
+image: haryana-punjab-dense-fog-red-alert-28-december-v6.webp
+photo: haryana-punjab-dense-fog-red-alert-28-december-v6-photo.webp
 credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
-पहाड़ों पर बर्फबारी के बाद हरियाणा शीतलहर की चपेट में है। अमर उजाला की 30 दिसंबर की रिपोर्ट के मुताबिक रात का तापमान एक दिन में 2 से 8 डिग्री तक गिर गया। नारनौल में पारा 4.3, भिवानी में 4.5 और सिरसा में 5.4 डिग्री दर्ज हुआ।
+हरियाणा में बुधवार, 30 दिसंबर की सुबह भिवानी और रोहतक में न्यूनतम तापमान 3 डिग्री तक गिर गया। मौसम विभाग के चंडीगढ़ केंद्र के आंकड़ों पर आधारित Time TV की रिपोर्ट के मुताबिक प्रदेश का औसत न्यूनतम तापमान एक दिन में 2.7 डिग्री घटा, हालांकि यह सामान्य के आसपास ही है। कुछ जगह 24 घंटे में पारा 3 से 5 डिग्री गिरा।
+
+## 30 दिसंबर की सुबह कहां कितना पारा
+
+| जगह | न्यूनतम तापमान |
+|---|---|
+| भिवानी, रोहतक | 3 डिग्री |
+| बावल (रेवाड़ी) | 3.1 डिग्री |
+| फतेहाबाद | 3.2 डिग्री |
+| गुरुग्राम | 3.9 डिग्री |
+| हिसार, करनाल | 4 डिग्री |
+| अंबाला | 4.4 डिग्री |
+| कैथल | 4.7 डिग्री |
+| झज्जर, कुरुक्षेत्र | 4.8 डिग्री |
+| नारनौल | 5 डिग्री |
+| जींद | 5.3 डिग्री |
+| सिरसा | 6.5 डिग्री |
+
+सुबह 8:30 बजे तक प्रदेश में कहीं बारिश दर्ज नहीं हुई। फतेहाबाद, गुरुग्राम, झज्जर, जींद, कैथल और कुरुक्षेत्र के आंकड़े स्वचालित मौसम केंद्रों के हैं।
+
+## जनवरी के मध्य तक राहत के आसार कम
 
 मौसम विशेषज्ञ डॉ. चंद्रमोहन के मुताबिक दक्षिण हरियाणा में तेज़ शीतलहर और पाले का असर है, जबकि पश्चिमी और मध्य ज़िलों में कोहरा है। जनवरी के पहले पखवाड़े में तीन से चार पश्चिमी विक्षोभ आने का अनुमान है, इसलिए जनवरी के मध्य से पहले ठंड से राहत के आसार कम हैं।
 
@@ -25,13 +45,11 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 
 ## एक दिन में 8 डिग्री तक गिरा दिन का पारा
 
-इंद्री में 24 घंटे में दिन का तापमान 8.1 डिग्री और अंबाला में 7.5 डिग्री गिरा। मंगलवार दोपहर के बुलेटिन में सिरसा 8 डिग्री के साथ प्रदेश में सबसे ठंडा था। चंडीगढ़ में सोमवार को अधिकतम तापमान 14.7 डिग्री रहा, जो सामान्य से 5.1 डिग्री कम है। वहां 30 दिसंबर को न्यूनतम पारा 6 डिग्री तक आ सकता है।
+इंद्री में 24 घंटे में दिन का तापमान 8.1 डिग्री और अंबाला में 7.5 डिग्री गिरा। चंडीगढ़ में सोमवार को अधिकतम तापमान 14.7 डिग्री रहा, जो सामान्य से 5.1 डिग्री कम है। 30 दिसंबर की सुबह शहर में न्यूनतम पारा 5.4 डिग्री रहा।
 
-## रात का पारा और गिरने का अनुमान
+## तीन दिन में बदल गई रात की ठंड
 
-मौसम विभाग ने मंगलवार को कहा था कि अगले दो दिन में न्यूनतम तापमान धीरे-धीरे 5 से 6 डिग्री गिर सकता है। मौसम विशेषज्ञ डॉ. चंद्रमोहन के मुताबिक उत्तर से आ रही बर्फीली हवा से रात का पारा 3 से 4 डिग्री तक जा सकता है। उन्होंने घने कोहरे के साथ शीतलहर और पाले की आशंका भी जताई है।
-
-बादलों के कारण पिछले दिनों रातें सामान्य से गर्म रही थीं। अमर उजाला की 27 दिसंबर की रिपोर्ट में हिसार का न्यूनतम तापमान 14.5 डिग्री और रोहतक का 14.4 डिग्री था।
+बादलों के कारण पिछले दिनों रातें सामान्य से गर्म रही थीं। अमर उजाला की 27 दिसंबर की रिपोर्ट में हिसार का न्यूनतम तापमान 14.5 डिग्री और रोहतक का 14.4 डिग्री था। अब हिसार में 4 और रोहतक में 3 डिग्री है।
 
 ## बारिश 3 जनवरी के बाद
 
@@ -41,7 +59,6 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 
 | तारीख | अनुमान |
 |---|---|
-| 30 दिसंबर | कुछ जगह घना से बहुत घना कोहरा, रात का पारा गिरेगा |
 | 31 दिसंबर | सूखा मौसम, ठंडी हवा, कोहरे के आसार |
 | 1 और 2 जनवरी | हल्के बादल, दिन थोड़े गर्म हो सकते हैं |
 | 3 जनवरी के बाद | बारिश के आसार |
