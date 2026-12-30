@@ -4449,6 +4449,82 @@
   {
    "what": "AAI NR Apprentice (22906) DV list",
    "added": "2026-12-30"
+  },
+  {
+   "what": "SBI Clerk mains result (CRPD/CR/2026-27/17)",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "Punjab Court Clerk admit card 06.01.2027, CBT 13-16.01.2027 (post 39662)",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "MPESB Group 2 Sub Group 4 (22335) result",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "HPRCA Clerk 26045 CBT date",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "KRCL 201 posts (22226) result",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "UPSSSC FSL (21787) result",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "NMDC Steel ET (21733) final result",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "NSRY Navy apprentice (22702) final merit",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "CSIR IGIB MTS (21603) exact exam date",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "BSIP interview list",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "ERD PTI exam date",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "JKSSB Advt 08 exam date",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "Apprentice lists: RCF, IOCL NR, HVPNL Hisar, ISRO URSC, IGCAR (21390), SAIL, NFR (21220), RRC NCR DV dates (20733), HPCL (21134), AAI NER (20665)",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "Exam dates: DGQA, ASC South, ITBP MO, SINP, Income Tax Pune/MPCG, ULB EA, MPHC SCPA (21445), ITAT PS (21234), CCRS (21153), MNSS Rai Clerk (21141), NCL Mining Sirdar (20922), BPSSC FRO (20911), ICAI EO interview list (21455), BARC Paramedical interview (21468)",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "RRC CR Sports Quota (21267) final result",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "CERT-In Scientist B (21182): result PDFs gave an error on 30.12.2026 - upload branded copy when they open",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "UKPSC Tax & Revenue Inspector exam 25.04.2027 admit card (21276)",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "RRI (20987) interviews/skill tests 06-08.01.2027 -> final result",
+   "added": "2026-12-30"
+  },
+  {
+   "what": "DSSSB ASO 804/26 Tier-1 result (20744, 10646)",
+   "added": "2026-12-30"
   }
  ],
  "remaining_25dec": {
@@ -4700,7 +4776,7 @@
   "17620": "RBI Assistant mains result: RBI opportunities page shows CAPTCHA; check for LPT/final result with RBI group",
   "20229": "NEET PG result: natboard.edu.in Cloudflare check 26.12; retry later"
  },
- "paused": "Batch 4 closed 30.12.2026: 52 saved. Next queue starts at 22771.",
+ "paused": "Batch 5 closed 30.12.2026: 56 saved. Left 909 (LJ 320, Result 233, EduNews 95, Syllabus 51, Admit 40, Admission 36, Calendar 23, AK 13, Other 98). Next queue starts at 20581.",
  "scan_30dec": {
   "when": "2026-12-30 05:45 IST",
   "criterion": "published, not Mock Test (22); full QS Format = content has qs-h AND Hindi (हिंदी) section AND FAQs",
