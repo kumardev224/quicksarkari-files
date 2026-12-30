@@ -27,6 +27,7 @@
   }
   const rowsOf = b => { const d = new DOMParser().parseFromString(b.inner, 'text/html'); return [...d.querySelectorAll('tr')].map(tr => [...tr.cells].map(c => c.innerHTML.trim())); };
   const kvLines = h => plain(h).split('\n').map(x => x.replace(/^\s*(•|●|-|\d+\.)\s*/, '').trim()).filter(Boolean).map(x => { const i = x.search(/\s:\s/) >= 0 ? x.search(/\s:\s/) + 1 : x.indexOf(':'); return i > 0 ? [x.slice(0, i).trim(), x.slice(i + 1).trim()] : ['', x]; });
+  window._seo = async function (id, t, d, k) { const meta = { rank_math_title: t, rank_math_description: d }; if (k) meta.rank_math_focus_keyword = k; const r = await fetch('/wp-json/rankmath/v1/updateMeta', { method: 'POST', headers: { 'X-WP-Nonce': _n, 'Content-Type': 'application/json' }, body: JSON.stringify({ objectID: +id, objectType: 'post', meta }) }); if (!r.ok) throw new Error('seo ' + r.status); };
   window._parse = function (raw) {
     raw = raw.replace(/\r\n/g, '\n');
     const g = raw.indexOf('<!-- wp:group'); const pre = g > 0 ? raw.slice(0, g) : ''; let body = g >= 0 ? raw.slice(g) : raw;
@@ -72,7 +73,7 @@
     ds = ds.map(r => /last date/i.test(r[0]) && !/<mark/.test(r[1]) ? [r[0], RED(r[1])] : r);
     if (!ds.length) warn.push('NO dates'); c += H(2, 'Important Dates') + KV(ds, ['Event', 'Date']);
     const fs = s.fees || kvsec(by.fees); if (!s.fees && !fs.length && by.fees) { by.fees.forEach(x => { }); }
-    c += H(3, 'Application Fees') + (Array.isArray(fs) ? (fs.length ? KV(fs, ['Category', 'Fee']) : (warn.push('NO fees kv'), (by.fees || []).flatMap(x => x.b).map(b => b.raw).join(''))) : TB(fs.head, fs.rows));
+    c += H(3, 'Application Fees') + (Array.isArray(fs) ? (fs.length ? KV(fs, ['Category', 'Fee']) : (((by.fees || []).some(x => x.b.some(b => b.cls === 'qs-tbl')) || warn.push('NO fees kv')), (by.fees || []).flatMap(x => x.b).map(b => b.raw).join(''))) : TB(fs.head, fs.rows));
     const feeTxt = (by.fees || []).filter(x => !x.kv).flatMap(x => x.b).filter(b => b.cls === 'qs-txt'); if (!s.fees && fs.length && !s.feeNote) c += feeTxt.map(b => b.raw).join('');
     if (s.feeNote) c += TXT(s.feeNote);
     // age / vacancy
