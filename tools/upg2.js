@@ -61,7 +61,7 @@
     if (!ov) warn.push('NO ov'); else c += T('qs-ov', `<tbody><tr>${ov.map(x => `<td>${x[0]}</td>`).join('')}</tr><tr>${ov.map(x => `<td>${x[1]}</td>`).join('')}</tr></tbody>`);
     const ban = s.banner || o.banner; if (!ban) warn.push('NO banner'); else c += T('qs-banner', '<tbody>' + ban.map(x => `<tr><td>${x}</td></tr>`).join('') + '<tr><td>WWW.QUICKSARKARI.COM</td></tr></tbody>');
     // overview
-    let ovr = s.overview || (by.ov || []).flatMap(x => x.b).filter(b => b.cls === 'qs-kv').flatMap(rowsOf).filter(r => r.length > 1).map(r => [plain(r[0]), dt(r[1])]);
+    let ovr = s.overview || (by.ov || []).flatMap(x => x.b).filter(b => b.cls === 'qs-kv').flatMap(rowsOf).filter(r => r.length > 1).map(r => [plain(r[0]), dt(r[1].replace(/<\/?a\b[^>]*>/g, ''))]);
     if (s.ovRows) { ovr = ovr.map(r => r[0] in s.ovRows ? [r[0], s.ovRows[r[0]]] : r).filter(r => r[1] !== null); }
     if (s.ovAdd) { const i = ovr.findIndex(r => /official website/i.test(r[0])); ovr.splice(i < 0 ? ovr.length : i, 0, ...s.ovAdd); }
     if (!ovr.length) warn.push('NO overview'); c += H(2, k + ' Overview') + KV(ovr);
