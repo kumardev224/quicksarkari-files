@@ -135,6 +135,8 @@
   // LiteSpeed purge by URL list (works on quicksarkari.com wp-admin tab); returns HTTP status
   QS.purge = async function (urls) {
     urls = [].concat(urls);
+    // user check 30.12.2026: always purge the home page and the Daily Updates page with any post purge
+    for (const u of ['/', '/daily-govt-job-updates/']) if (!urls.some(x => x.replace(/^https?:\/\/[^/]+/, '') === u)) urls.push(location.origin + u);
     const t = await fetch('/wp-admin/admin.php?page=litespeed-toolbox', { credentials: 'include' }).then(r => r.text());
     const f = [...new DOMParser().parseFromString(t, 'text/html').querySelectorAll('form')].find(f => f.querySelector('input[name=LSCWP_CTRL][value=PURGE_BY]'));
     if (!f) throw new Error('LiteSpeed purge form not found');
