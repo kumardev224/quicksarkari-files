@@ -4,9 +4,9 @@ window.PST = (function () {
   const D = 'Given in the detailed CRA notice (to be released on pstcl.org)';
   function spec(img) {
     return {
-      lu: `Punjab State Transmission Corporation Limited (PSTCL) has released a ${R('public notice for 637 posts')} under CRA No. 14/2026, 15/2026 and 16/2026, including ${R('400 Assistant Sub Station Attendant (ASSA)')}, 100 Junior Engineer/Electrical and 100 LDC posts. Online registration will run from ${R('05.01.2027 (2:00 PM) to 04.02.2027 (11:55 PM)')}. Selection is through an online Computer Based Test.`,
+      lu: `Punjab State Transmission Corporation Limited (PSTCL) has released a ${R('public notice for 637 posts')} under CRA No. 14/2026, 15/2026 and 16/2026, including ${R('400 Assistant Sub Station Attendant (ASSA)')}, 100 Junior Engineer / Electrical and 100 LDC posts. Online registration will run from ${R('05.01.2027 (2:00 PM) to 04.02.2027 (11:55 PM)')}. Selection is through an online Computer Based Test.`,
       luDate: '30.12.2026', k: 'PSTCL Recruitment 2026', short: 'PSTCL Recruitment 2026',
-      intro: `Punjab State Transmission Corporation Limited (PSTCL), Patiala, the power transmission company of the Government of Punjab, has published a public notice dated 29.12.2026 for recruitment to 637 posts through an online Computer Based Test. Under CRA No. 14/2026 there are 12 officer posts (Accounts Officer 2, Assistant Manager/HR 2, Assistant Manager/IT 8); under CRA No. 15/2026 there are 115 Junior Engineer posts (Electrical 100, Civil 10, IT 5); and under CRA No. 16/2026 there are 510 posts (Assistant Sub Station Attendant 400, Electrician Grade-II 10, LDC/Accounts 40, LDC/Typist 60). Online registration, submission of the application and payment of the fee will be open from 05.01.2027 (2:00 PM) to 04.02.2027 (11:55 PM) on pstcl.org. The post-wise qualification, age limit, fee and reservation will be given in the detailed CRA notices. In PSTCL's previous recruitment (CRA 12/2025 and 13/2025, 609 posts), the age limit was 18 to 37 years, the fee was Rs. 1416 (Rs. 885 for SC / PwD), and Punjabi up to matric level was compulsory.`,
+      intro: `Punjab State Transmission Corporation Limited (PSTCL), Patiala, the power transmission company of the Government of Punjab, has published a public notice dated 29.12.2026 for recruitment to 637 posts through an online Computer Based Test. Under CRA No. 14/2026 there are 12 officer posts (Accounts Officer 2, Assistant Manager / HR 2, Assistant Manager / IT 8); under CRA No. 15/2026 there are 115 Junior Engineer posts (Electrical 100, Civil 10, IT 5); and under CRA No. 16/2026 there are 510 posts (Assistant Sub Station Attendant 400, Electrician Grade-II 10, LDC / Accounts 40, LDC / Typist 60). Online registration, submission of the application and payment of the fee will be open from 05.01.2027 (2:00 PM) to 04.02.2027 (11:55 PM) on pstcl.org. The post-wise qualification, age limit, fee and reservation will be given in the detailed CRA notices. In PSTCL's previous recruitment (CRA 12/2025 and 13/2025, 609 posts), the age limit was 18 to 37 years, the fee was Rs. 1416 (Rs. 885 for SC / PwD), and Punjabi up to matric level was compulsory.`,
       ov: [['Total Posts', '637'], ['Apply Online', R('05.01.2027 – 04.02.2027')], ['Selection', 'Online CBT']],
       banner: ['Punjab State Transmission Corporation Limited (PSTCL)', 'PSTCL Recruitment 2026 (CRA 14, 15 & 16/2026)', '637 Posts: ASSA, JE, LDC, Electrician and Officers', 'Apply Online: 05.01.2027 to 04.02.2027'],
       overview: [['Recruitment Organization', 'Punjab State Transmission Corporation Limited (PSTCL), Patiala'], ['Advt. No.', 'CRA No. 14/2026, 15/2026 and 16/2026 (Public Notice dated 29.12.2026)'], ['Post Name', 'ASSA, Junior Engineer, LDC, Electrician Grade-II, Accounts Officer, Assistant Manager'], ['Total Posts', B('637')], ['Selection', 'Online Computer Based Test (CBT)'], ['Apply Mode', 'Online'], ['Job Location', 'Punjab'], ['Official Website', 'pstcl.org']],
@@ -16,15 +16,15 @@ window.PST = (function () {
       age: '18 to 37 years in PSTCL\'s previous recruitment (CRA 12 & 13/2025, age as on 01.01.2025), with relaxation as per Punjab Government rules; the exact limit and cut-off date will be in the detailed CRA notice',
       tables: [{ head: ['Post Name', 'Vacancy', 'Qualification'], rows: [
         ['Accounts Officer (CRA 14/2026)', '2', D],
-        ['Assistant Manager/HR (CRA 14/2026)', '2', D],
-        ['Assistant Manager/IT (CRA 14/2026)', '8', D],
-        ['Junior Engineer/Electrical (CRA 15/2026)', '100', D],
-        ['Junior Engineer/Civil (CRA 15/2026)', '10', D],
-        ['Junior Engineer/IT (CRA 15/2026)', '5', D],
+        ['Assistant Manager / HR (CRA 14/2026)', '2', D],
+        ['Assistant Manager / IT (CRA 14/2026)', '8', D],
+        ['Junior Engineer / Electrical (CRA 15/2026)', '100', D],
+        ['Junior Engineer / Civil (CRA 15/2026)', '10', D],
+        ['Junior Engineer / IT (CRA 15/2026)', '5', D],
         ['Assistant Sub Station Attendant – ASSA (CRA 16/2026)', '400', 'Previous CRA 13/2025: Diploma in Electrical / Electronics & Communication / Instrumentation and Process Control'],
         ['Electrician Grade-II (CRA 16/2026)', '10', 'Previous CRA 13/2025: Matric + regular ITI in an Electrical trade (60%) or Diploma in Electrical Engineering (50%)'],
-        ['LDC/Accounts (CRA 16/2026)', '40', 'Previous CRA 12/2025: Graduation, with Punjabi in matric'],
-        ['LDC/Typist (CRA 16/2026)', '60', 'Previous CRA 12/2025: Graduation, with Punjabi in matric']
+        ['LDC / Accounts (CRA 16/2026)', '40', 'Previous CRA 12/2025: Graduation, with Punjabi in matric'],
+        ['LDC / Typist (CRA 16/2026)', '60', 'Previous CRA 12/2025: Graduation, with Punjabi in matric']
       ] }],
       vacNote: 'Total posts: CRA 14/2026 – 12, CRA 15/2026 – 115, CRA 16/2026 – 510. Passing Punjabi up to matric level was compulsory in the previous PSTCL recruitment.',
       selTitle: 'PSTCL Recruitment 2026 Selection Process',
