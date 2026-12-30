@@ -15,7 +15,7 @@ window.QSB = (function () {
   const JOIN = L('Join <strong>WhatsApp Channel</strong>', 'Join Now', 'https://whatsapp.com/channel/0029VaxxbrREquiPoXTWM229#qs-join') + L('Join <strong>Telegram Channel</strong>', 'Join Now', 'https://t.me/quick_sarkari#qs-join');
   const LIST = a => `<!-- wp:list -->\n<ul class="wp-block-list">` + a.map(x => `<!-- wp:list-item -->\n<li><a href="${x[0]}">${x[1]}</a></li>\n<!-- /wp:list-item -->`).join('\n') + `</ul>\n<!-- /wp:list -->\n\n`;
   // spec: {lu, k, intro, ov:[[h,v],[h,v],[h,v]], banner:[4 lines], overview:[[k,v]], dates:[[k,v]], fees:[[k,v]]|{head,rows}, feeNote,
-  //  age, tables:[{head,rows}], vacNote, patTitle, pattern:[{head,rows}], patNote, selTitle, sel:[[k,v]]|{head,rows}, stepsTitle, steps:[],
+  //  age, tables:[{title?,head,rows}], vacNote, patTitle, pattern:[{head,rows}], patNote, selTitle, sel:[[k,v]]|{head,rows}, stepsTitle, steps:[],
   //  links:[[label,btn,url]], hiH, hi, otherTitle, other:[[k,v]], related:[[url,text]], faqs:[[q,a]], source, extra:{afterSel:html}}
   function build(s) {
     let c = '';
@@ -33,7 +33,7 @@ window.QSB = (function () {
     if (s.feeNote) c += TXT(s.feeNote);
     c += H3('Age Limit, Vacancy Details, and Qualification');
     c += TXT(`<strong>Age Limit</strong>: ${s.age} (Use <a href="https://quicksarkari.com/age-calculator/" target="_blank" rel="noopener">Age Calculator</a>).`);
-    (s.tables || []).forEach(t => { c += TB(t.head, t.rows); });
+    (s.tables || []).forEach(t => { if (t.title) c += H3(t.title); c += TB(t.head, t.rows); });
     if (s.vacNote) c += TXT(s.vacNote);
     if (s.pattern && s.pattern.length) {
       c += H3(s.patTitle || (s.short || s.k) + ' Exam Pattern');
