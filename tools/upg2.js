@@ -128,7 +128,7 @@
     const { h, warn } = _build2(src, s); (window._h2 = window._h2 || {})[id] = h;
     const Ti = s.title || p.title.raw, plainT = Ti.replace(/&amp;/g, '&');
     let E = QS.lint(h, plainT, { kind: s.kind || 'job', cats: s.cats || p.categories, primary: s.primary || (s.cats || p.categories)[0], rootOk: s.rootOk, offline: s.offline });
-    if (!s.title) E = E.filter(e => !/^Title length/.test(e)); if (/<script/.test(h) && !/<script/.test(src)) E.push('script');
+    if (!s.title) E = E.filter(e => !/^Title length/.test(e)); if (!s.widget && /<script/.test(h) && !/<script/.test(src)) E.push('script');
     if (/\bqs-two\b/.test(h)) E.push('two left');
     if (warn.some(w => /^NO|bad|fix miss/.test(w))) E.push(...warn);
     if (E.length && !s.force || s.dry) return id + ' STOP ' + JSON.stringify(E) + ' W:' + JSON.stringify(warn);
