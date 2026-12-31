@@ -6,6 +6,8 @@
 
 - Tracker task: each run changes ONLY its time (run_once_at), never the prompt (user 31.12: prompt changes show an approval card).
 
+- 31.12 10:30: new posts SMC Clerk-III Result 42646 (search box, 1,14,971 rolls; drafts/smc-clerk-result-search.html), Air Force School Jalahalli 42649, Rajasthan CET 10th news 42643. SMC also has Clerk-III (Audit) and Library Clerk results on suratmunicipal.gov.in/Information/ExamResults — not written (user sent only Clerk-III). Browser tabs now: tab-3 = quicksarkari.com wp-admin (old seed tab hung and was closed), tab-1 = .org, tab-2 = scratch. RBI Grade A 37114 edit-window notice: opportunities.rbi.org.in shows an image-code check — waiting for user to clear it.
+
 ## Open items
 - AIIMS Patna faculty Advt 2026/2 (22.12.2026, apply till 05.02.2027; PDF api.aiimspatna.edu.in/advertisement/Medical%20Faculty%20Recruitment%20Advertisement%20Dated%2022122026.pdf, 11.6 MB) — WAITING for user permission to save to Downloads; no post yet.
 - Chandigarh District Court 34396 — watch chandigarh.dcourts.gov.in/notice-category/recruitments/ for interview / skill test date; add to SAME post.
