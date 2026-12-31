@@ -6,7 +6,7 @@ window.HSP=[['HS01',42865,'drafts/hssc-advt-01-2027.js','hssc-cet-group-c-recrui
 ['HS05',42877,'drafts/hssc-advt-05-2027.js','hssc-advt-05-2027-recruitment','05/2027','1230','Auditor, Accounts, Statistics, Junior Coach','HSSC Advt 05/2027 Recruitment'],
 ['HS06',42880,'drafts/hssc-advt-06-2027.js','hssc-advt-06-2027-recruitment','06/2027','1205','Assistant Lineman, JE Electrical / Civil, Electrician','HSSC Advt 06/2027 Recruitment'],
 ['HS07',42883,'drafts/hssc-advt-07-2027.js','hssc-advt-07-2027-recruitment','07/2027','877','Pharmacist, Lab Technician, OT Assistant, Dispenser','HSSC Advt 07/2027 Recruitment'],
-['HS08',0,'drafts/hssc-advt-08-2027.js','hssc-craft-instructor-recruitment-2027','08/2027','600','Craft Instructor (ITI), Employability Skill Instructor','HSSC Craft Instructor Recruitment 2027 (Advt 08/2027)']];
+['HS08',42886,'drafts/hssc-advt-08-2027.js','hssc-craft-instructor-recruitment-2027','08/2027','600','Craft Instructor (ITI), Employability Skill Instructor','HSSC Craft Instructor Recruitment 2027 (Advt 08/2027)']];
 window.HSLINKSPEC=function(sp,slug){const P=window.HSP,U=s=>'https://quicksarkari.com/'+s+'/',hs=P.map(p=>U(p[3])),N=P.length,tot=P.reduce((a,p)=>a+ +p[5],0);
 sp.links=sp.links.map(l=>l[1]=='Official Website'?[l[0],l[1],'https://hssc.gov.in/advertisement']:l);
 const tbl={title:`HSSC Recruitment 2027: All ${N} Advertisements (01.01.2027)`,head:['Advertisement','Posts','Main Posts'],rows:P.map(p=>[p[3]==slug?`<strong>Advt. ${p[4]} (this post)</strong>`:`<a href="${U(p[3])}">HSSC Advt. ${p[4]}</a>`,p[5],p[6]]).concat([['<strong>Total</strong>',`<strong>${tot}</strong>`,'Apply online 11.01.2027 to 23.01.2027']])};
