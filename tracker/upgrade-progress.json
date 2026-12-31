@@ -4559,7 +4559,8 @@
   "26.12: never type a Related link slug from memory in _patch/QSB - fetch the post link first (two wrong guessed slugs fixed: PNB, UCO).",
   "30.12: for every closed Nov post, open the official recruitment page first: 8 of ~20 had missed notices (extensions, exam dates, revised patterns).",
   "30.12 batch 2: Important Dates rows ending in \"Notice\" (Interview Notice, Extension Notice) are rejected by lint - use only real events. Set U/O URL helpers as window.* globals. Posts without qs layout: give banner, overview, age, tables, links and drop:[/^$/] to remove the old intro paragraphs. dtu.ac.in shows a Cloudflare check - use PDFs/web search. RRC NWR revised notification unit tables add up to more than 2008, so unit totals were not printed.",
-  "31.12: total posts now 4493 (90 REST pages of 50) - count with _cnt(1,90) and dedupe by id; _cnt skips failed pages. HPRCA result page: default list shows only 'waiting'; change the category select to final/cutoff/marks, hook URL.createObjectURL and read the PDF with pdf.js (blob worker) - relay gets HTTP 260. SECL jobs page: read $('table').DataTable().rows() for old notices. HTML score pages upload via /wp/v2/media with text/html in the .org tab."
+  "31.12: total posts now 4493 (90 REST pages of 50) - count with _cnt(1,90) and dedupe by id; _cnt skips failed pages. HPRCA result page: default list shows only 'waiting'; change the category select to final/cutoff/marks, hook URL.createObjectURL and read the PDF with pdf.js (blob worker) - relay gets HTTP 260. SECL jobs page: read $('table').DataTable().rows() for old notices. HTML score pages upload via /wp/v2/media with text/html in the .org tab.",
+  "31.12 batch 8: old short-layout posts (no Overview section) need spec keys fresh:true + overview:[[k,v]] (upg2.js builds from the spec only). District court old notices: <site>/past-notices/recruitments/ in the browser. RRC Secunderabad (SCR): https://203.153.33.92/Act_Apprenitce.htm, relay works with http://. AIIMS: https://aiimsexams.ac.in/result/<advt id> gives signed PDF links, relay works. NTPC careers: pdf_viewer page -> serve_pdf.php?token= link, relay works. Always check facts typed in specs against post text / PDF before running (SSB heights differ post-wise)."
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt",
@@ -4807,7 +4808,7 @@
   },
   {
    "id": 14423,
-   "why": "UPSSSC Forest Guard 12-Exam/2026: upsssc.gov.in gives 503 (browser and relay) on 30 and 31.12.2026, news sites conflict on the mains result. Notification facts are in 'paused'. Retry when the site opens."
+   "why": "UPSSSC Forest Guard: upsssc.gov.in opened in the built-in browser on 31.12.2026 (click through from the home page; direct inner URLs give No Access). Do it first in batch 9. Facts are in paused note."
   }
  ],
  "followup_rootOk": [
@@ -5394,6 +5395,102 @@
   {
    "what": "PSPCL fresh ALM notice (12996, 18760)",
    "added": "2026-12-31"
+  },
+  {
+   "what": "MP Police Band result (12787)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "MPESB Nursing Officer result (12654)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "DJB JE final (12581)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "JKSSB 03/2026 exam date (12573, 12569)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "NHM Haryana next interview (12726)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "ICAI EO result (12488)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "Chandigarh Clerk exam date (12476)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "Patna HC TA exam date (12441)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "MP FSL shortlist (12310)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "Andaman Forest physical test (12284)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "AP High Court skill test and other results (12006)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "RITES Asst HR exam (11924)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "BPSC APO mains date (11835)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "Shivaji College other posts exam (11665)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "SSF Tradesman PET (11645)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "SSB PET result / written exam date (11635, 11627, 11617, 11608, 11579)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "UPSSSC Special Teacher result (11438)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "PSSSB Senior Assistant exam date (11229)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "KMC exam date (10990)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "NFSU test dates (10716)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "DSSSB 02/2026 other post codes (10817)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "NTPC EET fifth list (9984)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "Jhajjar Court Steno test (9930)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "Fatehabad Court Peon result (9935)",
+   "added": "2026-12-31"
   }
  ],
  "remaining_25dec": {
@@ -5645,7 +5742,7 @@
   "17620": "RBI Assistant mains result: RBI opportunities page shows CAPTCHA; check for LPT/final result with RBI group",
   "20229": "NEET PG result: natboard.edu.in Cloudflare check 26.12; retry later"
  },
- "paused": "Batch 7 closed 31.12.2026 07:40 IST (50 posts). Remaining about 808. Next Latest Jobs: 12827, 12787, 12773, 12726, 12714, 12654, 12581, 12573, 12569, 12527, 12504, 12488, 12476, 12441, 12354, 12333, 12310, 12284, 12240, 12162, 12140, 12098, 12006, 11924, 11910 ... 14423 facts: FG 318 (UR128 SC65 ST10 OBC84 EWS31), Wildlife Guard 10, FG special 329, Wildlife special 51 = 708; Level 2; 18-40 as on 01.07.2026; fee Rs.25; exam 27.09.2026, key 29.09.2026 per news. Specs of batch 7: tools/specs/g3b,g4,g5,g6,g6c.js.",
+ "paused": "Batch 8 closed 31.12.2026 (54 posts). Next: 14423 (UPSSSC Forest Guard), then Latest Jobs 9832 (NIMHANS B,C), 9796 (UPSC CSE 2026), 9724, 9714, 9704, 9528 ... Specs of batch 8: tools/specs/b8a..b8g.js. 14423 facts: FG 318 (UR128 SC65 ST10 OBC84 EWS31), Wildlife Guard 10, FG special 329, Wildlife special 51 = 708; Level 2; 18-40 as on 01.07.2026; fee Rs.25; exam 27.09.2026, key 29.09.2026 per news.",
  "scan_30dec": {
   "when": "2026-12-30 05:45 IST",
   "criterion": "published, not Mock Test (22); full QS Format = content has qs-h AND Hindi (हिंदी) section AND FAQs",
