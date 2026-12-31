@@ -20,3 +20,20 @@ window._clr=async()=>{const r=[];for(const i of _S)r.push(await _del(i));_S=[];r
 
 // .org tab: upload branded repo PDFs 2026/12/<name>_QuickSarkari.pdf → window._upO([names])
 window._upO=async a=>{const o=[];for(const n of a)o.push(await _get('https://raw.githubusercontent.com/kumardev224/quicksarkari-files/main/2026/12/'+n+'_QuickSarkari.pdf',n+'_QuickSarkari.pdf'));return o.join('\n')};
+
+// extras (31.12.2026)
+window.G=RAW+'tools/';window._Q=n=>O+n+'_QuickSarkari.pdf';
+window._ws=async(sha,n)=>{const r=await fetch('https://raw.githubusercontent.com/kumardev224/quicksarkari-files/'+sha+'/tools/widgets/'+n+'.html');if(!r.ok)throw n;return r.text()};
+// _fim(postId, imgName[, sha]): upload img/<name>.webp from the repo to the media library, set it as featured image, keep the modified date
+window._fim=async(id,n,sha)=>{const H={'X-WP-Nonce':_n},u='https://raw.githubusercontent.com/kumardev224/quicksarkari-files/'+(sha||'main')+'/img/'+n+'.webp';
+ const p=await fetch('/wp-json/wp/v2/posts/'+id+'?context=edit&_fields=modified,title',{headers:H}).then(r=>r.json());
+ let m=(await fetch('/wp-json/wp/v2/media?slug='+n,{headers:H}).then(r=>r.json()))[0];
+ if(!m){const b=await fetch(u);if(!b.ok)return id+' IMG '+b.status;m=await fetch('/wp-json/wp/v2/media',{method:'POST',headers:{...H,'Content-Type':'image/webp','Content-Disposition':'attachment; filename="'+n+'.webp"'},body:await b.blob()}).then(r=>r.json());
+  await fetch('/wp-json/wp/v2/media/'+m.id,{method:'POST',headers:{...H,'Content-Type':'application/json'},body:JSON.stringify({alt_text:p.title.raw,title:p.title.raw})})}
+ if(!m.id)return id+' IMG fail '+JSON.stringify(m).slice(0,150);
+ await fetch('/wp-json/wp/v2/posts/'+id,{method:'POST',headers:{...H,'Content-Type':'application/json'},body:JSON.stringify({featured_media:m.id})});
+ await QS.setmod(id,p.modified.replace('T',' '));
+ const a=await fetch('/wp-json/wp/v2/posts/'+id+'?_fields=modified,featured_media,categories,link&x='+Date.now(),{headers:H}).then(r=>r.json());
+ return id+' '+(a.modified===p.modified)+' '+a.modified+' fi'+a.featured_media+' c'+a.categories+' '+a.link};
+// _cnt(from,to): scan pages of 50 posts for old-format posts into _rem
+window._cnt=async(a,b)=>{const q=[];for(let i=a;i<=b;i++)q.push(i);await Promise.all([1,2,3,4].map(async()=>{while(q.length){const g=q.shift();const r=await fetch('/wp-json/wp/v2/posts?per_page=50&page='+g+'&context=edit&_fields=id,content,categories',{headers:{'X-WP-Nonce':_n}}).then(r=>r.json()).catch(e=>0);if(!Array.isArray(r))continue;for(const p of r){_rem.n++;if(p.categories.includes(22))continue;const c=p.content.raw;if(!(/qs-h/.test(c)&&/हिंदी/.test(c)&&/FAQ/.test(c)))_rem.ids.push([p.id,p.categories])}}}))};
