@@ -34,3 +34,4 @@
 - UKSSSC ITI Instructor Advt 89/2026 (post 42845, /uksssc-iti-instructor-recruitment-2027/): apply link opens 12.01.2027 on sssc.uk.gov.in — add Apply Online row then (correction 15–17.02.2027, exam from 30.05.2027).
 - PPSC Assistant Professor 1091 (post 42851, /ppsc-assistant-professor-recruitment-2027/): notification from user 31.12.2026, not yet on ppsc.gov.in; add Apply Online row + start date when link goes live (last date 31.01.2027, hard copy 26.02.2027). Big recruitment: write Selection Process & Syllabus post later.
 - ISRO SDSC SHAR Advt 01/2025 (post 42670): Scientist SC Chemical Engg (post code 06) final panel still awaited.
+- PPSC College Librarian 67 (post 42856, /ppsc-librarian-recruitment-2027/, Advt 202638): add Apply Online row + start date when link is live on ppsc.gov.in (last date 31.01.2027).
