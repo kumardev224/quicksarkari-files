@@ -81,7 +81,7 @@
     c += H(3, 'Age Limit, Vacancy Details, and Qualification');
     const AC = ' (Use <a href="https://quicksarkari.com/age-calculator/" target="_blank" rel="noopener">Age Calculator</a>).';
     const ageB = (by.age || []).flatMap((x, i) => x.b.map((b, j) => ({ b, h: j === 0 && i > 0 ? x.h : '' })));
-    if (s.age) { c += TXT('<strong>Age Limit</strong>: ' + s.age + AC); if (Array.isArray(s.ageAdd) && s.ageAdd.length) c += KV(s.ageAdd, ['Category', 'Age Relaxation']); }
+    if (s.age) { c += TXT('<strong>Age Limit</strong>: ' + s.age + AC); if (Array.isArray(s.ageAdd) && s.ageAdd.length) c += KV(s.ageAdd, ['Category', 'Age Limit or Relaxation']); }
     ageB.forEach(({ b, h }) => {
       const isAge = b.cls === 'qs-txt' && /^\s*age limit/i.test(plain(b.inner)); if (isAge && s.age) return; if (b.cls === 'qs-tbl' && s.tables) return; if (s.noAgeTxt && b.cls === 'qs-txt' && !isAge) return;
       let r = b.raw; if (isAge && typeof s.ageAdd === 'string') r = r.replace(/<\/td><\/tr><\/tbody>/, ' ' + s.ageAdd + '</td></tr></tbody>');
