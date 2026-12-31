@@ -115,7 +115,7 @@ lu:['09.05.2026','The last date to apply is over. GIMS has not given the CBT dat
 title:'GIMS Lab Technician Recruitment 2026 for 50 Lab and OT Technician Posts: CBT Pattern, Fees',
 seo:['GIMS Lab Technician Recruitment 2026: 50 Posts, CBT Pattern','GIMS Lab Technician Recruitment 2026 has 25 Laboratory Technician and 25 OT Technician posts. Check category-wise vacancy, age limit, fees and CBT pattern.','GIMS Lab Technician Recruitment 2026'],
 intro:'Government Institute of Medical Sciences (GIMS), Greater Noida invited online applications for 50 regular paramedical posts. There are 25 posts of Laboratory Technician and 25 of OT Technician under Advt. No. GIMS/2026/Manpower/NT-01/06. The form was open from 10.04.2026 to 09.05.2026. Selection is by a Computer Based Test.',
-ov:[['Total Post','Pay Scale','Last Date'],['50','Rs. 5200 to 20200, GP 2800','09.05.2026']],
+ov:[['Total Post','Pay Scale','Last Date'],['50','Rs. 29200 (Grade Pay 2800)','09.05.2026']],
 ovRows:{'Post Name':'Laboratory Technician, OT Technician'},ovAdd:[['Total Posts','50']],
 dates:[['Notification Date','10.04.2026'],['Apply Start Date','10.04.2026'],['Last Date to Apply Online','09.05.2026'],['CBT Exam Date','Notify Soon']],
 fees:[['UR, OBC, EWS','Rs. 1298/- (with GST)'],['SC, ST','Rs. 944/- (with GST)'],['PwBD (UP domicile)','Rs. 0/-']],age:'21 to 40 years as on 01.07.2026',ageAdd:[['SC, ST, OBC (UP)','5 years relaxation'],['PwBD','15 years relaxation'],['Ex-Servicemen','3 years after deducting service']],
