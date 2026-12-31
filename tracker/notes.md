@@ -30,3 +30,4 @@
 - AP District Court 42693 (/ap-district-court-recruitment-2027/): apply link goes live 18.01.2027 (aphc.gov.in) – update Apply Online row, alert 'Apply Link Here'; contract staff window 15–26.02.2027; exam schedule awaited.
 - UKPSC SEC Review Officer 42813: pscuk.net.in apply link not live yet (31.12) — add direct link when active, then alert 'Apply Link Here'.
 - MP TET 2027 (in-service) 42818: HIDDEN (draft) on user request 31.12 until official MPBSE notice/apply link is out (chayan.mponline.gov.in PMSTET "Teacher Eligibility Test - 2027"). When official: rebuild from notice (fee, eligibility, pattern, PDF, direct apply link), republish on same slug mp-tet-2027, set publish date to that time, send alert.
+- UKSSSC Library Clerk 42842 (Advt 88/2026): apply opens 08.01.2027 on sssc.uk.gov.in — add direct apply link then, alert 'Apply Link Here'.
