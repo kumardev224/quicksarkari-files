@@ -31,3 +31,4 @@
 - UKPSC SEC Review Officer 42813: pscuk.net.in apply link not live yet (31.12) — add direct link when active, then alert 'Apply Link Here'.
 - MP TET 2027 (in-service) 42818: HIDDEN (draft) on user request 31.12 until official MPBSE notice/apply link is out (chayan.mponline.gov.in PMSTET "Teacher Eligibility Test - 2027"). When official: rebuild from notice (fee, eligibility, pattern, PDF, direct apply link), republish on same slug mp-tet-2027, set publish date to that time, send alert.
 - UKSSSC Library Clerk 42842 (Advt 88/2026): apply opens 08.01.2027 on sssc.uk.gov.in — add direct apply link then, alert 'Apply Link Here'.
+- UKSSSC ITI Instructor Advt 89/2026 (post 42845, /uksssc-iti-instructor-recruitment-2027/): apply link opens 12.01.2027 on sssc.uk.gov.in — add Apply Online row then (correction 15–17.02.2027, exam from 30.05.2027).
