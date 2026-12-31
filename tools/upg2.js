@@ -115,7 +115,7 @@
     c += H(2, sh + ': FAQs') + T('qs-txt', '<tbody>' + s.faqs.map((q, i) => `<tr><td class="has-text-align-left" data-align="left"><strong>Q${i + 1}. ${q[0]}</strong><br>Ans. ${q[1]}</td></tr>`).join('') + '</tbody>');
     const d = new Date(Date.now() + 19800000);
     c += TXT(`<strong>Source:</strong> ${s.source} <strong>Last checked:</strong> ${z(d.getUTCDate())}.${z(d.getUTCMonth() + 1)}.${d.getUTCFullYear()}.`);
-    c = slash(c); (s.fix || []).forEach(f => { if (!(f[0] instanceof RegExp) && !c.includes(f[0])) warn.push('fix miss: ' + f[0].slice(0, 40)); c = f[0] instanceof RegExp ? c.replace(f[0], f[1]) : c.split(f[0]).join(f[1]); });
+    c = slash(c); c = c.replace(/<!-- wp:table[^>]*-->\s*<figure[^>]*>(?:(?!<\/figure>)[\s\S])*?<td[^>]*>\s*<strong>Also (?:Read|Check)(?:(?!<\/td>)[\s\S])*<\/td><\/tr><\/tbody><\/table><\/figure>\s*<!-- \/wp:table -->/g, '').replace(/(?:<br>)?\s*<strong>Also (?:Read|Check)[\s\S]*?<\/a>\s*<\/strong>/g, ''); (s.fix || []).forEach(f => { if (!(f[0] instanceof RegExp) && !c.includes(f[0])) warn.push('fix miss: ' + f[0].slice(0, 40)); c = f[0] instanceof RegExp ? c.replace(f[0], f[1]) : c.split(f[0]).join(f[1]); });
     if (xt.length) warn.push('extras kept: ' + xt.map(x => x.h || '(none)').join(', '));
     return { h: c.trim(), warn };
   };
