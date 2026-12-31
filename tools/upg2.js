@@ -125,7 +125,7 @@
     const p = await J('/wp-json/wp/v2/posts/' + id + '?context=edit&_fields=id,title,content,modified,categories,link');
     if (/हिंदी/.test(p.content.raw) && /FAQs/.test(p.content.raw) && !s.redo) return id + ' SKIP already full';
     const src = s.redo ? (window._bak[id]) : p.content.raw; (window._bak = window._bak || {})[id] = src;
-    const { h, warn } = _build2(src, s); (window._h2 = window._h2 || {})[id] = h;
+    const { h, warn } = _build2(s.fresh ? '' : src, s); (window._h2 = window._h2 || {})[id] = h;
     const Ti = s.title || p.title.raw, plainT = Ti.replace(/&amp;/g, '&');
     let E = QS.lint(h, plainT, { kind: s.kind || 'job', cats: s.cats || p.categories, primary: s.primary || (s.cats || p.categories)[0], rootOk: s.rootOk, offline: s.offline });
     if (!s.title) E = E.filter(e => !/^Title length/.test(e)); if (!s.widget && /<script/.test(h) && !/<script/.test(src)) E.push('script');
