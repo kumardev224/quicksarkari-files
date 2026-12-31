@@ -10,6 +10,6 @@ window.HSP=[['HS01',42865,'drafts/hssc-advt-01-2027.js','hssc-cet-group-c-recrui
 ['HS09',0,'drafts/haryana-police-si-advt-09-2027.js','haryana-police-si-recruitment-2027','09/2027','374','Sub-Inspector (Male), Haryana Police','Haryana Police SI Recruitment 2027 (Advt 09/2027)']];
 window.HSLINKSPEC=function(sp,slug){const P=window.HSP,U=s=>'https://quicksarkari.com/'+s+'/',hs=P.map(p=>U(p[3])),N=P.length,tot=P.reduce((a,p)=>a+ +p[5],0);
 sp.links=sp.links.map(l=>l[1]=='Official Website'?[l[0],l[1],'https://hssc.gov.in/advertisement']:l);
-const tbl={title:`HSSC Recruitment 2027: All ${N} Advertisements (01.01.2027)`,head:['Advertisement','Posts','Main Posts'],rows:P.map(p=>[p[3]==slug?`<strong>Advt. ${p[4]} (this post)</strong>`:`<a href="${U(p[3])}">HSSC Advt. ${p[4]}</a>`,p[5],p[6]]).concat([['<strong>Total</strong>',`<strong>${tot}</strong>`,'Apply online 11.01.2027 to 23.01.2027']])};
+const tbl={title:`HSSC Recruitment 2027: All ${N} Advertisements (01.01.2027)`,head:['Advertisement','Posts','Main Posts'],rows:P.map(p=>[p[3]==slug?`<strong>Advt. ${p[4]} (this post)</strong>`:`<a href="${U(p[3])}">HSSC Advt. ${p[4]}</a>`,p[5],p[6]]).concat([['<strong>Total</strong>',`<strong>${tot}</strong>`,'Apply online from 11.01.2027 (last date 23.01.2027; Police SI 25.01.2027)']])};
 sp.tables=sp.tables.filter(t=>!/All \d+ Advertisements/.test(t.title)).concat([tbl]);
 sp.related=sp.related.filter(r=>!hs.includes(r[0])).slice(0,2).concat(P.filter(p=>p[3]!=slug).map(p=>[U(p[3]),p[7]+' – '+p[5]+' Posts']));return sp};
