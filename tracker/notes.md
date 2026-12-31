@@ -4,13 +4,15 @@
 - New posts: APS Chandimandir 42585, SJHIFM DFA 42596 (other SJHIFM advts SPO/Team Lead 30.12 and SRA/RA 29.12 — asked user, awaiting), UHS Karnal deputation 42609, RITES Asst Manager HR 42612 (user: ONLY that post from the RITES ad), CM SHRI admission 42615; button labels fixed.
 - NaBFID 42560: apply links live, rows relabelled, "Online Form Started (50 Posts)" alert sent 31.12 07:25 — DONE.
 
+- Tracker task: each run changes ONLY its time (run_once_at), never the prompt (user 31.12: prompt changes show an approval card).
+
 ## Open items
 - AIIMS Patna faculty Advt 2026/2 (22.12.2026, apply till 05.02.2027; PDF api.aiimspatna.edu.in/advertisement/Medical%20Faculty%20Recruitment%20Advertisement%20Dated%2022122026.pdf, 11.6 MB) — WAITING for user permission to save to Downloads; no post yet.
 - Chandigarh District Court 34396 — watch chandigarh.dcourts.gov.in/notice-category/recruitments/ for interview / skill test date; add to SAME post.
 - JEE Main 2027 S1 city slip 42452 — admit card expected 13.01.2027, add to SAME post.
 - MPPSC Assistant Registrar Advt 21/2026 — USER SAID LEAVE IT. UKPSC Lecturer 8721 30.12 lists — USER SAID LEAVE IT.
 - Haryana Police 12758: full QS Format rebuild + PMT search tool update for remaining PMT 02–07.01.2027.
-- UP Anganwadi 42431: on 31.12 REMOVE Unnao + Muzaffarnagar rows/links (last date 30.12); after 31.12 remove Ambedkar Nagar + Barabanki; Shamli till 05.01.2027; check upanganwadibharti.in for new district notices.
+- UP Anganwadi 42431: Unnao + Muzaffarnagar removed 31.12 07:30 (now 769 posts, 3 districts; draft drafts/up-anganwadi-bharti.js). On 01.01.2027 remove Ambedkar Nagar + Barabanki; Shamli till 05.01.2027; check upanganwadibharti.in for new district notices.
 - WB Police 42434 / 42437: vacancy counts awaited.
 - Daily Telegram summary 31.12 at 20:50 (own scheduled task).
 - Still check: IIT Bombay 41990 posting eligibility (ep.iitb.ac.in); NALCO 41835 apply link (cert error — waiting on user); NLC JET 40304 apply link; JIPMER 41973 detailed advt; Mahendragarh Yoga 41981 form; PSTCL 41986 detailed CRA; UPSC Geo-Scientist 24233 e-admit card; ISRO LPSC 23086 time/venue + admit card; KEA FDA/SDA admit cards (exams 9, 10, 16, 17 Jan 2027); MP Anganwadi 42143 Chayan apply link on 31.12; HPRCA Asst Lecturer 42305 apply link 06.01.2027; DSSSB 42396 / 42400 apply link 07.01.2027; MPPSC 42416 apply link 08.01.2027; OSSSC 42423 apply link 22.01.2027, OSSSC 42428 18.01.2027, OSSC JEA 42459 18.01.2027; APS Chandimandir 42585 application form PDF on apschandimandir.in/job-tender; MPPGCL 41947 apply link 11.01.
