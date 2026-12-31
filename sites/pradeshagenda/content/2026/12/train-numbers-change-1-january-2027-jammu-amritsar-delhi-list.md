@@ -1,11 +1,13 @@
 title: 1 जनवरी से बदलेंगे कई ट्रेनों के नंबर: जम्मू-कानपुर, अमृतसर-विशाखापट्टनम, दिल्ली-आजमगढ़ शामिल
 seo_title: 1 जनवरी 2027 से बदले ट्रेन नंबर: पुराने और नए नंबर की सूची
-summary: उत्तर मध्य रेलवे की नई समय-सारणी के साथ दिल्ली, जम्मू, अमृतसर और मुंबई की कई ट्रेनों के नंबर बदल रहे हैं। ज़्यादातर नंबर 1 जनवरी से और कुछ जनवरी की अलग-अलग तारीखों से बदलेंगे।
+summary: उत्तर मध्य रेलवे की नई समय-सारणी में 34 ट्रेनों के नंबर बदलेंगे, 12 ट्रेनें तेज़ होंगी और 21 को प्रायोगिक ठहराव मिलेगा। ज़्यादातर बदलाव 1 जनवरी से और कुछ जनवरी की अलग-अलग तारीखों से लागू होंगे।
 cat: desh
 district: 
-sources: IBC24|https://www.ibc24.in/country/train-number-change-list-new-year-1st-january-2027-the-numbers-of-several-major-trains-in-the-country-will-change-3874166.html;;Navbharat Live|https://navbharatlive.com/india/indian-railways-train-number-change-2027-old-new-train-number-list-date-kns18;;City 24x7 News|https://city24x7.news/2026/12/30/railways-revises-train-schedule-31-new-trains-to-be-launched-timings-for-46-others-to-be-altered/;;Mediasaheb|https://mediasaheb.com/a-major-new-year-gift-from-the-railways-31-new-trains-to-be-introduced-and-the-timings-of-46-others-to-be-changed/
+sources: IBC24|https://www.ibc24.in/country/train-number-change-list-new-year-1st-january-2027-the-numbers-of-several-major-trains-in-the-country-will-change-3874166.html;;Navbharat Live|https://navbharatlive.com/india/indian-railways-train-number-change-2027-old-new-train-number-list-date-kns18;;City 24x7 News|https://city24x7.news/2026/12/30/railways-revises-train-schedule-31-new-trains-to-be-launched-timings-for-46-others-to-be-altered/;;Mediasaheb|https://mediasaheb.com/a-major-new-year-gift-from-the-railways-31-new-trains-to-be-introduced-and-the-timings-of-46-others-to-be-changed/;;Business Today|https://www.businesstoday.in/india/story/railways-timetable-from-from-january-1-2027-100-trains-to-be-added-lower-journey-times-for-12-trains-details-here-576342-2026-12-30
 tags: रेलवे, ट्रेन नंबर, नई समय सारणी, उत्तर मध्य रेलवे, जम्मू तवी
 date: 2026-12-30 20:35
+updated: 2026-12-31 12:34
+correction: पहले छपी तालिका में कानपुर सेंट्रल-जम्मू तवी ट्रेन के पुराने और नए नंबर उलटे छप गए थे। पुराने नंबर 12469 और 12470 हैं, नए नंबर 14669 और 14670 होंगे।
 image: train-numbers-change-1-january-2027-jammu-amritsar-delhi-list.webp
 photo: train-numbers-change-1-january-2027-jammu-amritsar-delhi-list-photo.webp
 credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
@@ -24,8 +26,8 @@ image_alt: भारतीय रेलवे स्टेशन पर खड�
 |---|---|---|---|
 | आजमगढ़-दिल्ली | 12225 | 14025 | 1 जनवरी |
 | दिल्ली-आजमगढ़ | 12226 | 14026 | 1 जनवरी |
-| कानपुर सेंट्रल-जम्मू तवी | 14669 | 12469 | 1 जनवरी |
-| जम्मू तवी-कानपुर सेंट्रल | 14670 | 12470 | 5 जनवरी |
+| कानपुर सेंट्रल-जम्मू तवी | 12469 | 14669 | 1 जनवरी |
+| जम्मू तवी-कानपुर सेंट्रल | 12470 | 14670 | 5 जनवरी |
 | विशाखापट्टनम-अमृतसर | 20807 | 18513 | 1 जनवरी |
 | अमृतसर-विशाखापट्टनम | 20808 | 18514 | 1 जनवरी |
 | इस्लामपुर-नई दिल्ली (मगध एक्सप्रेस) | 20801 | 18633 | 1 जनवरी |
@@ -53,6 +55,14 @@ image_alt: भारतीय रेलवे स्टेशन पर खड�
 उत्तर मध्य रेलवे ने बताया है कि नई समय-सारणी में 31 जोड़ी नई ट्रेनें जोड़ी गई हैं। कानपुर से आई खबरों के मुताबिक 46 ट्रेनों का समय भी बदलेगा। किस ट्रेन का समय कितना बदला है, इसका पूरा ब्योरा इन खबरों में नहीं है।
 
 कानपुर के गोविंदपुरी स्टेशन से अलीगढ़ के बीच मेमू ट्रेन चलाने की भी तैयारी है। प्रयागराज-उधना अमृत भारत एक्सप्रेस को फतेहपुर, गोविंदपुरी, इटावा और टूंडला में ठहराव मिलेगा।
+
+## 12 ट्रेनें तेज़, 21 को नए ठहराव
+
+बिज़नेस टुडे के मुताबिक उत्तर मध्य रेलवे में कुल 34 ट्रेनों के नंबर बदल रहे हैं और 12 ट्रेनें पहले से कम समय लेंगी। 21 ट्रेनों को प्रायोगिक ठहराव दिया गया है और 35 ट्रेनें कुछ स्टेशनों पर ज़्यादा देर रुकेंगी।
+
+सबसे ज़्यादा बचत सूबेदारगंज-लोकमान्य तिलक टर्मिनस अमृत भारत एक्सप्रेस में है, जो 230 मिनट कम लेगी। उधना-प्रयागराज में 90 मिनट और दरभंगा-खातीपुरा एक्सप्रेस में 38 मिनट बचेंगे।
+
+दिल्ली आने-जाने वालों के लिए समय-सारणी में वाराणसी-नई दिल्ली वंदे भारत स्लीपर, आनंद विहार टर्मिनल-मऊ एक्सप्रेस और छपरा-आनंद विहार टर्मिनल सुपरफास्ट भी जोड़ी गई हैं।
 
 ## सफर से पहले क्या करें
 
