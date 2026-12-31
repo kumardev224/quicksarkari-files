@@ -4342,7 +4342,8 @@
   "26.12: always open the official recruitment page for a newer stage BEFORE rebuilding (PNB LBO had LLPT/interview schedule + call letters not in post).",
   "26.12: never type a Related link slug from memory in _patch/QSB - fetch the post link first (two wrong guessed slugs fixed: PNB, UCO).",
   "30.12: for every closed Nov post, open the official recruitment page first: 8 of ~20 had missed notices (extensions, exam dates, revised patterns).",
-  "30.12 batch 2: Important Dates rows ending in \"Notice\" (Interview Notice, Extension Notice) are rejected by lint - use only real events. Set U/O URL helpers as window.* globals. Posts without qs layout: give banner, overview, age, tables, links and drop:[/^$/] to remove the old intro paragraphs. dtu.ac.in shows a Cloudflare check - use PDFs/web search. RRC NWR revised notification unit tables add up to more than 2008, so unit totals were not printed."
+  "30.12 batch 2: Important Dates rows ending in \"Notice\" (Interview Notice, Extension Notice) are rejected by lint - use only real events. Set U/O URL helpers as window.* globals. Posts without qs layout: give banner, overview, age, tables, links and drop:[/^$/] to remove the old intro paragraphs. dtu.ac.in shows a Cloudflare check - use PDFs/web search. RRC NWR revised notification unit tables add up to more than 2008, so unit totals were not printed.",
+  "31.12: total posts now 4493 (90 REST pages of 50) - count with _cnt(1,90) and dedupe by id; _cnt skips failed pages. HPRCA result page: default list shows only 'waiting'; change the category select to final/cutoff/marks, hook URL.createObjectURL and read the PDF with pdf.js (blob worker) - relay gets HTTP 260. SECL jobs page: read $('table').DataTable().rows() for old notices. HTML score pages upload via /wp/v2/media with text/html in the .org tab."
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt",
@@ -4587,6 +4588,10 @@
   {
    "id": 23369,
    "why": "Federal Bank Sales Officer: private bank, vacancy number not given, closed 31.08.2026 - cannot be filled properly."
+  },
+  {
+   "id": 14423,
+   "why": "UPSSSC Forest Guard 12-Exam/2026: upsssc.gov.in gives 503 (browser and relay) on 30 and 31.12.2026, news sites conflict on the mains result. Notification facts are in 'paused'. Retry when the site opens."
   }
  ],
  "followup_rootOk": [
@@ -5053,6 +5058,126 @@
   {
    "what": "NTPC AO Environment written test (15890)",
    "added": "2026-12-30"
+  },
+  {
+   "what": "CSIR CCMB Technician trade test (14964)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "CSIR NEIST MTS written exam (14793)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "NHIDCL DM final merit list (15421)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "IISER Mohali Group B/C exam (15364)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "MPESB Hospital Assistant result (15168)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "SECR Raipur next list (15551)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "HP TET Nov 2026 result (15180)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "BPSSC Havildar Instructor PET/final (14968)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "Army CSBO (14771) and IAF Civilian 01/2026 (14736) written tests",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "WBPSC Misc prelims result; OBC edit window 16.12.2026 (14633)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "A&N Police written exam (14583)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "SLBSRSV exam 03.01.2027, result (14376)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "BOB Sports field trials (14244)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "Haryana Pharmacy Officer vacancy advt (14258)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "SAI Assistant Coach CAT admit card (13612)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "NTPC AE 05/26 shortlist (13975)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "HPRCA Pharmacist exam (13859)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "ITBP AC Engineer PET (13850)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "MCL CBT (13820)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "A&N ANM CBT (13633)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "PSPCL JE final selection (13398)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "Army RVC joining letters (13173)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "BTSC Instructor and Lab Assistant exam date/syllabus (13473, 13465, 12852)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "TA Officer CBT result (13369)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "GIMS Lab Tech CBT (13186)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "SECL final merit list for Mining Sirdar, Dy Surveyor, Assistant Foreman (13078, 40091)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "MPPCB AE result (13018)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "Dyal Singh College exam date (12920)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "NPCIL ET 2027 (advt out, not on site yet)",
+   "added": "2026-12-31"
+  },
+  {
+   "what": "PSPCL fresh ALM notice (12996, 18760)",
+   "added": "2026-12-31"
   }
  ],
  "remaining_25dec": {
@@ -5304,7 +5429,7 @@
   "17620": "RBI Assistant mains result: RBI opportunities page shows CAPTCHA; check for LPT/final result with RBI group",
   "20229": "NEET PG result: natboard.edu.in Cloudflare check 26.12; retry later"
  },
- "paused": "Batch 7 (30.12.2026): 15 saved (16069,16086,15880,15890,15968,15721,15792,15620,15511,15551,15421,15405,15364,15180,15168). PC went offline while saving 14964, 14793, 14968: call did NOT run, check then save.\nRELAY: user said yes (22:45, 30.12) - quicksarkari.org may temporarily download PUBLIC PDFs from OFFICIAL recruitment sites that do not open from the workspace; never job sites like freejobalert; delete copies (_clr) at end of each batch. Currently staged: drmr, drdv, nh1, nh2 (+ delete at close).\n14964 CSIR CCMB -> Admit Card, image csir-ccmb-driver-skill-test-admit-card-2027, widget csir-ccmb-2026-shortlist-search: Driver skill test 11-12.01.2027, admit card from 30.12.2026 4 PM https://recruitment-staff.ccmb.res.in/Advt_03_2026_Gr2/ , reporting 8:30, no entry after 9:15; shortlist 26.11.2026; last date extended 05.06.2026, hard copy 15.06.2026; PDFs uploaded 2026/12: CSIR_CCMB_Driver_Skill_Test_Schedule_January_2027, _Technician_Trade_Test_Shortlist_November_2026, _Driver_Skill_Test_Shortlist_November_2026, _Date_Extension_Notice_May_2026.\n14793 CSIR NEIST -> Result, image csir-neist-mts-driver-result-2026, widget csir-neist-mts-2026-search: Driver final 09.12.2026 selected 20260133, waitlisted 20260121; skill test 06.12, written 07.12 (35% pass); MTS exam list 25.09.2026, exam date not out; last date extended 11.06.2026; PDFs: CSIR_NEIST_Driver_Final_Result_December_2026, CSIR_NEIST_MTS_Written_Exam_List_September_2026, CSIR_NEIST_MTS_Driver_Date_Extension_Notice_June_2026.\n14968 BPSSC Havildar Instructor stays Latest Jobs with linksTop to 22752 result: exam 29.07.2026, result 12.08.2026, 610 for PET; age 18-37 as on 01.08.2025 (UR female 40, BC/EBC 40, SC/ST 42), 12th pass, fee 100. Post 22752 wrongly says 'Any Graduate' and age as on 01.01.2026 - fix when it comes in the queue.\nNext after these: 14771, 14736, 14633, 14583, 14423, 14376, 14258, 14244, 13975, 13872, 13859, 13850, 13820, 13633 ...",
+ "paused": "Batch 7 closed 31.12.2026 07:40 IST (50 posts). Remaining about 808. Next Latest Jobs: 12827, 12787, 12773, 12726, 12714, 12654, 12581, 12573, 12569, 12527, 12504, 12488, 12476, 12441, 12354, 12333, 12310, 12284, 12240, 12162, 12140, 12098, 12006, 11924, 11910 ... 14423 facts: FG 318 (UR128 SC65 ST10 OBC84 EWS31), Wildlife Guard 10, FG special 329, Wildlife special 51 = 708; Level 2; 18-40 as on 01.07.2026; fee Rs.25; exam 27.09.2026, key 29.09.2026 per news. Specs of batch 7: tools/specs/g3b,g4,g5,g6,g6c.js.",
  "scan_30dec": {
   "when": "2026-12-30 05:45 IST",
   "criterion": "published, not Mock Test (22); full QS Format = content has qs-h AND Hindi (हिंदी) section AND FAQs",
