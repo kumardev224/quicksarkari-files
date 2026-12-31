@@ -28,3 +28,4 @@
 - After a desktop app restart: seed = quicksarkari.com wp-admin, tab-1 = quicksarkari.org wp-admin, tab-2 = scratch; reload tools/qs.js, qsbuild.js, upg.js; define window._n (rest nonce) and window._seo (tools/upg2.js line 30).
 - Not reachable from workspace (use browser): prb.wb.gov.in, mppsc.mp.gov.in, nabfid.org, rites.com, aiimspatna.edu.in, edudel.nic.in, upanganwadibharti.in, tnpsc.gov.in, psc.uk.gov.in, chayan.mponline.gov.in, cetonline.karnataka.gov.in, rrcser.co.in, psc.cg.gov.in, hprca.hp.gov.in, upsc.gov.in.
 - AP District Court 42693 (/ap-district-court-recruitment-2027/): apply link goes live 18.01.2027 (aphc.gov.in) – update Apply Online row, alert 'Apply Link Here'; contract staff window 15–26.02.2027; exam schedule awaited.
+- UKPSC SEC Review Officer 42813: pscuk.net.in apply link not live yet (31.12) — add direct link when active, then alert 'Apply Link Here'.
