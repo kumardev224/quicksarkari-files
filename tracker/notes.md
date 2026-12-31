@@ -1,0 +1,24 @@
+# QuickSarkari tracker notes (updated by each run — edit this file, NOT the scheduled task)
+
+## Done 31.12 morning
+- New posts: APS Chandimandir 42585, SJHIFM DFA 42596 (other SJHIFM advts SPO/Team Lead 30.12 and SRA/RA 29.12 — asked user, awaiting), UHS Karnal deputation 42609, RITES Asst Manager HR 42612 (user: ONLY that post from the RITES ad), CM SHRI admission 42615; button labels fixed.
+- NaBFID 42560: apply links live, rows relabelled, "Online Form Started (50 Posts)" alert sent 31.12 07:25 — DONE.
+
+## Open items
+- AIIMS Patna faculty Advt 2026/2 (22.12.2026, apply till 05.02.2027; PDF api.aiimspatna.edu.in/advertisement/Medical%20Faculty%20Recruitment%20Advertisement%20Dated%2022122026.pdf, 11.6 MB) — WAITING for user permission to save to Downloads; no post yet.
+- Chandigarh District Court 34396 — watch chandigarh.dcourts.gov.in/notice-category/recruitments/ for interview / skill test date; add to SAME post.
+- JEE Main 2027 S1 city slip 42452 — admit card expected 13.01.2027, add to SAME post.
+- MPPSC Assistant Registrar Advt 21/2026 — USER SAID LEAVE IT. UKPSC Lecturer 8721 30.12 lists — USER SAID LEAVE IT.
+- Haryana Police 12758: full QS Format rebuild + PMT search tool update for remaining PMT 02–07.01.2027.
+- UP Anganwadi 42431: on 31.12 REMOVE Unnao + Muzaffarnagar rows/links (last date 30.12); after 31.12 remove Ambedkar Nagar + Barabanki; Shamli till 05.01.2027; check upanganwadibharti.in for new district notices.
+- WB Police 42434 / 42437: vacancy counts awaited.
+- Daily Telegram summary 31.12 at 20:50 (own scheduled task).
+- Still check: IIT Bombay 41990 posting eligibility (ep.iitb.ac.in); NALCO 41835 apply link (cert error — waiting on user); NLC JET 40304 apply link; JIPMER 41973 detailed advt; Mahendragarh Yoga 41981 form; PSTCL 41986 detailed CRA; UPSC Geo-Scientist 24233 e-admit card; ISRO LPSC 23086 time/venue + admit card; KEA FDA/SDA admit cards (exams 9, 10, 16, 17 Jan 2027); MP Anganwadi 42143 Chayan apply link on 31.12; HPRCA Asst Lecturer 42305 apply link 06.01.2027; DSSSB 42396 / 42400 apply link 07.01.2027; MPPSC 42416 apply link 08.01.2027; OSSSC 42423 apply link 22.01.2027, OSSSC 42428 18.01.2027, OSSC JEA 42459 18.01.2027; APS Chandimandir 42585 application form PDF on apschandimandir.in/job-tender; MPPGCL 41947 apply link 11.01.
+- Pending: CG Police Constable 41920 syllabus post; OSSSC JA / WB Police / UP PET syllabus posts (optional); KEA MVI / UKPSC AE syllabus posts (optional); BPSC Exam Calendar 1836 QS rebuild; AEDO 36679 apply start; NLC GET 25304.
+- Waiting on user: Telegram bot inbox; DSSSB hub 6482 modified-date question; GSSSB 434/438 final keys; old PSTCL 2025 post 6864; RRB Isolated / WBPSC; KVS SSA / Asst Director (OL); WB Panchayat; DSSSB 32/25; RSSB Lab Assistant tool; MPESB PET; UIIC AO forms; NTPC retired-executive; JKSSB Telecom; duplicate .org media 2366 delete; hCDN flush for old HTET PRT file; delete upaw_*.pdf and ossc_jea_4718.pdf from Downloads.
+
+## Standing rules (also in tracker/README.md)
+- Important Links button text plain: Notification / Apply Online / Official Website / Admit Card / Result (31.12).
+- Categories: deputation → [3,23,(24 if offline)]; offline → [3,24]; contract → [3,27]; admissions → [13]; primary 3 for jobs.
+- After a desktop app restart: seed = quicksarkari.com wp-admin, tab-1 = quicksarkari.org wp-admin, tab-2 = scratch; reload tools/qs.js, qsbuild.js, upg.js; define window._n (rest nonce) and window._seo (tools/upg2.js line 30).
+- Not reachable from workspace (use browser): prb.wb.gov.in, mppsc.mp.gov.in, nabfid.org, rites.com, aiimspatna.edu.in, edudel.nic.in, upanganwadibharti.in, tnpsc.gov.in, psc.uk.gov.in, chayan.mponline.gov.in, cetonline.karnataka.gov.in, rrcser.co.in, psc.cg.gov.in, hprca.hp.gov.in, upsc.gov.in.
