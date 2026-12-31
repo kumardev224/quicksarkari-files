@@ -5,7 +5,8 @@ window.O='https://quicksarkari.org/wp-content/uploads/2026/12/';window.U='https:
 window._boot=async function(){await _nonce();for(const f of ['qs.js','upg2.js'])(0,eval)(await fetch(RAW+'tools/'+f+'?'+Date.now()).then(r=>r.text()));
  window._R=[];window._all=[];const pg=async p=>{const r=await fetch('/wp-json/wp/v2/posts?per_page=100&page='+p+'&orderby=id&order=desc&_fields=id,slug,title,categories,date',{headers:{'X-WP-Nonce':_n}});let j;try{j=await r.json()}catch(e){j=0}if(!Array.isArray(j)){await new Promise(z=>setTimeout(z,2500));return pg(p)}j.forEach(x=>_all.push({id:x.id,s:x.slug,t:x.title.rendered,c:x.categories,d:x.date}));return +r.headers.get('X-WP-TotalPages')};
  const n=await pg(1),q=[];for(let p=2;p<=n;p++)q.push(p);await Promise.all([1,2,3].map(async()=>{while(q.length)await pg(q.shift())}));return [typeof QS,typeof _up,_all.length].join()};
-window.go=async(id,s)=>{let r;try{r=await _up(id,s)}catch(e){r=id+' ERR '+e.message}_R.push(r);return r};
+window._btn=l=>{for(const r of l||[]){if(/^official website/i.test(r[0]))r[1]='Official Website'}};
+window.go=async(id,s)=>{let r;_btn(s.links);_btn(s.linksTop);try{r=await _up(id,s)}catch(e){r=id+' ERR '+e.message}_R.push(r);return r};
 window._rdc=async function(ids){let o='';for(const id of ids){const p=await fetch('/wp-json/wp/v2/posts/'+id+'?context=edit&_fields=id,title,content,categories,date,slug',{headers:{'X-WP-Nonce':_n}}).then(r=>r.json());
  const d=new DOMParser().parseFromString(p.content.raw.replace(/<!--[\s\S]*?-->/g,'').replace(/https:\/\/quicksarkari\.com\/wp-content\/uploads\//g,'~'),'text/html');
  d.querySelectorAll('a').forEach(a=>{a.textContent='['+a.getAttribute('href')+'] '+a.textContent});d.querySelectorAll('br').forEach(b=>b.replaceWith('• '));
