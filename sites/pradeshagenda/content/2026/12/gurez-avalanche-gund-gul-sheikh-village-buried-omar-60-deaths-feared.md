@@ -1,11 +1,11 @@
-title: गुरेज हिमस्खलन में 31 शव निकाले गए, 25 लोग अब भी लापता, एक बच्चा ज़िंदा बचाया गया
-seo_title: गुरेज हिमस्खलन: 31 शव मिले, 25 लापता
-summary: जम्मू-कश्मीर के गुंड गुल शेख गांव से पुलिस के मुताबिक 31 शव निकाले जा चुके हैं और 25 लोग लापता हैं। एक बच्चा ज़िंदा मिला है। प्रधानमंत्री ने मृतकों के परिवारों को 2-2 लाख रुपये की मदद का ऐलान किया है।
+title: गुरेज हिमस्खलन: बर्फबारी से तलाश रोकनी पड़ी, 31 शव निकाले गए, 25 लोग अब भी लापता
+seo_title: गुरेज हिमस्खलन: तलाश रुकी, 31 शव मिले, 25 लापता
+summary: जम्मू-कश्मीर के गुंड गुल शेख गांव से पुलिस के मुताबिक 31 शव निकाले जा चुके हैं और 25 लोग लापता हैं। लगातार बर्फबारी से तलाश फिलहाल रोकनी पड़ी है। प्रधानमंत्री ने मृतकों के परिवारों को 2-2 लाख रुपये की मदद का ऐलान किया है।
 cat: desh
 date: 2026-12-31 17:35
-updated: 2026-12-31 21:36
+updated: 2026-12-31 23:36
 top: 2026-12-31 17:35
-sources: Onmanorama (PTI)|https://www.onmanorama.com/news/india/2026/12/31/gurez-avalanche-deaths-jammu-kashmir.html;;Punjab Kesari (IANS)|https://english.punjabkesari.com/india/jk-cm-omar-abdullah-sats-deaths-toll-in-gurez-avalanche-could-cross-60-ld;;Deccan Chronicle|https://www.deccanchronicle.com/nation/live-gurez-avalanche-28-dead-60-missing-pm-announces-relief-2018879;;Free Press Journal|https://www.freepressjournal.in/india/pm-modi-mourns-gurez-avalanche-deaths-announces-ex-gratia;;The Hawk (IANS)|https://www.thehawk.in/news/states-and-uts/jammu-and-kashmir/gurez-avalanche-tragedy-hm-shah-assures-all-possible-assistance-31-bodies-recovered-25-still-missing
+sources: Onmanorama (PTI)|https://www.onmanorama.com/news/india/2026/12/31/gurez-avalanche-deaths-jammu-kashmir.html;;Punjab Kesari (IANS)|https://english.punjabkesari.com/india/jk-cm-omar-abdullah-sats-deaths-toll-in-gurez-avalanche-could-cross-60-ld;;Deccan Chronicle|https://www.deccanchronicle.com/nation/live-gurez-avalanche-28-dead-60-missing-pm-announces-relief-2018879;;Free Press Journal|https://www.freepressjournal.in/india/pm-modi-mourns-gurez-avalanche-deaths-announces-ex-gratia;;The Hawk (IANS)|https://www.thehawk.in/news/states-and-uts/jammu-and-kashmir/gurez-avalanche-tragedy-hm-shah-assures-all-possible-assistance-31-bodies-recovered-25-still-missing;;Punjab Kesari J&K|https://jammukashmir.punjabkesari.in/national/news/gurez-avalanche-31-bodies-recovered-so-far-25-people-still-missing-2414866;;Daily Pioneer|https://dailypioneer.com/india/child-rescued-alive-from-avalanche-buried-gurez-village-toll-hits-31;;Nation Press|https://www.nationpress.com/national/gurez-avalanche-31-dead-pm-modi-assures-aid;;Prabhat Khabar|https://www.prabhatkhabar.com/national/gurez-avalanche-village-buried-snow-phone-networks-down-man-walked-3-km-alert
 tags: गुरेज, हिमस्खलन, जम्मू-कश्मीर, बांदीपोरा, बर्फबारी, उमर अब्दुल्ला
 caption: सांकेतिक तस्वीर
 image_alt: भारी बर्फ से ढकी गाड़ियां और मकान
@@ -14,6 +14,12 @@ photo: gurez-avalanche-gund-gul-sheikh-village-buried-omar-60-deaths-feared-phot
 credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
 जम्मू-कश्मीर के गुरेज इलाके में एक पूरा गांव हिमस्खलन की चपेट में आकर बर्फ के नीचे दब गया है। समाचार एजेंसी IANS ने गुरुवार, 31 दिसंबर की शाम 7 बजे के आसपास पुलिस के हवाले से बताया कि 31 शव निकाले जा चुके हैं और 25 लोग अब भी लापता हैं। एक बच्चे को ज़िंदा निकाला गया है और 30 से ज़्यादा घायलों को इलाज के लिए भेजा गया है। बांदीपोरा ज़िले का यह गांव गुंड गुल शेख है, जो नियंत्रण रेखा के पास और श्रीनगर से करीब 200 किलोमीटर दूर है।
+
+## बर्फबारी से तलाश रुकी
+
+लगातार बर्फबारी और मुश्किल रास्तों की वजह से तलाश फिलहाल रोकनी पड़ी है। पंजाब केसरी की रात 8:49 बजे तक की रिपोर्ट के मुताबिक मौसम और रास्तों की हालत देखकर ही इसे दोबारा शुरू करने का फैसला होगा। डेली पायनियर ने भी तलाश कुछ समय के लिए रुकने की खबर दी है। नेशन प्रेस की रिपोर्ट इससे थोड़ी अलग है: उसके मुताबिक हेलीकॉप्टर से बचाव रोका गया है और ज़मीन पर टीमें तलाश कर रही हैं।
+
+पुलिस ने बताया कि भारी बर्फबारी में अभी वहां हेलीकॉप्टर उतारना संभव नहीं है। मौसम सुधरते ही NDRF की टीम को हवाई रास्ते से उसंगाम पहुंचाया जाएगा।
 
 ## मृतकों के परिवार को 2 लाख रुपये
 
@@ -35,11 +41,11 @@ PTI के मुताबिक गांव में कुल 63 लोग �
 
 ## हादसा कब हुआ, इस पर भी सवाल
 
-PTI की रिपोर्ट में हिमस्खलन का दिन गुरुवार लिखा है। विधायक नज़ीर अहमद खान का कहना है कि बर्फ शायद रविवार, 27 दिसंबर को ही गांव पर गिर चुकी थी और इसकी खबर बुधवार शाम को बाहर पहुंची। IANS के मुताबिक अधिकारियों ने भी हादसा रविवार शाम का बताया है और कहा है कि गुरेज के उपमंडल मुख्यालय को सूचना गुरुवार को मिली। गांव का संपर्क कटा हुआ है और वहां बिजली और फोन दोनों बंद हैं।
+PTI की रिपोर्ट में हिमस्खलन का दिन गुरुवार लिखा है। विधायक नज़ीर अहमद खान का कहना है कि बर्फ शायद रविवार, 27 दिसंबर को ही गांव पर गिर चुकी थी और इसकी खबर बुधवार शाम को बाहर पहुंची। IANS के मुताबिक अधिकारियों ने भी हादसा रविवार शाम का बताया है और कहा है कि गुरेज के उपमंडल मुख्यालय को सूचना गुरुवार को मिली। गांव का संपर्क कटा हुआ है और वहां बिजली और फोन दोनों बंद हैं। प्रभात खबर के मुताबिक एक ग्रामीण करीब 3 किलोमीटर पैदल चलकर ऐसी पहाड़ी तक पहुंचा जहां नेटवर्क था, और वहां से उसने विधायक को फोन किया।
 
 ## बचाव में मौसम सबसे बड़ी रुकावट
 
-सेना, जम्मू-कश्मीर पुलिस, सीमा सड़क संगठन के कर्मचारी और स्थानीय लोग तलाश में लगे हैं। उपराज्यपाल मनोज सिन्हा ने NDRF और दूसरी टीमों को तुरंत भेजने का निर्देश दिया है, लेकिन खराब मौसम से उनके पहुंचने में देरी हो रही है। सेना ने चिनूक हेलीकॉप्टर लगाए हैं। इनके पंखों की तेज़ हवा से नया हिमस्खलन होने का खतरा है, इसलिए प्रभावित जगह के ठीक ऊपर उड़ान रोककर सुरक्षित दूरी से काम किया जा रहा है।
+सेना, जम्मू-कश्मीर पुलिस, सीमा सड़क संगठन के कर्मचारी और स्थानीय लोग गुरुवार को तलाश में लगे रहे। उपराज्यपाल मनोज सिन्हा ने NDRF और दूसरी टीमों को तुरंत भेजने का निर्देश दिया है, लेकिन खराब मौसम से उनके पहुंचने में देरी हो रही है। सेना ने चिनूक हेलीकॉप्टर लगाए हैं। इनके पंखों की तेज़ हवा से नया हिमस्खलन होने का खतरा है, इसलिए प्रभावित जगह के ठीक ऊपर उड़ान रोककर सुरक्षित दूरी से काम किया जा रहा है।
 
 उमर अब्दुल्ला ने दिल्ली में गृह मंत्री अमित शाह से मिलकर NDRF की और टीमें, मशीनें और हेलीकॉप्टर मांगे हैं। शाह ने कहा कि NDRF, सेना, वायुसेना और BSF को बचाव में लगाया गया है।
 
