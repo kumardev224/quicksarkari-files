@@ -93,7 +93,7 @@
   <button class="loadmore" id="hsf-more" type="button">Show more posts</button>
 
   <div class="foot">
-    Data from the official HSSC advertisements (and their corrigenda). The qualification tags (10th, 12th, ITI etc.) are for quick search only; always read the full essential qualification of the post. "–" in PwD means the post is not identified for that PwD category. Stage of closed advertisements updated on <span id="hsf-upd"></span>.
+    Data from the official HSSC advertisements (and their corrigenda). The qualification tags (10th, 12th, ITI etc.) are for quick search only; always read the full essential qualification of the post. "–" in PwD means the post is not identified for that PwD category. Stage of closed advertisements updated on <span id="hsf-upd"></span>. For syllabus, exam pattern and selection process, use the <a href="https://quicksarkari.com/hssc-syllabus-finder/">HSSC Syllabus Finder</a>.
   </div>
 </div>
 <script>
@@ -146,6 +146,7 @@ function body(p){var a=A[p.a],s=st(a),h='';
   if(s.c==='live'&&a.apply) h+='<a class="btn g" href="'+a.apply+'" target="_blank" rel="noopener">Apply Online</a>';
   h+='<a class="btn" href="'+a.post+'" target="_blank" rel="noopener">Full Details on QuickSarkari</a>';
   if(a.pdf) h+='<a class="btn o" href="'+a.pdf+'" target="_blank" rel="noopener">Notification PDF</a>';
+  h+='<a class="btn g" href="https://quicksarkari.com/hssc-syllabus-finder/" target="_blank" rel="noopener">Syllabus and Exam Pattern</a>';
   h+='</div>';return h}
 function row(p,i){var a=A[p.a],s=st(a);
   return '<div class="card" data-i="'+i+'"><div class="head"><div class="l"><div class="post">'+esc(p.p)+'</div><div class="dept">'+esc(p.d)+'</div><div class="meta">Advt. '+a.no+' · Cat. '+esc(p.c)+(p.g?' · Group '+p.g:'')+(p.pay?' · '+esc(p.pay):'')+'</div><div class="chips">'+p.lv.map(function(l){return '<span class="chip">'+esc(l)+'</span>'}).join('')+'<span class="pill p-'+s.c+'" style="margin-top:0">'+s.t+'</span></div><div class="more">View vacancy and qualification ▾</div></div><div class="num"><b>'+fmt(p.t)+'</b><span>Posts</span></div></div><div class="body"></div></div>'}
