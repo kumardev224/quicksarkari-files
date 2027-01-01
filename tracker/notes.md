@@ -46,3 +46,8 @@
 - Source + builder: tools/hssc-finder/ (build.py -> data.json; tpl.html; embed.html = style + markup + base64 script, no & in script). Rebuild, then replace the wp:html block of page 42894.
 - Covers 2027 Advt 01-09 and 02/2026, 04/2026 (+17A-E corrigendum, total 4441), Police Constable 01/2026, Sports 13/2024, TGT PE Sports 12/2024 (added 01.01.2027). Stage text for old advts in build.py (advts[].stage, EXAM group dates) - update when stages change / new HSSC advts come.
 - Linked from: 9 HSSC 2027 posts (related link via hssc2027-link.js), posts 9009, 9887, 7818, 12758, 3969 (Important Links row), tools hub 26006 (card).
+
+## HSSC Syllabus Finder (page 42907, /hssc-syllabus-finder/) – 01.01.2027
+- Source: tools/hssc-syllabus/ (syl.py parser + kruti.py KrutiDev->Unicode, build_syl.py -> syl.json, finish.py, tpl.html, embed.html). Uses hssc-finder/data.json for posts/groups. TGT Music Hindi typed from page image (pymupdf text broken).
+- Syllabus awaited: Advt 02, 04, 08/2027; 13/2024 cat 1-37; 04/2026 group 4 (Dispenser Ayurvedic). Add when HSSC issues them.
+- Linked from: sidebar (snippet 19), mobile menu (snippet 58), tools hub 26006, Recruitment Finder (button + footer), 9 HSSC 2027 posts (related), posts 9009, 9887, 7818, 12758, 3969, 37225, 7857 (Important Links row).
