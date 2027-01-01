@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HSSC Recruitment Finder</title>
+<meta name="claude:search" content="A searchable finder for Haryana Staff Selection Commission recruitment advertisements. Search or filter posts by advertisement, qualification level, department and form status, then open a post to see its category-wise vacancy, essential qualification, pay, age and current stage. Looks like a mobile job-listing tool with cards and filters.">
+<style>
+#hsf{--navy:#0f2b4c;--orange:#f47a1f;--green:#1f9d55;--red:#c0392b;--line:#e3e8ef;--soft:#f5f7fa;--ink:#1d2733;--mute:#5b6b7c;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);max-width:980px;margin:0 auto;font-size:15px;line-height:1.5;overflow-x:hidden}
+#hsf *{box-sizing:border-box}
+#hsf .hero{background:var(--navy);color:#fff;border-radius:14px;padding:18px 18px 14px;border-top:5px solid var(--orange)}
+#hsf .hero h2{margin:0;font-size:22px;line-height:1.25;color:#fff}
+#hsf .hero .hi{margin:4px 0 0;color:#ffd7b8;font-size:14px}
+#hsf .stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+#hsf .stat{background:rgba(255,255,255,.1);border-radius:10px;padding:6px 12px;font-size:13px}
+#hsf .stat b{display:block;font-size:19px;color:#fff}
+#hsf h3{font-size:17px;margin:20px 0 8px;color:var(--navy)}
+#hsf .advs{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
+#hsf .adv{border:1px solid var(--line);border-radius:10px;padding:10px;background:#fff;cursor:pointer;text-align:left;font:inherit;color:inherit;width:100%}
+#hsf .adv:hover,#hsf .adv.on{border-color:var(--orange);box-shadow:0 0 0 2px #fde3cf}
+#hsf .adv .no{font-size:12px;color:var(--mute)}
+#hsf .adv .tt{font-weight:600;font-size:14px;line-height:1.3;margin:2px 0 4px;color:var(--navy)}
+#hsf .adv .n{font-size:13px}
+#hsf .pill{display:inline-block;font-size:12px;font-weight:600;border-radius:20px;padding:2px 9px;margin-top:4px;line-height:1.5}
+#hsf .p-up{background:#fff1e6;color:#b4540c}
+#hsf .p-live{background:#e3f6ea;color:var(--green)}
+#hsf .p-closed{background:#eef1f5;color:#4a5a6b}
+#hsf .filters{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin-top:14px}
+#hsf .filters label{font-size:12px;color:var(--mute);display:block}
+#hsf .filters input,#hsf .filters select{width:100%;padding:9px 10px;border:1px solid #cdd6e1;border-radius:8px;font:inherit;font-size:14px;background:#fff;color:var(--ink)}
+#hsf .filters .wide{grid-column:1/-1}
+#hsf .bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin:12px 0 6px;font-size:14px}
+#hsf .reset{background:none;border:1px solid var(--navy);color:var(--navy);border-radius:8px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
+#hsf .card{border:1px solid var(--line);border-radius:12px;background:#fff;margin:8px 0;overflow:hidden}
+#hsf .head{display:flex;gap:10px;padding:12px;cursor:pointer;align-items:flex-start}
+#hsf .head .l{flex:1;min-width:0}
+#hsf .post{font-weight:700;color:var(--navy);font-size:15.5px;line-height:1.3;word-wrap:break-word}
+#hsf .dept{font-size:13.5px;color:var(--ink);margin-top:2px;word-wrap:break-word}
+#hsf .meta{font-size:12.5px;color:var(--mute);margin-top:3px}
+#hsf .num{flex:0 0 auto;text-align:center;background:var(--navy);color:#fff;border-radius:10px;padding:6px 10px;min-width:64px}
+#hsf .num b{display:block;font-size:18px;line-height:1.1}
+#hsf .num span{font-size:11px}
+#hsf .chips{margin-top:6px;display:flex;flex-wrap:wrap;gap:5px}
+#hsf .chip{font-size:11.5px;background:#eef4fb;color:#24507d;border-radius:6px;padding:1px 7px}
+#hsf .more{font-size:12.5px;color:var(--orange);font-weight:600;margin-top:6px}
+#hsf .body{display:none;border-top:1px solid var(--line);padding:12px;background:#fcfdfe}
+#hsf .card.open .body{display:block}
+#hsf .sec{margin-bottom:12px}
+#hsf .sec h4{margin:0 0 6px;font-size:13.5px;color:var(--navy)}
+#hsf .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(74px,1fr));gap:6px}
+#hsf .box{border:1px solid var(--line);border-radius:8px;text-align:center;padding:4px 2px;background:#fff}
+#hsf .box span{display:block;font-size:11px;color:var(--mute)}
+#hsf .box b{font-size:15px}
+#hsf .box.z b{color:#a5b1be;font-weight:500}
+#hsf .q{font-size:14px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:9px 10px;white-space:pre-line;word-wrap:break-word}
+#hsf .kv{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px}
+#hsf .kv div{background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:13.5px}
+#hsf .kv span{display:block;font-size:11.5px;color:var(--mute)}
+#hsf .stage{background:#fff8ef;border:1px solid #f9d9b8;border-radius:8px;padding:8px 10px;font-size:13.5px}
+#hsf .note{font-size:12.5px;color:#8a4b0f;margin-top:6px}
+#hsf .btns{display:flex;flex-wrap:wrap;gap:8px}
+#hsf .btn{display:inline-block;text-decoration:none;border-radius:8px;padding:8px 14px;font-size:13.5px;font-weight:600;background:var(--navy);color:#fff!important}
+#hsf .btn.o{background:var(--orange)}
+#hsf .btn.g{background:var(--green)}
+#hsf .loadmore{display:block;margin:12px auto;background:var(--orange);color:#fff;border:0;border-radius:10px;padding:10px 22px;font:inherit;font-weight:600;cursor:pointer}
+#hsf .empty{text-align:center;padding:30px 10px;color:var(--mute)}
+#hsf .foot{font-size:12.5px;color:var(--mute);margin-top:16px;border-top:1px solid var(--line);padding-top:10px}
+@media (max-width:480px){#hsf .hero h2{font-size:19px}#hsf .advs{grid-template-columns:1fr 1fr}#hsf .adv .tt{font-size:13px}}
+</style>
+</head>
+<body>
+<div id="hsf">
+  <div class="hero">
+    <h2>HSSC Recruitment Finder</h2>
+    <p class="hi">HSSC भर्ती खोजें – पद, योग्यता, वैकेंसी और वर्तमान स्थिति</p>
+    <div class="stats" id="hsf-stats"></div>
+  </div>
+
+  <h3>Advertisements <span style="font-weight:400;font-size:13px;color:#5b6b7c">(tap one to see only its posts)</span></h3>
+  <div class="advs" id="hsf-advs"></div>
+
+  <div class="filters">
+    <div class="wide"><label for="hsf-q">Search post or department (पद / विभाग खोजें)</label><input id="hsf-q" type="search" placeholder="e.g. Patwari, Driver, JE Civil, Pharmacist, HVPNL"></div>
+    <div><label for="hsf-a">Advertisement</label><select id="hsf-a"></select></div>
+    <div><label for="hsf-l">Qualification (योग्यता)</label><select id="hsf-l"></select></div>
+    <div><label for="hsf-s">Form status</label><select id="hsf-s"><option value="">All</option><option value="open">Apply open / opening soon</option><option value="closed">Form closed</option></select></div>
+    <div><label for="hsf-d">Department (विभाग)</label><select id="hsf-d"></select></div>
+    <div><label for="hsf-o">Sort by</label><select id="hsf-o"><option value="adv">Advertisement order</option><option value="max">Most posts first</option><option value="az">Post name A–Z</option></select></div>
+  </div>
+
+  <div class="bar"><div id="hsf-count"></div><button class="reset" id="hsf-reset" type="button">Reset filters</button></div>
+  <div id="hsf-list"></div>
+  <button class="loadmore" id="hsf-more" type="button">Show more posts</button>
+
+  <div class="foot">
+    Data from the official HSSC advertisements (and their corrigenda). The qualification tags (10th, 12th, ITI etc.) are for quick search only; always read the full essential qualification of the post. "–" in PwD means the post is not identified for that PwD category. Stage of closed advertisements updated on <span id="hsf-upd"></span>.
+  </div>
+</div>
+<script>
+(function(){
+var D=/*DATA*/null;
+var UPD='01.01.2027';
+var $=function(id){return document.getElementById(id)};
+var A={};D.advts.forEach(function(a){A[a.k]=a});
+function pd(s){var p=s.split('-');return new Date(+p[0],p[1]-1,+p[2])}
+function fd(s){var p=s.split('-');return p[2]+'.'+p[1]+'.'+p[0]}
+var today=new Date();today.setHours(0,0,0,0);
+function st(a){
+  if(today<pd(a.start)) return {c:'up',t:'Apply from '+fd(a.start),open:1};
+  if(today<=pd(a.end)) return {c:'live',t:'Apply Online till '+fd(a.end),open:1};
+  return {c:'closed',t:'Form Closed',open:0};
+}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function fmt(n){return Number(n).toLocaleString('en-IN')}
+var tot=0;D.posts.forEach(function(p){tot+=p.t});
+var openAdv=D.advts.filter(function(a){return st(a).open}).length;
+$('hsf-stats').innerHTML='<div class="stat"><b>'+D.advts.length+'</b>Advertisements</div><div class="stat"><b>'+fmt(D.posts.length)+'</b>Post categories</div><div class="stat"><b>'+fmt(tot)+'</b>Total posts</div><div class="stat"><b>'+openAdv+'</b>Open / opening soon</div>';
+$('hsf-upd').textContent=UPD;
+// advt cards + select
+var ah='',ao='<option value="">All advertisements</option>';
+D.advts.forEach(function(a){var s=st(a);
+  ah+='<button type="button" class="adv" data-k="'+a.k+'"><div class="no">Advt. No. '+a.no+'</div><div class="tt">'+esc(a.title.replace(/ \(Advt [^)]*\)/,''))+'</div><div class="n"><b>'+fmt(a.total)+'</b> posts · '+a.cats+' categories</div><span class="pill p-'+s.c+'">'+s.t+'</span></button>';
+  ao+='<option value="'+a.k+'">'+esc(a.no+' – '+a.title.replace(/ \(Advt [^)]*\)/,''))+' ('+fmt(a.total)+')</option>';});
+$('hsf-advs').innerHTML=ah;$('hsf-a').innerHTML=ao;
+var LV=['10th','12th','ITI','Diploma','Graduate','Post Graduate'];
+$('hsf-l').innerHTML='<option value="">All qualifications</option>'+LV.map(function(l){return '<option>'+l+'</option>'}).join('');
+function fillDept(){var k=$('hsf-a').value,cur=$('hsf-d').value,m={};
+  D.posts.forEach(function(p){if(!k||p.a===k)m[p.dn]=(m[p.dn]||0)+p.t});
+  var ks=Object.keys(m).sort();
+  $('hsf-d').innerHTML='<option value="">All departments</option>'+ks.map(function(d){return '<option value="'+esc(d)+'"'+(d===cur?' selected':'')+'>'+esc(d)+' ('+fmt(m[d])+')</option>'}).join('');}
+fillDept();
+var CL={GEN:'Gen',DSC:'DSC',OSC:'OSC',SC:'SC',BCA:'BC-A',BCB:'BC-B',EWS:'EWS'};
+function boxes(o,order){var h='',any=false;order.forEach(function(k){if(o&&o[k]!=null){any=true;var v=o[k];h+='<div class="box'+(v?'':' z')+'"><span>'+(CL[k]||k)+'</span><b>'+v+'</b></div>'}});return any?'<div class="grid">'+h+'</div>':''}
+function sum(o){var s=0;for(var k in o)s+=+o[k]||0;return s}
+function body(p){var a=A[p.a],s=st(a),h='';
+  var main=boxes(p.v,p.v.SC!=null?['GEN','SC','BCA','BCB','EWS']:['GEN','DSC','OSC','BCA','BCB','EWS']);
+  h+='<div class="sec"><h4>Category-wise vacancy (वर्गवार पद)'+(p.a==='s13'?' – ESP/OSP sports quota':'')+'</h4>'+main+'</div>';
+  if(p.e&&sum(p.e)) h+='<div class="sec"><h4>Ex-Servicemen (ESM) – '+sum(p.e)+'</h4>'+boxes(p.e,['GEN','DSC','OSC','BCA','BCB'])+'</div>';
+  if(p.x&&sum(p.x)) h+='<div class="sec"><h4>Ex-Agniveer – '+sum(p.x)+'</h4>'+boxes(p.x,['GEN','DSC','OSC','BCA','BCB','EWS'])+'</div>';
+  if(p.w&&Object.keys(p.w).length){var w=p.w;h+='<div class="sec"><h4>PwD (out of the total above)</h4><div class="grid">'+['VH','HH','OH','MD'].map(function(k){var v=w[k]||'–';if(v==='-')v='–';return '<div class="box'+(v==='0'||v==='–'?' z':'')+'"><span>'+k+'</span><b style="font-size:13px">'+esc(v)+'</b></div>'}).join('')+'</div></div>'}
+  h+='<div class="sec"><h4>Essential qualification (आवश्यक योग्यता)</h4><div class="q">'+esc(p.q||'As per advertisement')+'</div>'+(p.a!=='a09'&&p.a!=='pc'&&p.a!=='s13'?'<div class="note">Also for all posts: Hindi or Sanskrit as one of the subjects in Matric or higher education.</div>':'')+'</div>';
+  h+='<div class="sec kv"><div><span>Pay scale</span>'+esc(p.pay||'As per advertisement')+'</div><div><span>Age limit</span>'+esc(p.age)+' (relaxation as per Haryana Govt. rules)</div><div><span>Application fee</span>'+esc(a.fee)+'</div><div><span>Notification date</span>'+a.pub+'</div><div><span>Apply dates</span>'+fd(a.start)+' to '+fd(a.end)+'</div>'+(p.g?'<div><span>Group</span>Group '+p.g+'</div>':'')+'</div>';
+  if(!s.open){h+='<div class="sec"><h4>Current stage (as on '+UPD+')</h4><div class="stage">'+(p.ex?'<b>This post: </b>'+esc(/^\d/.test(p.ex)?'Written exam on '+p.ex+' (tentative)':p.ex)+'<br>':'')+esc(a.stage)+'</div></div>'}
+  if(p.note) h+='<div class="note">Note: '+esc(p.note)+'</div>';
+  if(a.note&&p.note==null&&false) h+='';
+  h+='<div class="sec btns" style="margin-top:10px">';
+  if(s.c==='live'&&a.apply) h+='<a class="btn g" href="'+a.apply+'" target="_blank" rel="noopener">Apply Online</a>';
+  h+='<a class="btn" href="'+a.post+'" target="_blank" rel="noopener">Full Details on QuickSarkari</a>';
+  if(a.pdf) h+='<a class="btn o" href="'+a.pdf+'" target="_blank" rel="noopener">Notification PDF</a>';
+  h+='</div>';return h}
+function row(p,i){var a=A[p.a],s=st(a);
+  return '<div class="card" data-i="'+i+'"><div class="head"><div class="l"><div class="post">'+esc(p.p)+'</div><div class="dept">'+esc(p.d)+'</div><div class="meta">Advt. '+a.no+' · Cat. '+esc(p.c)+(p.g?' · Group '+p.g:'')+(p.pay?' · '+esc(p.pay):'')+'</div><div class="chips">'+p.lv.map(function(l){return '<span class="chip">'+esc(l)+'</span>'}).join('')+'<span class="pill p-'+s.c+'" style="margin-top:0">'+s.t+'</span></div><div class="more">View vacancy & qualification ▾</div></div><div class="num"><b>'+fmt(p.t)+'</b><span>Posts</span></div></div><div class="body"></div></div>'}
+var res=[],shown=0,STEP=40;
+function apply(){var q=$('hsf-q').value.trim().toLowerCase(),k=$('hsf-a').value,l=$('hsf-l').value,s=$('hsf-s').value,d=$('hsf-d').value,o=$('hsf-o').value;
+  var words=q?q.split(/\s+/):[];
+  res=D.posts.map(function(p,i){return i}).filter(function(i){var p=D.posts[i];
+    if(k&&p.a!==k)return false; if(d&&p.dn!==d)return false; if(l&&p.lv.indexOf(l)<0)return false;
+    if(s){var o2=st(A[p.a]).open;if((s==='open')!==!!o2)return false}
+    if(words.length){var hay=(p.p+' '+p.d+' '+p.dn+' '+A[p.a].no+' '+A[p.a].title+' cat '+p.c).toLowerCase();for(var w=0;w<words.length;w++)if(hay.indexOf(words[w])<0)return false}
+    return true});
+  if(o==='max')res.sort(function(x,y){return D.posts[y].t-D.posts[x].t});
+  if(o==='az')res.sort(function(x,y){return D.posts[x].p.localeCompare(D.posts[y].p)});
+  var t=0;res.forEach(function(i){t+=D.posts[i].t});
+  $('hsf-count').innerHTML='<b>'+fmt(res.length)+'</b> post categories · <b>'+fmt(t)+'</b> posts';
+  document.querySelectorAll('#hsf .adv').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-k')===k)});
+  shown=0;$('hsf-list').innerHTML=res.length?'':'<div class="empty">No post found. Try another word or reset the filters.</div>';more()}
+function more(){var h='';res.slice(shown,shown+STEP).forEach(function(i){h+=row(D.posts[i],i)});$('hsf-list').insertAdjacentHTML('beforeend',h);shown+=STEP;$('hsf-more').style.display=shown<res.length?'block':'none'}
+$('hsf-list').addEventListener('click',function(e){if(e.target.closest('a'))return;var hd=e.target.closest('.head');if(!hd)return;var c=hd.parentNode,b=c.querySelector('.body');
+  if(!b.innerHTML)b.innerHTML=body(D.posts[+c.getAttribute('data-i')]);c.classList.toggle('open');c.querySelector('.more').textContent=c.classList.contains('open')?'Hide details ▴':'View vacancy & qualification ▾'});
+$('hsf-more').addEventListener('click',more);
+var tmr;$('hsf-q').addEventListener('input',function(){clearTimeout(tmr);tmr=setTimeout(apply,200)});
+['hsf-l','hsf-s','hsf-d','hsf-o'].forEach(function(id){$(id).addEventListener('change',apply)});
+$('hsf-a').addEventListener('change',function(){fillDept();apply()});
+$('hsf-advs').addEventListener('click',function(e){var b=e.target.closest('.adv');if(!b)return;var k=b.getAttribute('data-k');$('hsf-a').value=$('hsf-a').value===k?'':k;fillDept();apply();$('hsf-count').scrollIntoView({behavior:'smooth',block:'start'})});
+$('hsf-reset').addEventListener('click',function(){$('hsf-q').value='';$('hsf-a').value='';$('hsf-l').value='';$('hsf-s').value='';$('hsf-o').value='adv';fillDept();$('hsf-d').value='';apply()});
+apply();
+})();
+</script>
+</body>
+</html>
