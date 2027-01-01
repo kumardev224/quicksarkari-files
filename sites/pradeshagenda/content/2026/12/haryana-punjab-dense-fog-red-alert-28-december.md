@@ -1,11 +1,11 @@
-title: हरियाणा में 3 जनवरी को बारिश के आसार, नए साल के पहले दिन तक रहेगी शीतलहर और कोहरा
-seo_title: हरियाणा मौसम: 3 जनवरी को बारिश के आसार, शीतलहर जारी
-summary: मौसम विभाग के मुताबिक हरियाणा, पंजाब और दिल्ली में 3 जनवरी को बारिश हो सकती है। रात का पारा 2 जनवरी तक लगभग ऐसा ही रहेगा, फिर 2 से 4 डिग्री चढ़ेगा। 30 दिसंबर को भिवानी और रोहतक में 3 डिग्री रहा।
+title: हरियाणा में 3 जनवरी को बारिश के आसार, दिल्ली में 3 और 4 जनवरी को घने कोहरे का येलो अलर्ट
+seo_title: हरियाणा मौसम: 3 जनवरी को बारिश, दिल्ली में कोहरे का अलर्ट
+summary: मौसम विभाग के मुताबिक 3 जनवरी को हरियाणा और पंजाब के कुछ हिस्सों में हल्की से मध्यम बारिश हो सकती है। दिल्ली में 3 और 4 जनवरी की सुबह घने कोहरे का येलो अलर्ट है। 1 जनवरी को दिल्ली का न्यूनतम पारा 5 डिग्री रहा।
 cat: mausam
 district: 
 date: 2026-12-27 16:29
-updated: 2026-12-31 09:34
-sources: UNI|https://www.uniindia.com/north-india/weather-punjab-haryana-dense-fog-imd/290937;;India TV|https://www.indiatvnews.com/news/india/imd-weather-warning-heavy-rain-snow-likely-in-j-k-himachal-hail-forecast-in-punjab-uttarakhand-2026-12-26-1062892;;उदयपुर किरण|https://udaipurkiran.com/haryana-punjab-weather-rain-orange-alert-december-27-2026/;;ETV Bharat|https://www.etvbharat.com/hi/state/warning-issued-for-rain-and-hailstorms-in-haryana-today-alert-in-place-for-fog-and-intense-cold-over-the-next-5-days-hrs26122700469;;अमर उजाला|https://www.amarujala.com/haryana/hisar/fog-alert-in-haryana-rain-expected-until-the-28th-likely-to-prove-beneficial-for-crops-2026-12-27;;Aaj Samaaj|https://www.aajsamaaj.com/national/imd-weather-update-29-december-cold-day-conditions-in-himachal-fog-alert-in-delhi-punjab-haryana/548033/;;Khabar Fast|https://www.khabarfast.com/national-weather-update-fog-alert-issued-from-delhi-to-haryana-rain-snowfall-in-mountains-know-aaj-29-december-ka-mausam-here;;नवजीवन|https://www.navjivanindia.com/news/breaking-news-latest-news-update-todays-live-updates-29th-december-2026;;उदयपुर किरण (29 दिसंबर)|https://udaipurkiran.com/haryana-weather-cold-day-alert-seven-districts-december-29-2026/;;UNI (29 दिसंबर)|https://www.uniindia.com/north-india/weather-haryana-temps-drop/292828;;The Tribune|https://www.tribuneindia.com/news/chandigarh/cold-to-tighten-grip-on-chandigarh/;;अमर उजाला (30 दिसंबर)|https://www.amarujala.com/haryana/hisar/minimum-temperature-drops-to-8-degrees-due-to-snowfall-in-the-mountains-haryana-state-hit-by-cold-wave-hisar-news-c-21-hsr1020-1019076-2026-12-30;;News Nation|https://www.newsnationtv.com/india/kal-ka-mausam-30-december-2026-delhi-punjab-up-dense-fog-imd-alert-12960713;;Time TV (30 दिसंबर)|https://timetv.news/severe-cold-continues-in-haryana-mercury-drops-to-3-degrees-in-bhiwani/;;News24 (31 दिसंबर)|https://news24online.com/india/cold-wave-to-continue-across-north-india-on-new-years-eve-dense-fog-alert-in-several-states/967376;;NationPress (31 दिसंबर)|https://www.nationpress.com/national/delhi-shivers-at-28c-as-cold-wave-tightens
+updated: 2027-01-01 10:34
+sources: UNI|https://www.uniindia.com/north-india/weather-punjab-haryana-dense-fog-imd/290937;;India TV|https://www.indiatvnews.com/news/india/imd-weather-warning-heavy-rain-snow-likely-in-j-k-himachal-hail-forecast-in-punjab-uttarakhand-2026-12-26-1062892;;उदयपुर किरण|https://udaipurkiran.com/haryana-punjab-weather-rain-orange-alert-december-27-2026/;;ETV Bharat|https://www.etvbharat.com/hi/state/warning-issued-for-rain-and-hailstorms-in-haryana-today-alert-in-place-for-fog-and-intense-cold-over-the-next-5-days-hrs26122700469;;अमर उजाला|https://www.amarujala.com/haryana/hisar/fog-alert-in-haryana-rain-expected-until-the-28th-likely-to-prove-beneficial-for-crops-2026-12-27;;Aaj Samaaj|https://www.aajsamaaj.com/national/imd-weather-update-29-december-cold-day-conditions-in-himachal-fog-alert-in-delhi-punjab-haryana/548033/;;Khabar Fast|https://www.khabarfast.com/national-weather-update-fog-alert-issued-from-delhi-to-haryana-rain-snowfall-in-mountains-know-aaj-29-december-ka-mausam-here;;नवजीवन|https://www.navjivanindia.com/news/breaking-news-latest-news-update-todays-live-updates-29th-december-2026;;उदयपुर किरण (29 दिसंबर)|https://udaipurkiran.com/haryana-weather-cold-day-alert-seven-districts-december-29-2026/;;UNI (29 दिसंबर)|https://www.uniindia.com/north-india/weather-haryana-temps-drop/292828;;The Tribune|https://www.tribuneindia.com/news/chandigarh/cold-to-tighten-grip-on-chandigarh/;;अमर उजाला (30 दिसंबर)|https://www.amarujala.com/haryana/hisar/minimum-temperature-drops-to-8-degrees-due-to-snowfall-in-the-mountains-haryana-state-hit-by-cold-wave-hisar-news-c-21-hsr1020-1019076-2026-12-30;;News Nation|https://www.newsnationtv.com/india/kal-ka-mausam-30-december-2026-delhi-punjab-up-dense-fog-imd-alert-12960713;;Time TV (30 दिसंबर)|https://timetv.news/severe-cold-continues-in-haryana-mercury-drops-to-3-degrees-in-bhiwani/;;News24 (31 दिसंबर)|https://news24online.com/india/cold-wave-to-continue-across-north-india-on-new-years-eve-dense-fog-alert-in-several-states/967376;;NationPress (31 दिसंबर)|https://www.nationpress.com/national/delhi-shivers-at-28c-as-cold-wave-tightens;;IANS, Punjab Kesari English (1 जनवरी)|https://english.punjabkesari.com/india/delhi-ncr-begins-new-year-amid-biting-cold-fog-yellow-alert-issued-for-jan-3-4;;News24 (1 जनवरी)|https://news24online.com/photos/india/weather-today-january-1-2027-more-snowfall-looms-in-kashmir-himachal-on-new-years-day-cold-wave-fog-to-persist-over-delhi-ncr-up-punjab-haryana-check-full-imd-forecast-967618
 tags: मौसम, कोल्ड डे, कोहरा, हरियाणा, रेड अलर्ट, बारिश
 caption: सोनीपत में हाईवे पर कोहरा (फ़ाइल फोटो)
 image_alt: घने कोहरे में सुनसान दिखता हाईवे
@@ -15,9 +15,20 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 ---
 हरियाणा में 3 जनवरी को बारिश होने के आसार हैं। मौसम विभाग के ताज़ा अनुमान के मुताबिक 2 से 4 जनवरी के बीच नया पश्चिमी विक्षोभ असर डालेगा और 3 जनवरी को हरियाणा के साथ पंजाब और दिल्ली में भी पानी बरस सकता है। इसके बाद 6 और 7 जनवरी को एक और विक्षोभ आ सकता है।
 
-तब तक ठंड बनी रहेगी। शीतलहर 31 दिसंबर और 1 जनवरी को भी जारी रहने का अनुमान है। रात के तापमान में 2 जनवरी तक बड़ा बदलाव नहीं होगा, फिर वह धीरे-धीरे 2 से 4 डिग्री बढ़ सकता है। इस हफ्ते हरियाणा में घने से बहुत घना कोहरा भी पड़ सकता है।
+नए साल के पहले दिन, 1 जनवरी की सुबह भी ठंड और कोहरा बना रहा। News24 पर छपे मौसम विभाग के अनुमान के मुताबिक हरियाणा और पंजाब में जनवरी के पहले हफ्ते में कड़ाके की ठंड जारी रह सकती है। अंबाला, करनाल, हिसार, रोहतक और चंडीगढ़ में सुबह घना कोहरा रहने का अनुमान है। 3 जनवरी की बारिश हल्की से मध्यम हो सकती है और कुछ हिस्सों तक सीमित रहेगी।
 
-## सबसे ठंडे रहे भिवानी और रोहतक
+## दिल्ली-NCR में 3 और 4 जनवरी को येलो अलर्ट
+
+दिल्ली में शुक्रवार, 1 जनवरी की सुबह मध्यम कोहरा रहा। समाचार एजेंसी IANS के मुताबिक यहां न्यूनतम तापमान 5 डिग्री और अधिकतम 20 डिग्री रहा। मौसम विभाग ने 3 और 4 जनवरी की सुबह घने कोहरे का येलो अलर्ट दिया है, जो इस साल का पहला है। गुरुग्राम और फरीदाबाद से रोज़ दिल्ली जाने वालों को इन दो दिनों में सुबह ज़्यादा समय लेकर निकलना चाहिए।
+
+| तारीख | दिल्ली में अधिकतम | दिल्ली में न्यूनतम | कोहरा |
+|---|---|---|---|
+| 2 जनवरी | 20 डिग्री | 7 डिग्री | बना रह सकता है |
+| 3 जनवरी | 21 डिग्री | 9 डिग्री | घना, येलो अलर्ट |
+| 4 जनवरी | 22 डिग्री | 10 डिग्री | घना, येलो अलर्ट |
+| 5 जनवरी | 22 डिग्री | 9 डिग्री | मध्यम |
+
+## 30 दिसंबर को सबसे ठंडे रहे भिवानी और रोहतक
 
 बुधवार, 30 दिसंबर की सुबह भिवानी और रोहतक में न्यूनतम तापमान 3 डिग्री तक गिर गया। मौसम विभाग के चंडीगढ़ केंद्र के आंकड़ों पर आधारित Time TV की रिपोर्ट के मुताबिक प्रदेश का औसत न्यूनतम तापमान एक दिन में 2.7 डिग्री घटा, हालांकि यह सामान्य के आसपास ही है। कुछ जगह 24 घंटे में पारा 3 से 5 डिग्री गिरा।
 
@@ -61,13 +72,12 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 
 मौसम वैज्ञानिक डॉ. मदन खीचड़ के मुताबिक 2 जनवरी तक मौसम सूखा रहेगा और उत्तर व उत्तर-पश्चिम से ठंडी हवा चलेगी। 1 और 2 जनवरी को हल्के बादल आ सकते हैं, जिससे दिन थोड़े गर्म हो सकते हैं। 3 जनवरी के बाद नया सिस्टम सक्रिय होने पर बारिश हो सकती है। News Nation की रिपोर्ट के मुताबिक गुरुग्राम, हिसार और अंबाला में 3 जनवरी के आसपास हल्की बारिश के आसार हैं।
 
-## नए साल तक कैसा रहेगा मौसम
+## हरियाणा में अगले दिनों का अनुमान
 
 | तारीख | अनुमान |
 |---|---|
-| 31 दिसंबर | सूखा मौसम, शीतलहर, कोहरे के आसार |
 | 1 और 2 जनवरी | हल्के बादल, दिन थोड़े गर्म हो सकते हैं |
-| 3 जनवरी | बारिश के आसार |
+| 3 जनवरी | कुछ हिस्सों में हल्की से मध्यम बारिश के आसार |
 | 6 और 7 जनवरी | दूसरा पश्चिमी विक्षोभ आ सकता है |
 
 ## क्या सावधानी रखें
