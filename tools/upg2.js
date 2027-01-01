@@ -105,7 +105,7 @@
     let lk = s.links; const kws = [...new Set([k, sh, ...(o.secs.map(x => (x.h.match(/^(.*?) (?:Overview|Selection Process)$/) || [])[1]).filter(Boolean))])].sort((a, b) => b.length - a.length);
     if (!lk) { lk = (by.links || []).flatMap(x => x.b).filter(b => b.cls === 'qs-links').flatMap(rowsOf).filter(r => r.length > 1 && !/join/i.test(plain(r[0])) && !/#qs-join/.test(r[1])).map(r => { let a = plain(r[0]); if (/official website/i.test(a)) a = 'Official Website'; else for (const w of kws) { const e = w.replace(/&/g, '&amp;'); const q = [w, e].find(v => a.startsWith(v + ' ')); if (q) { a = a.slice(q.length + 1); break; } } const m = r[1].match(/href="([^"]+)"/); return [a, plain(r[1]), m && m[1]]; }); }
     if (s.linkFix) lk = lk.map(x => x[0] in s.linkFix ? s.linkFix[x[0]] : x).filter(Boolean); if (s.linksTop) lk = s.linksTop.concat(lk);
-    c += H(3, 'Important Links') + (s.widget || '') + T('qs-links', '<tbody>' + lk.map(x => L(...x)).join('') + L('Join <strong>WhatsApp Channel</strong>', 'Join Now', 'https://whatsapp.com/channel/0029VaxxbrREquiPoXTWM229#qs-join') + L('Join <strong>Telegram Channel</strong>', 'Join Now', 'https://t.me/quick_sarkari#qs-join') + '</tbody>');
+    if (s.resTab) c += s.resTab; c += H(3, 'Important Links') + (s.widget || '') + T('qs-links', '<tbody>' + lk.map(x => L(...x)).join('') + L('Join <strong>WhatsApp Channel</strong>', 'Join Now', 'https://whatsapp.com/channel/0029VaxxbrREquiPoXTWM229#qs-join') + L('Join <strong>Telegram Channel</strong>', 'Join Now', 'https://t.me/quick_sarkari#qs-join') + '</tbody>');
     c += '</div>\n<!-- /wp:group -->\n\n';
     // tail
     const xt = (by.x || []).concat(by.top || []).filter(x => !(s.drop || []).some(r => r.test(x.h)));
