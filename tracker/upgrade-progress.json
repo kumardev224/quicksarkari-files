@@ -5177,7 +5177,8 @@
   ".txt/.json uploads are not allowed on .com; big search data stays inline: tools/listbox3.py.",
   "CG High Court PDF links carry time-limited tokens; take fresh ones from recruithc3.php.",
   "01.01.2027 batch 10: resTab spec key = raw HTML table just above Important Links. /home/claude/mm.py makes one montage of several PDF pages. Lint: Post Name cells = name only (no codes/Advt. in brackets), Vacancy = number only; when the number is not given use an 'Eligibility Point | Detail' table (4042) - 23369 Federal Bank 2026 can be rebuilt the same way.",
-  "RPSC results page https://rpsc.rajasthan.gov.in/viewcommon?Slice=RL needs ~6-9 s to load: read .release-row; https://rpsc.rajasthan.gov.in/results is a 404 now. MHSRB list: mhsrb.telangana.gov.in/Home. BEML results: www.bemlindia.in/careers/. wcr.indianrailways.gov.in opens blank and its PDFs give 404 in relay. bombayhighcourt.nic.in does not open."
+  "RPSC results page https://rpsc.rajasthan.gov.in/viewcommon?Slice=RL needs ~6-9 s to load: read .release-row; https://rpsc.rajasthan.gov.in/results is a 404 now. MHSRB list: mhsrb.telangana.gov.in/Home. BEML results: www.bemlindia.in/careers/. wcr.indianrailways.gov.in opens blank and its PDFs give 404 in relay. bombayhighcourt.nic.in does not open.",
+  "01.01.2027 batch 11: link check must be SERIAL (38 parallel requests gave HTTP 500 on quicksarkari.com). rrcjaipur.in/Notice?a=Advt-Id-NN gives all notices of an advt. oftr.formflix.org/trade-test-result = HVF lists. SSC notice URLs get overwritten by the next year's file (Notice_of_adv_cgl_2025.pdf now opens the 2026 notice) - check first page. engineer:0 photo = people digging, avoid; engineer:7 = factory. Pay-level rows: head 'Pay Level' not 'Post Name'. DRM/RRC panels: merge into one branded PDF + official links."
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt",
@@ -5420,12 +5421,16 @@
    "why": "HSSC 8000 posts: only Chairman announcement of 28.10.2026, no notification as of 30.12.2026 (same type as 35175). Rebuild when the notification comes."
   },
   {
-   "id": 23369,
-   "why": "Federal Bank Sales Officer: private bank, vacancy number not given, closed 31.08.2026 - cannot be filled properly."
-  },
-  {
    "id": 5171,
    "why": "Bandhan Bank Recruitment 2025: private bank, general join-our-team page, no official advertisement, vacancies or dates to fill."
+  },
+  {
+   "id": 1357,
+   "why": "rssb-agriculture-supervisor-recruitment-2025: old short-notice duplicate of 8937 (result 19717) - suggest redirect, user to decide."
+  },
+  {
+   "id": 1443,
+   "why": "rssb-forest-guard-and-forester-recruitment-2025: old short-notice duplicate of 8899 (result 22947) - suggest redirect, user to decide."
   }
  ],
  "followup_rootOk": [
@@ -6414,7 +6419,7 @@
   "17620": "RBI Assistant mains result: RBI opportunities page shows CAPTCHA; check for LPT/final result with RBI group",
   "20229": "NEET PG result: natboard.edu.in Cloudflare check 26.12; retry later"
  },
- "paused": "Batch 10 closed 01.01.2027 (49 posts; specs b10*.js). Next (batch 11), Latest Jobs: 3509, 3500, 3332, 3293, 3278, 3171, 3004, 2987, 2977, 2911, 2894, 2867, 2853, 2830, 2795, 2761, 2750, 2739, 2664, 2628, 2608, 2546, 2556, 2508, 2136, 2082, 1161, 1477, 1761, 1509, 1443, 1357, 1294, 1208, 1150, 1134, 1122, 919, 911, 812, 734, 717, 708, 660, 647, 588, 499, 480, 423, 397, 370, 280, 181, 171, 23369. Then Admit Card.",
+ "paused": "Batch 11 closed 01.01.2027 (53 posts; specs b11*.js). Latest Jobs finished (9 left are skip/deferred: 30656,37748,37745,37711,1105,35884,35175,30647,24153). Next (batch 12): Admit Card queue, then Answer Key, Result. Still old format in Result queue: 22752, 22748, 19543, 20842, 22541.",
  "scan_30dec": {
   "when": "2026-12-30 05:45 IST",
   "criterion": "published, not Mock Test (22); full QS Format = content has qs-h AND Hindi (हिंदी) section AND FAQs",
