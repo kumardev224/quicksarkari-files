@@ -134,22 +134,21 @@ function boxes(o,order){var h='',any=false;order.forEach(function(k){if(o&&o[k]!
 function sum(o){var s=0;for(var k in o)s+=+o[k]||0;return s}
 function body(p){var a=A[p.a],s=st(a),h='';
   var main=boxes(p.v,p.v.SC!=null?['GEN','SC','BCA','BCB','EWS']:['GEN','DSC','OSC','BCA','BCB','EWS']);
-  h+='<div class="sec"><h4>Category-wise vacancy (वर्गवार पद)'+(p.a==='s13'?' – ESP/OSP sports quota':'')+'</h4>'+main+'</div>';
+  h+='<div class="sec"><h4>Category-wise vacancy (वर्गवार पद)'+(p.a==='s13'||p.a==='s12'?' – ESP/OSP sports quota':'')+'</h4>'+main+'</div>';
   if(p.e&&sum(p.e)) h+='<div class="sec"><h4>Ex-Servicemen (ESM) – '+sum(p.e)+'</h4>'+boxes(p.e,['GEN','DSC','OSC','BCA','BCB'])+'</div>';
   if(p.x&&sum(p.x)) h+='<div class="sec"><h4>Ex-Agniveer – '+sum(p.x)+'</h4>'+boxes(p.x,['GEN','DSC','OSC','BCA','BCB','EWS'])+'</div>';
   if(p.w&&Object.keys(p.w).length){var w=p.w;h+='<div class="sec"><h4>PwD (out of the total above)</h4><div class="grid">'+['VH','HH','OH','MD'].map(function(k){var v=w[k]||'–';if(v==='-')v='–';return '<div class="box'+(v==='0'||v==='–'?' z':'')+'"><span>'+k+'</span><b style="font-size:13px">'+esc(v)+'</b></div>'}).join('')+'</div></div>'}
-  h+='<div class="sec"><h4>Essential qualification (आवश्यक योग्यता)</h4><div class="q">'+esc(p.q||'As per advertisement')+'</div>'+(p.a!=='a09'&&p.a!=='pc'&&p.a!=='s13'?'<div class="note">Also for all posts: Hindi or Sanskrit as one of the subjects in Matric or higher education.</div>':'')+'</div>';
+  h+='<div class="sec"><h4>Essential qualification (आवश्यक योग्यता)</h4><div class="q">'+esc(p.q||'As per advertisement')+'</div>'+(p.a!=='a09'&&p.a!=='pc'&&p.a!=='s13'&&p.a!=='s12'?'<div class="note">Also for all posts: Hindi or Sanskrit as one of the subjects in Matric or higher education.</div>':'')+'</div>';
   h+='<div class="sec kv"><div><span>Pay scale</span>'+esc(p.pay||'As per advertisement')+'</div><div><span>Age limit</span>'+esc(p.age)+' (relaxation as per Haryana Govt. rules)</div><div><span>Application fee</span>'+esc(a.fee)+'</div><div><span>Notification date</span>'+a.pub+'</div><div><span>Apply dates</span>'+fd(a.start)+' to '+fd(a.end)+'</div>'+(p.g?'<div><span>Group</span>Group '+p.g+'</div>':'')+'</div>';
   if(!s.open){h+='<div class="sec"><h4>Current stage (as on '+UPD+')</h4><div class="stage">'+(p.ex?'<b>This post: </b>'+esc(/^\d/.test(p.ex)?'Written exam on '+p.ex+' (tentative)':p.ex)+'<br>':'')+esc(a.stage)+'</div></div>'}
   if(p.note) h+='<div class="note">Note: '+esc(p.note)+'</div>';
-  if(a.note&&p.note==null&&false) h+='';
   h+='<div class="sec btns" style="margin-top:10px">';
   if(s.c==='live'&&a.apply) h+='<a class="btn g" href="'+a.apply+'" target="_blank" rel="noopener">Apply Online</a>';
   h+='<a class="btn" href="'+a.post+'" target="_blank" rel="noopener">Full Details on QuickSarkari</a>';
   if(a.pdf) h+='<a class="btn o" href="'+a.pdf+'" target="_blank" rel="noopener">Notification PDF</a>';
   h+='</div>';return h}
 function row(p,i){var a=A[p.a],s=st(a);
-  return '<div class="card" data-i="'+i+'"><div class="head"><div class="l"><div class="post">'+esc(p.p)+'</div><div class="dept">'+esc(p.d)+'</div><div class="meta">Advt. '+a.no+' · Cat. '+esc(p.c)+(p.g?' · Group '+p.g:'')+(p.pay?' · '+esc(p.pay):'')+'</div><div class="chips">'+p.lv.map(function(l){return '<span class="chip">'+esc(l)+'</span>'}).join('')+'<span class="pill p-'+s.c+'" style="margin-top:0">'+s.t+'</span></div><div class="more">View vacancy & qualification ▾</div></div><div class="num"><b>'+fmt(p.t)+'</b><span>Posts</span></div></div><div class="body"></div></div>'}
+  return '<div class="card" data-i="'+i+'"><div class="head"><div class="l"><div class="post">'+esc(p.p)+'</div><div class="dept">'+esc(p.d)+'</div><div class="meta">Advt. '+a.no+' · Cat. '+esc(p.c)+(p.g?' · Group '+p.g:'')+(p.pay?' · '+esc(p.pay):'')+'</div><div class="chips">'+p.lv.map(function(l){return '<span class="chip">'+esc(l)+'</span>'}).join('')+'<span class="pill p-'+s.c+'" style="margin-top:0">'+s.t+'</span></div><div class="more">View vacancy and qualification ▾</div></div><div class="num"><b>'+fmt(p.t)+'</b><span>Posts</span></div></div><div class="body"></div></div>'}
 var res=[],shown=0,STEP=40;
 function apply(){var q=$('hsf-q').value.trim().toLowerCase(),k=$('hsf-a').value,l=$('hsf-l').value,s=$('hsf-s').value,d=$('hsf-d').value,o=$('hsf-o').value;
   var words=q?q.split(/\s+/):[];
@@ -166,7 +165,7 @@ function apply(){var q=$('hsf-q').value.trim().toLowerCase(),k=$('hsf-a').value,
   shown=0;$('hsf-list').innerHTML=res.length?'':'<div class="empty">No post found. Try another word or reset the filters.</div>';more()}
 function more(){var h='';res.slice(shown,shown+STEP).forEach(function(i){h+=row(D.posts[i],i)});$('hsf-list').insertAdjacentHTML('beforeend',h);shown+=STEP;$('hsf-more').style.display=shown<res.length?'block':'none'}
 $('hsf-list').addEventListener('click',function(e){if(e.target.closest('a'))return;var hd=e.target.closest('.head');if(!hd)return;var c=hd.parentNode,b=c.querySelector('.body');
-  if(!b.innerHTML)b.innerHTML=body(D.posts[+c.getAttribute('data-i')]);c.classList.toggle('open');c.querySelector('.more').textContent=c.classList.contains('open')?'Hide details ▴':'View vacancy & qualification ▾'});
+  if(!b.innerHTML)b.innerHTML=body(D.posts[+c.getAttribute('data-i')]);c.classList.toggle('open');c.querySelector('.more').textContent=c.classList.contains('open')?'Hide details ▴':'View vacancy and qualification ▾'});
 $('hsf-more').addEventListener('click',more);
 var tmr;$('hsf-q').addEventListener('input',function(){clearTimeout(tmr);tmr=setTimeout(apply,200)});
 ['hsf-l','hsf-s','hsf-d','hsf-o'].forEach(function(id){$(id).addEventListener('change',apply)});

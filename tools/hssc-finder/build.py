@@ -34,6 +34,9 @@ advts+= [
    stage='Physical tests: PMT of remaining male candidates 02–07.01.2027 and PST 01–07.01.2027 (Male GD and GRP). Female candidates schedule to come.',age='18-25 years',fee='No fee'),
  dict(k='s13',no='13/2024',title='HSSC Sports Quota Group C (Advt 13/2024)',total=369,year=2024,pub='16.08.2024',start='2024-08-24',end='2024-09-06',post=QS+'hssc-advt-13-2024-sports-quota-group-c-recruitment/',
    stage='Physical tests going on as per HSSC notices; Deputy Ranger PST held 23–29.11.2026.',age='As per post',fee='No fee'),
+ dict(k='s12',no='12/2024',title='HSSC TGT Physical Education Sports Quota (Advt 12/2024)',total=76,year=2024,pub='16.08.2024',start='2024-08-24',end='2024-09-06',post=QS+'hssc-tgt-physical-education-advt-12-2024/',
+   stage='Written exam (OMR) on 30.01.2027 (Saturday) as per the HSSC tentative schedule of 01.12.2026. Admit card to come.',age='18-42 years',
+   fee='General: Rs 150 (Male), Haryana female Rs 75; SC/BC/EWS of Haryana: Male Rs 35, Female Rs 18; PwD/ESM of Haryana: no fee'),
 ]
 EXAM={('b04',8):'16.01.2027',('b04',2):'17.01.2027',('b04',7):'23.01.2027',('b04',1):'24.01.2027',('b04',3):'13.02.2027',
       ('b02',4):'14.02.2027',('b02',10):'20.02.2027',('b02',2):'21.02.2027',('b02',5):'28.02.2027'}
@@ -94,6 +97,9 @@ for x in s13.parse('/tmp/h26/0c320101.txt'):
     c=x['c']; v=dict(GEN=c['GEN'],SC=c['SC'],BCA=c['BCA'],BCB=c['BCB'],EWS=c['EWS'])
     age=re.split(r'\s*\(On the first',x['age'])[0].replace('yrs.','years').replace('yrs','years').strip(' .')
     add('s13',x['cat'],None,x['dept'],x['post'],re.sub(r'^[-\s]+','',x['pay']).rstrip('.'),x['total'],v,{},{},{},x['qual'],age,'ESP/OSP sports quota')
+q12='1. Graduate with Bachelor of Physical Education (B.P.Ed.) or Diploma in Physical Education (D.P.Ed) or its equivalent from a recognized university. 2. Certificate of having qualified Haryana Teacher Eligibility Test (HTET)/ School Teachers Eligibility Test (STET) in Physical Education Subject; and 3. Hindi or Sanskrit as one of the subject in Matric or Hindi as one of the subject in Higher Education. Note: Elementary Education, Haryana has given exemption from HTET/STET with the condition that the selected candidate must pass HTET/STET within 3 years of selection (on probation till then). Valid Sports Gradation Certificate (Type A, B or C) required.'
+for c,p,v in [('1','TGT (Physical Education) Rest of Haryana (Male)',[22,9,8,5,5]),('2','TGT (Physical Education) Rest of Haryana (Female)',[9,5,4,3,3]),('3','TGT (Physical Education) Mewat Cadre (Male)',[1,1,0,0,0]),('4','TGT (Physical Education) Mewat Cadre (Female)',[1,0,0,0,0])]:
+    add('s12',c,None,'Elementary Education, Haryana',p,'FPL-7, C-1 (Rs 44,900)',sum(v),dict(zip(['GEN','SC','BCA','BCB','EWS'],v)),{},{},{},q12,'18-42 years','ESP/OSP sports quota')
 # levels
 def levels(q):
     t=q.lower(); t=re.sub(r'(hindi|sanskrit)[^.;]{0,80}?(matric\w*|higher education)','',t)
