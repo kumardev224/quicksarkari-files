@@ -12,4 +12,4 @@ window.HSLINKSPEC=function(sp,slug){const P=window.HSP,U=s=>'https://quicksarkar
 sp.links=sp.links.map(l=>l[1]=='Official Website'?[l[0],l[1],'https://hssc.gov.in/advertisement']:l);
 const tbl={title:`HSSC Recruitment 2027: All ${N} Advertisements (01.01.2027)`,head:['Advertisement','Posts','Main Posts'],rows:P.map(p=>[p[3]==slug?`<strong>Advt. ${p[4]} (this post)</strong>`:`<a href="${U(p[3])}">HSSC Advt. ${p[4]}</a>`,p[5],p[6]]).concat([['<strong>Total</strong>',`<strong>${tot}</strong>`,'Apply online from 11.01.2027 (last date 23.01.2027; Police SI 25.01.2027)']])};
 sp.tables=sp.tables.filter(t=>!/All \d+ Advertisements/.test(t.title)).concat([tbl]);
-sp.related=sp.related.filter(r=>!hs.includes(r[0])).slice(0,2).concat(P.filter(p=>p[3]!=slug).map(p=>[U(p[3]),p[7]+' – '+p[5]+' Posts']));return sp};
+const F='https://quicksarkari.com/hssc-recruitment-finder/';sp.related=[[F,'HSSC Recruitment Finder: Search Vacancy and Qualification of All HSSC Posts']].concat(sp.related.filter(r=>!hs.includes(r[0])&&r[0]!=F).slice(0,2)).concat(P.filter(p=>p[3]!=slug).map(p=>[U(p[3]),p[7]+' – '+p[5]+' Posts']));return sp};
