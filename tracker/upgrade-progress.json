@@ -5370,7 +5370,8 @@
   "CG High Court PDF links carry time-limited tokens; take fresh ones from recruithc3.php.",
   "01.01.2027 batch 10: resTab spec key = raw HTML table just above Important Links. /home/claude/mm.py makes one montage of several PDF pages. Lint: Post Name cells = name only (no codes/Advt. in brackets), Vacancy = number only; when the number is not given use an 'Eligibility Point | Detail' table (4042) - 23369 Federal Bank 2026 can be rebuilt the same way.",
   "RPSC results page https://rpsc.rajasthan.gov.in/viewcommon?Slice=RL needs ~6-9 s to load: read .release-row; https://rpsc.rajasthan.gov.in/results is a 404 now. MHSRB list: mhsrb.telangana.gov.in/Home. BEML results: www.bemlindia.in/careers/. wcr.indianrailways.gov.in opens blank and its PDFs give 404 in relay. bombayhighcourt.nic.in does not open.",
-  "01.01.2027 batch 11: link check must be SERIAL (38 parallel requests gave HTTP 500 on quicksarkari.com). rrcjaipur.in/Notice?a=Advt-Id-NN gives all notices of an advt. oftr.formflix.org/trade-test-result = HVF lists. SSC notice URLs get overwritten by the next year's file (Notice_of_adv_cgl_2025.pdf now opens the 2026 notice) - check first page. engineer:0 photo = people digging, avoid; engineer:7 = factory. Pay-level rows: head 'Pay Level' not 'Post Name'. DRM/RRC panels: merge into one branded PDF + official links."
+  "01.01.2027 batch 11: link check must be SERIAL (38 parallel requests gave HTTP 500 on quicksarkari.com). rrcjaipur.in/Notice?a=Advt-Id-NN gives all notices of an advt. oftr.formflix.org/trade-test-result = HVF lists. SSC notice URLs get overwritten by the next year's file (Notice_of_adv_cgl_2025.pdf now opens the 2026 notice) - check first page. engineer:0 photo = people digging, avoid; engineer:7 = factory. Pay-level rows: head 'Pay Level' not 'Post Name'. DRM/RRC panels: merge into one branded PDF + official links.",
+  "Batch 12: scanned layered PDFs: take the jbig2 mask with pymupdf, deskew, remove table lines (OpenCV), tesseract psm 6 + second digit-only pass on the number column (agreement 99%+). Big lists (>3000 rows): keep data as data/*.txt in repo and load it in the widget from jsdelivr@sha with raw.githubusercontent fallback. Every post needs 'other' in fresh specs."
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt",
@@ -5417,40 +5418,12 @@
    "why": "BSF Engg Setup: official 2024 Group-C advt on rectt.bsf.gov.in returns 403 to .org fetch; try in-page fetch from a tab on rectt.bsf.gov.in"
   },
   "22123 HSSC CET Exam Date news post (proposed months Sept-Nov 2026, outdated) - needs current facts / user decision; skipped 24.12",
-  {
-   "id": 310,
-   "why": "RRB Technician CEN 02/2025 notification not reachable (rrbbnc.gov.in reset/denied; rrbcdg/rrbchennai cert errors). Retry later or ask user for PDF. Result post 18029 exists (Gr-3 29.05.2026). Gr-III CBT 06-10.03.2026, Gr-I 13.03.2026."
-  },
-  {
-   "id": 6317,
-   "why": "BSNL SET answer key release date unknown and ibtexamination link now 404; notification facts gathered (120 posts T95/F25, fee 2500/1250, age 21-30, last date ext 30.04.2026, CBT 05.07.2026). Retry when answer key date / result known."
-  },
-  {
-   "id": 9535,
-   "why": "CSU Delhi Advt 01/2026 (Adarsh scheme): sanskrit.nic.in not reachable in browser (24.12 23:00) — cannot check later stages; notification PDF at quicksarkari uploads 2026/01. Retry."
-  },
-  {
-   "id": 13674,
-   "why": "13674 UPSC NDA (II) 2026 key: written result (Oct 2026) has no post on site — asked user whether to add result post; upgrade key post after."
-  },
   8376,
   21949,
   1421,
   1417,
   22688,
   16100,
-  {
-   "id": 24409,
-   "note": "KEA CAR/DAR key: later stages missed (district provisional lists 21.09.2026, PST/ET call letters 28.10.2026, cetonline.karnataka.gov.in/kea/apcrpc.aspx); key link was third-party karnatakahelp.in"
-  },
-  {
-   "id": 12418,
-   "note": "UPSSSC Lower PCS 07-Exam/2026: notification link points to the post itself; get official advt PDF from upsssc.gov.in/AllNotifications.aspx"
-  },
-  {
-   "id": 39642,
-   "note": "TNPSC CTS Diploma/ITI key (Notif 06/2026): no notification PDF on site; tnpsc.gov.in Notification.aspx shows old list - find 06/2026 PDF"
-  },
   {
    "id": 39932,
    "note": "NIFTEE — merge/URL change waiting for user decision"
@@ -6639,7 +6612,7 @@
   "17620": "RBI Assistant mains result: RBI opportunities page shows CAPTCHA; check for LPT/final result with RBI group",
   "20229": "NEET PG result: natboard.edu.in Cloudflare check 26.12; retry later"
  },
- "paused": "Batch 11 closed 01.01.2027 (53 posts; specs b11*.js). Latest Jobs finished (9 left are skip/deferred: 30656,37748,37745,37711,1105,35884,35175,30647,24153). Next (batch 12): Admit Card queue, then Answer Key, Result. Still old format in Result queue: 22752, 22748, 19543, 20842, 22541.",
+ "paused": "01.01.2027: batch 12 closed (39 Admit Card + 13 Answer Key = 52 posts, QA ok, 46 relay copies deleted). Admit Card and Answer Key queues finished. Next: batch 13 = Result queue (230), newest first. Left: Result 230, Admission 36, Syllabus 51, Calendar 23, Education News 96, Others 98, Jobs 13 set aside = 547.",
  "scan_30dec": {
   "when": "2026-12-30 05:45 IST",
   "criterion": "published, not Mock Test (22); full QS Format = content has qs-h AND Hindi (हिंदी) section AND FAQs",
@@ -6663,5 +6636,6 @@
   },
   "note": "Earlier note \"Latest Jobs queue finished\" was wrong: 599 Latest Jobs posts (incl. 22 Dec batch made before the 23.12 format) still lack Hindi/FAQs. Recompute the list in seed with this criterion before each night run."
  },
- "method_30dec": "tools/upg2.js: _up(id,spec) parses the old post, rebuilds full QS Format, keeps modified date. Official PDFs: curl from quicksarkari.org/.com works in workspace; other sites via .org qs/v1/fetch as stg_ file, then delete. Hindi scans: tesseract hin."
+ "method_30dec": "tools/upg2.js: _up(id,spec) parses the old post, rebuilds full QS Format, keeps modified date. Official PDFs: curl from quicksarkari.org/.com works in workspace; other sites via .org qs/v1/fetch as stg_ file, then delete. Hindi scans: tesseract hin.",
+ "nabard_retry": "Post 9243: nabard.org still HTTP 503 on 01.01.2027; add select / wait list PDFs and search box when it opens"
 }
