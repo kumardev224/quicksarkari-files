@@ -1,7 +1,7 @@
 // Upgrade-queue helpers. .com tab: await _boot(); then _rdc([ids]), go(id,spec) (results in _R). .org tab: await _bootOrg(); then _stg({key:url}), _get(url,name), _clr().
 const RAW='https://raw.githubusercontent.com/kumardev224/quicksarkari-files/main/';
 window._nonce=async()=>{window._n=await fetch('/wp-admin/admin-ajax.php?action=rest-nonce').then(r=>r.text());return _n};
-window.O='https://quicksarkari.org/wp-content/uploads/2026/12/';window.U='https://quicksarkari.com/wp-content/uploads/2026/';
+window.O='https://quicksarkari.org/wp-content/uploads/2027/01/';window.U='https://quicksarkari.com/wp-content/uploads/2026/';
 window._boot=async function(){await _nonce();for(const f of ['qs.js','upg2.js'])(0,eval)(await fetch(RAW+'tools/'+f+'?'+Date.now()).then(r=>r.text()));
  window._R=[];window._all=[];const pg=async p=>{const r=await fetch('/wp-json/wp/v2/posts?per_page=100&page='+p+'&orderby=id&order=desc&_fields=id,slug,title,categories,date',{headers:{'X-WP-Nonce':_n}});let j;try{j=await r.json()}catch(e){j=0}if(!Array.isArray(j)){await new Promise(z=>setTimeout(z,2500));return pg(p)}j.forEach(x=>_all.push({id:x.id,s:x.slug,t:x.title.rendered,c:x.categories,d:x.date}));return +r.headers.get('X-WP-TotalPages')};
  const n=await pg(1),q=[];for(let p=2;p<=n;p++)q.push(p);await Promise.all([1,2,3].map(async()=>{while(q.length)await pg(q.shift())}));return [typeof QS,typeof _up,_all.length].join()};
@@ -23,7 +23,7 @@ window._clr=async()=>{const r=[];for(const i of _S)r.push(await _del(i));_S=[];r
 window._upO=async a=>{const o=[];for(const n of a)o.push(await _get('https://raw.githubusercontent.com/kumardev224/quicksarkari-files/main/2026/12/'+n+'_QuickSarkari.pdf',n+'_QuickSarkari.pdf'));return o.join('\n')};
 
 // extras (31.12.2026)
-window.G=RAW+'tools/';window._Q=n=>O+n+'_QuickSarkari.pdf';
+window.D='https://quicksarkari.org/wp-content/uploads/2026/';window.G=RAW+'tools/';window._Q=n=>O+n+'_QuickSarkari.pdf';
 window._ws=async(sha,n)=>{const r=await fetch('https://raw.githubusercontent.com/kumardev224/quicksarkari-files/'+sha+'/tools/widgets/'+n+'.html');if(!r.ok)throw n;return r.text()};
 // _fim(postId, imgName[, sha]): upload img/<name>.webp from the repo to the media library, set it as featured image, keep the modified date
 window._fim=async(id,n,sha)=>{const H={'X-WP-Nonce':_n},u='https://raw.githubusercontent.com/kumardev224/quicksarkari-files/'+(sha||'main')+'/img/'+n+'.webp';
@@ -38,3 +38,9 @@ window._fim=async(id,n,sha)=>{const H={'X-WP-Nonce':_n},u='https://raw.githubuse
  return id+' '+(a.modified===p.modified)+' '+a.modified+' fi'+a.featured_media+' c'+a.categories+' '+a.link};
 // _cnt(from,to): scan pages of 50 posts for old-format posts into _rem
 window._cnt=async(a,b)=>{const q=[];for(let i=a;i<=b;i++)q.push(i);await Promise.all([1,2,3,4].map(async()=>{while(q.length){const g=q.shift();const r=await fetch('/wp-json/wp/v2/posts?per_page=50&page='+g+'&context=edit&_fields=id,content,categories',{headers:{'X-WP-Nonce':_n}}).then(r=>r.json()).catch(e=>0);if(!Array.isArray(r))continue;for(const p of r){_rem.n++;if(p.categories.includes(22))continue;const c=p.content.raw;if(!(/qs-h/.test(c)&&/हिंदी/.test(c)&&/FAQ/.test(c)))_rem.ids.push([p.id,p.categories])}}}))};
+// run a spec file from a commit
+window._run=async(sha,n)=>{_R=[];const t=await (await fetch('https://raw.githubusercontent.com/kumardev224/quicksarkari-files/'+sha+'/tools/specs/'+n+'.js')).text();const F=Object.getPrototypeOf(async function(){}).constructor;try{await (new F(t))()}catch(e){_R.push('ERR '+e)}return _R.join('\n')};
+window._rd3=async ids=>(await _rdc(ids)).replace(/• Also (Read|Check).*|^Also (Read|Check).*$/gm,'');
+window._lt=async(ids)=>{let o=[];for(const i of ids){const p=await fetch('/wp-json/wp/v2/posts/'+i+'?_fields=link,title,content').then(r=>r.json());const d=document.createElement('div');d.innerHTML=p.content.rendered;const t=[...d.querySelectorAll('table')].map(x=>x.innerText.replace(/\s*\n\s*/g,' ').replace(/\s+/g,' ')).join('\n');o.push('### '+i+' '+p.link+' '+p.title.rendered+'\n'+[...d.querySelectorAll('p')].slice(0,4).map(x=>x.innerText).join(' ').slice(0,600)+'\n'+t.slice(0,1500))}return o.join('\n')};
+// title search in the loaded post list
+window._ts=(...a)=>a.map(q=>q+': '+_all.filter(p=>p.t.toLowerCase().includes(q.toLowerCase())&&!p.c.includes(22)).slice(0,10).map(p=>p.id+' c'+p.c.join('/')+' '+p.t.slice(0,70)).join(' | ')).join('\n');
