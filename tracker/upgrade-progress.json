@@ -4963,7 +4963,9 @@
   "31.12 batch 8: old short-layout posts (no Overview section) need spec keys fresh:true + overview:[[k,v]] (upg2.js builds from the spec only). District court old notices: <site>/past-notices/recruitments/ in the browser. RRC Secunderabad (SCR): https://203.153.33.92/Act_Apprenitce.htm, relay works with http://. AIIMS: https://aiimsexams.ac.in/result/<advt id> gives signed PDF links, relay works. NTPC careers: pdf_viewer page -> serve_pdf.php?token= link, relay works. Always check facts typed in specs against post text / PDF before running (SSB heights differ post-wise).",
   "stg keys must be unique: an old stg_up_<key>.pdf makes WP save -1 and stg.sh then reads the OLD file.",
   ".txt/.json uploads are not allowed on .com; big search data stays inline: tools/listbox3.py.",
-  "CG High Court PDF links carry time-limited tokens; take fresh ones from recruithc3.php."
+  "CG High Court PDF links carry time-limited tokens; take fresh ones from recruithc3.php.",
+  "01.01.2027 batch 10: resTab spec key = raw HTML table just above Important Links. /home/claude/mm.py makes one montage of several PDF pages. Lint: Post Name cells = name only (no codes/Advt. in brackets), Vacancy = number only; when the number is not given use an 'Eligibility Point | Detail' table (4042) - 23369 Federal Bank 2026 can be rebuilt the same way.",
+  "RPSC results page https://rpsc.rajasthan.gov.in/viewcommon?Slice=RL needs ~6-9 s to load: read .release-row; https://rpsc.rajasthan.gov.in/results is a 404 now. MHSRB list: mhsrb.telangana.gov.in/Home. BEML results: www.bemlindia.in/careers/. wcr.indianrailways.gov.in opens blank and its PDFs give 404 in relay. bombayhighcourt.nic.in does not open."
  ],
  "corrections": [
   "38279 AIIMS Bibinagar: age cut-off date was wrong (04.01.2027), corrected to 18.01.2027 per advt",
@@ -5208,6 +5210,10 @@
   {
    "id": 23369,
    "why": "Federal Bank Sales Officer: private bank, vacancy number not given, closed 31.08.2026 - cannot be filled properly."
+  },
+  {
+   "id": 5171,
+   "why": "Bandhan Bank Recruitment 2025: private bank, general join-our-team page, no official advertisement, vacancies or dates to fill."
   }
  ],
  "followup_rootOk": [
@@ -5326,7 +5332,6 @@
  "pending_events": [
   "29.12.2026 10:00: NPCIL MAPS Kalpakkam (post 40854) apply link on npcilcareers.co.in + detailed advt -> replace previous-notification fee/age/qualification, set Apply (Active), Telegram",
   "UP HJS 2026 post 40864: detailed advertisement (syllabus, how to apply) due - check allahabadhighcourt.in recruitment page; apply 15.02.2027-15.03.2027 -> Apply (Active) + Online Form Started + Telegram; syllabus post needed when detailed advt comes",
-  "21484 RPSC JLO: news sites say model key 10.08.2026 and interview result 23.09.2026 (36 qualified); rpsc.rajasthan.gov.in down 24.12 - verify on RPSC and add result stage (small recruitment: same post, cat Result, modified kept)",
   "PSTET 2025: Final Revised answer key 13.08.2026 found during 9953 upgrade (added, modified kept); result post 12588 may need check for revised result",
   {
    "post": 41121,
@@ -5930,6 +5935,22 @@
   {
    "what": "AP Civil Judge LDCE 20.02.2027",
    "added": "2027-01-01"
+  },
+  {
+   "what": "3685 RPSC JLO: interview dates awaited (36 qualified 23.09.2026); final result -> same post",
+   "added": "2027-01-01"
+  },
+  {
+   "what": "3652 HPRCA Advt 3/2025: results of post codes 25005, 25006, 25007, 25009, 25011 awaited on hprca.hp.gov.in/result -> update same post",
+   "added": "2027-01-01"
+  },
+  {
+   "what": "3544 NIT Kurukshetra Advt 21/2025: written test date awaited (nitkkr.ac.in/jobs-nit-kkr); 4060 NIT Jalandhar: Stage 2/3 result awaited",
+   "added": "2027-01-01"
+  },
+  {
+   "what": "New notices for the daily chat: RPSC Deputy Commandant 2025 and Vice Principal ITI 2024 merit lists (30.12.2026), RPSC AE Mains (28.12.2026), RPSC RAS 2026 mains (21.12.2026), TNUSRB SI 2025 written marks out, CV-PMT 4th week Jan 2027, MHSRB Assistant Professor Non-Medical PML (22.12.2026, objections from 28.12)",
+   "added": "2027-01-01"
   }
  ],
  "remaining_25dec": {
@@ -6181,7 +6202,7 @@
   "17620": "RBI Assistant mains result: RBI opportunities page shows CAPTCHA; check for LPT/final result with RBI group",
   "20229": "NEET PG result: natboard.edu.in Cloudflare check 26.12; retry later"
  },
- "paused": "Batch 9 closed 01.01.2027 (51 posts; specs b9*.js). Next: Latest Jobs 6325, 1364, 6266, 6258, 6242, 6210, 6177, 6145, 4390, 6057, 6041, 1385, 5946, 5925, 5899, 5890, 5883, 5867, 5687, 5616, 5581, 5468, 5361, 5264 ...",
+ "paused": "Batch 10 closed 01.01.2027 (49 posts; specs b10*.js). Next (batch 11), Latest Jobs: 3509, 3500, 3332, 3293, 3278, 3171, 3004, 2987, 2977, 2911, 2894, 2867, 2853, 2830, 2795, 2761, 2750, 2739, 2664, 2628, 2608, 2546, 2556, 2508, 2136, 2082, 1161, 1477, 1761, 1509, 1443, 1357, 1294, 1208, 1150, 1134, 1122, 919, 911, 812, 734, 717, 708, 660, 647, 588, 499, 480, 423, 397, 370, 280, 181, 171, 23369. Then Admit Card.",
  "scan_30dec": {
   "when": "2026-12-30 05:45 IST",
   "criterion": "published, not Mock Test (22); full QS Format = content has qs-h AND Hindi (हिंदी) section AND FAQs",
