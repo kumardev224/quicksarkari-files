@@ -4,8 +4,8 @@ summary: मौसम विभाग के मुताबिक 3 जनव�
 cat: mausam
 district: 
 date: 2026-12-27 16:29
-updated: 2027-01-01 10:34
-sources: UNI|https://www.uniindia.com/north-india/weather-punjab-haryana-dense-fog-imd/290937;;India TV|https://www.indiatvnews.com/news/india/imd-weather-warning-heavy-rain-snow-likely-in-j-k-himachal-hail-forecast-in-punjab-uttarakhand-2026-12-26-1062892;;उदयपुर किरण|https://udaipurkiran.com/haryana-punjab-weather-rain-orange-alert-december-27-2026/;;ETV Bharat|https://www.etvbharat.com/hi/state/warning-issued-for-rain-and-hailstorms-in-haryana-today-alert-in-place-for-fog-and-intense-cold-over-the-next-5-days-hrs26122700469;;अमर उजाला|https://www.amarujala.com/haryana/hisar/fog-alert-in-haryana-rain-expected-until-the-28th-likely-to-prove-beneficial-for-crops-2026-12-27;;Aaj Samaaj|https://www.aajsamaaj.com/national/imd-weather-update-29-december-cold-day-conditions-in-himachal-fog-alert-in-delhi-punjab-haryana/548033/;;Khabar Fast|https://www.khabarfast.com/national-weather-update-fog-alert-issued-from-delhi-to-haryana-rain-snowfall-in-mountains-know-aaj-29-december-ka-mausam-here;;नवजीवन|https://www.navjivanindia.com/news/breaking-news-latest-news-update-todays-live-updates-29th-december-2026;;उदयपुर किरण (29 दिसंबर)|https://udaipurkiran.com/haryana-weather-cold-day-alert-seven-districts-december-29-2026/;;UNI (29 दिसंबर)|https://www.uniindia.com/north-india/weather-haryana-temps-drop/292828;;The Tribune|https://www.tribuneindia.com/news/chandigarh/cold-to-tighten-grip-on-chandigarh/;;अमर उजाला (30 दिसंबर)|https://www.amarujala.com/haryana/hisar/minimum-temperature-drops-to-8-degrees-due-to-snowfall-in-the-mountains-haryana-state-hit-by-cold-wave-hisar-news-c-21-hsr1020-1019076-2026-12-30;;News Nation|https://www.newsnationtv.com/india/kal-ka-mausam-30-december-2026-delhi-punjab-up-dense-fog-imd-alert-12960713;;Time TV (30 दिसंबर)|https://timetv.news/severe-cold-continues-in-haryana-mercury-drops-to-3-degrees-in-bhiwani/;;News24 (31 दिसंबर)|https://news24online.com/india/cold-wave-to-continue-across-north-india-on-new-years-eve-dense-fog-alert-in-several-states/967376;;NationPress (31 दिसंबर)|https://www.nationpress.com/national/delhi-shivers-at-28c-as-cold-wave-tightens;;IANS, Punjab Kesari English (1 जनवरी)|https://english.punjabkesari.com/india/delhi-ncr-begins-new-year-amid-biting-cold-fog-yellow-alert-issued-for-jan-3-4;;News24 (1 जनवरी)|https://news24online.com/photos/india/weather-today-january-1-2027-more-snowfall-looms-in-kashmir-himachal-on-new-years-day-cold-wave-fog-to-persist-over-delhi-ncr-up-punjab-haryana-check-full-imd-forecast-967618
+updated: 2027-01-01 18:35
+sources: UNI|https://www.uniindia.com/north-india/weather-punjab-haryana-dense-fog-imd/290937;;India TV|https://www.indiatvnews.com/news/india/imd-weather-warning-heavy-rain-snow-likely-in-j-k-himachal-hail-forecast-in-punjab-uttarakhand-2026-12-26-1062892;;उदयपुर किरण|https://udaipurkiran.com/haryana-punjab-weather-rain-orange-alert-december-27-2026/;;ETV Bharat|https://www.etvbharat.com/hi/state/warning-issued-for-rain-and-hailstorms-in-haryana-today-alert-in-place-for-fog-and-intense-cold-over-the-next-5-days-hrs26122700469;;अमर उजाला|https://www.amarujala.com/haryana/hisar/fog-alert-in-haryana-rain-expected-until-the-28th-likely-to-prove-beneficial-for-crops-2026-12-27;;Aaj Samaaj|https://www.aajsamaaj.com/national/imd-weather-update-29-december-cold-day-conditions-in-himachal-fog-alert-in-delhi-punjab-haryana/548033/;;Khabar Fast|https://www.khabarfast.com/national-weather-update-fog-alert-issued-from-delhi-to-haryana-rain-snowfall-in-mountains-know-aaj-29-december-ka-mausam-here;;नवजीवन|https://www.navjivanindia.com/news/breaking-news-latest-news-update-todays-live-updates-29th-december-2026;;उदयपुर किरण (29 दिसंबर)|https://udaipurkiran.com/haryana-weather-cold-day-alert-seven-districts-december-29-2026/;;UNI (29 दिसंबर)|https://www.uniindia.com/north-india/weather-haryana-temps-drop/292828;;The Tribune|https://www.tribuneindia.com/news/chandigarh/cold-to-tighten-grip-on-chandigarh/;;अमर उजाला (30 दिसंबर)|https://www.amarujala.com/haryana/hisar/minimum-temperature-drops-to-8-degrees-due-to-snowfall-in-the-mountains-haryana-state-hit-by-cold-wave-hisar-news-c-21-hsr1020-1019076-2026-12-30;;News Nation|https://www.newsnationtv.com/india/kal-ka-mausam-30-december-2026-delhi-punjab-up-dense-fog-imd-alert-12960713;;Time TV (30 दिसंबर)|https://timetv.news/severe-cold-continues-in-haryana-mercury-drops-to-3-degrees-in-bhiwani/;;News24 (31 दिसंबर)|https://news24online.com/india/cold-wave-to-continue-across-north-india-on-new-years-eve-dense-fog-alert-in-several-states/967376;;NationPress (31 दिसंबर)|https://www.nationpress.com/national/delhi-shivers-at-28c-as-cold-wave-tightens;;IANS, Punjab Kesari English (1 जनवरी)|https://english.punjabkesari.com/india/delhi-ncr-begins-new-year-amid-biting-cold-fog-yellow-alert-issued-for-jan-3-4;;News24 (1 जनवरी)|https://news24online.com/photos/india/weather-today-january-1-2027-more-snowfall-looms-in-kashmir-himachal-on-new-years-day-cold-wave-fog-to-persist-over-delhi-ncr-up-punjab-haryana-check-full-imd-forecast-967618;;The Hindu, KhanList (1 जनवरी)|https://khanlist.com/story/cold-weather-prevails-in-punjab-and-haryana-faridkot-reels-7145855b
 tags: मौसम, कोल्ड डे, कोहरा, हरियाणा, रेड अलर्ट, बारिश
 caption: सोनीपत में हाईवे पर कोहरा (फ़ाइल फोटो)
 image_alt: घने कोहरे में सुनसान दिखता हाईवे
@@ -27,6 +27,20 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 | 3 जनवरी | 21 डिग्री | 9 डिग्री | घना, येलो अलर्ट |
 | 4 जनवरी | 22 डिग्री | 10 डिग्री | घना, येलो अलर्ट |
 | 5 जनवरी | 22 डिग्री | 9 डिग्री | मध्यम |
+
+## 1 जनवरी की सुबह हिसार में 3.4 डिग्री
+
+मौसम विभाग के चंडीगढ़ केंद्र के मुताबिक शुक्रवार, 1 जनवरी को हरियाणा और पंजाब में ज़्यादातर जगह रात का पारा सामान्य के आसपास रहा। जिन शहरों के आंकड़े आए, उनमें हरियाणा में हिसार सबसे ठंडा रहा। पंजाब का फरीदकोट 1.2 डिग्री तक पहुंच गया।
+
+| जगह | 1 जनवरी का न्यूनतम तापमान |
+|---|---|
+| हिसार | 3.4 डिग्री |
+| करनाल, सिरसा | 3.8 डिग्री |
+| नारनौल | 4.6 डिग्री |
+| भिवानी | 5 डिग्री |
+| चंडीगढ़ | 6.8 डिग्री |
+| रोहतक | 7.2 डिग्री |
+| अंबाला | 7.4 डिग्री |
 
 ## 30 दिसंबर को सबसे ठंडे रहे भिवानी और रोहतक
 
