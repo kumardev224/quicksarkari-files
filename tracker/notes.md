@@ -41,3 +41,8 @@
 - HSSC 2027 posts 42865/42868/42871/42874/42877/42880/42883: each has an 'HSSC Recruitment 2027: All 7 Advertisements' table + related links to the other 6, added in-browser on 01.01.2027 (not in drafts). When rebuilding any of them from its draft, re-add that table and related list (and Official Website = hssc.gov.in/advertisement).
 - HSSC 2027 interlink now via tools/hssc2027-link.js (HSP list + HSLINKSPEC). Posts: 01 42865, 02 42868, 03 42871, 04 42874, 05 42877, 06 42880, 07 42883, 08 Craft Instructor 42886, 09 Haryana Police SI 42889 (apply till 25.01.2027, adv092027). For any new HSSC 2027 advt add a row to HSP and resave all with small:true.
 - MPPSC Asst Prof 2027 (post 42839): now 19 subjects, 889 posts (Advt 22/2026–40/2026; earlier post wrongly said /2027 — fixed). 15 new subject rows link to official mppsc PDFs (not branded; ~1.4 MB each, too heavy to move) — brand/upload later if wanted.
+
+## HSSC Recruitment Finder (page 42894, /hssc-recruitment-finder/) – 01.01.2027
+- Source + builder: tools/hssc-finder/ (build.py -> data.json; tpl.html; embed.html = style + markup + base64 script, no & in script). Rebuild, then replace the wp:html block of page 42894.
+- Covers 2027 Advt 01-09 and 02/2026, 04/2026 (+17A-E corrigendum, total 4441), Police Constable 01/2026, Sports 13/2024. Stage text for old advts in build.py (advts[].stage, EXAM group dates) - update when stages change / new HSSC advts come.
+- Linked from: 9 HSSC 2027 posts (related link via hssc2027-link.js), posts 9009, 9887, 7818, 12758, 3969 (Important Links row), tools hub 26006 (card).
