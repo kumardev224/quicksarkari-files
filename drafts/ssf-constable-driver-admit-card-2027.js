@@ -1,0 +1,22 @@
+window.SSFD=(function(){const R=QSB.red,B=x=>`<strong>${x}</strong>`;const O='https://quicksarkari.org/wp-content/uploads/2027/01/';
+function spec(){return{
+lu:`CRPF has sent the ${R('e-admit cards')} for the PET & PST of Constable Driver (Ordinary Grade) in the Secretariat Security Force (SSF), Examination-2024, to candidates by e-mail. PET & PST will be held from ${R('09.01.2027 to 11.01.2027')} at Group Centre, CRPF, Jharoda Kalan, New Delhi.`,
+luDate:'01.01.2027',k:'SSF Constable Driver Admit Card 2027',short:'SSF Constable Driver',
+intro:`The Central Reserve Police Force (CRPF), on the direction of the Ministry of Home Affairs, is conducting the recruitment of Constable Driver (Ordinary Grade) in the Secretariat Security Force (SSF) / Secretariat Security Organisation, Examination-2024. As per the CRPF notice dated 01.01.2027, the Physical Efficiency Test (PET) and Physical Standard Test (PST) will be held from 09.01.2027 to 11.01.2027 at Group Centre, CRPF, Jharoda Kalan, New Delhi – 110072. E-admit cards have already been sent to the e-mail IDs given by candidates in their application forms, and the venue, date and reporting time are printed on each e-admit card. Candidates who have not received the e-mail should check the spam folder and contact the CRPF recruitment helpline 011-26160255 on working days.`,
+ov:[['Stage','PET & PST'],['Dates',R('09–11.01.2027')],['Admit Card',R('Sent by E-mail')]],
+banner:['Central Reserve Police Force (CRPF) – for MHA','SSF Constable Driver Admit Card 2027','Constable Driver (Ordinary Grade), SSF Examination-2024','WWW.QUICKSARKARI.COM'],
+overview:[['Conducting Body','Central Reserve Police Force (CRPF), as directed by MHA'],['Force','Secretariat Security Force (SSF), Secretariat Security Organisation'],['Post Name','Constable Driver (Ordinary Grade)'],['Examination','SSF Examination-2024'],['Current Stage','PET & PST'],['PET & PST Dates','09.01.2027 to 11.01.2027'],['Venue','Group Centre, CRPF, Jharoda Kalan, New Delhi – 110072'],['Official Website','rect.crpf.gov.in']],
+dates:[['Admit Card Notice','01.01.2027'],[B('E-Admit Card'),R('Sent to registered e-mail')],[B('PET & PST'),R('09.01.2027 to 11.01.2027')],['Next Stage','Notify Soon']],
+fees:[['PET / PST','No fee']],
+age:'As per the SSF Constable Driver Examination-2024 notification of MHA',
+selTitle:'SSF Constable Driver Selection Stage',
+sel:[['Current','Physical Efficiency Test (PET) and Physical Standard Test (PST) at CRPF GC Jharoda Kalan'],['Next','Further stages as notified by CRPF on rect.crpf.gov.in']],
+stepsTitle:'How to Get the SSF Constable Driver Admit Card 2027',
+steps:['Open the e-mail ID you gave in your application form and look for the e-admit card mail from CRPF (check the Spam / Junk folder too).','Download the e-admit card and check the venue, date and reporting time.','Take a printout and carry it with a valid photo ID to Group Centre, CRPF, Jharoda Kalan, New Delhi on your date.','If you have not received the admit card, call the CRPF recruitment helpline 011-26160255 (Monday to Friday, 10:00 AM to 4:00 PM).'],
+links:[['PET & PST Admit Card Notice','Notice',O+'SSF_Constable_Driver_Exam_2024_PET_PST_Admit_Card_Notice_QuickSarkari.pdf'],['Official Website','Official Website','https://rect.crpf.gov.in/']],
+hiH:'SSF कांस्टेबल ड्राइवर एडमिट कार्ड 2027: हिंदी में जानकारी',
+hi:'गृह मंत्रालय के निर्देश पर CRPF सचिवालय सुरक्षा बल (SSF) में कांस्टेबल ड्राइवर (ऑर्डिनरी ग्रेड) परीक्षा-2024 की भर्ती करवा रहा है। इसका PET और PST 09.01.2027 से 11.01.2027 तक ग्रुप सेंटर, CRPF, झड़ौदा कलां, नई दिल्ली में होगा। ई-एडमिट कार्ड उम्मीदवारों के आवेदन में दिए गए ई-मेल पर भेज दिए गए हैं, जिन पर परीक्षा स्थल, तारीख और समय लिखा है। किसी समस्या के लिए हेल्पलाइन 011-26160255 (सोमवार से शुक्रवार, सुबह 10 से शाम 4 बजे) पर संपर्क करें।',
+other:[['Helpline','011-26160255 (Mon–Fri, 10:00 AM – 4:00 PM)'],['Admit Card Mode','E-mail only']],
+related:[['https://quicksarkari.com/ssf-tradesman-recruitment-2026/','SSF Tradesman Recruitment 2026']],
+faqs:[['When is the SSF Constable Driver PET & PST?','From 09.01.2027 to 11.01.2027.'],['Where will the PET & PST be held?','At Group Centre, CRPF, Jharoda Kalan, New Delhi.'],['How will I get the admit card?','CRPF has sent the e-admit card to the e-mail given in your application.'],['Which body is conducting this recruitment?','CRPF, as directed by the Ministry of Home Affairs.']],
+source:'CRPF notice dated 01.01.2027 on rect.crpf.gov.in.',checked:'01.01.2027'}}return{spec}})();
