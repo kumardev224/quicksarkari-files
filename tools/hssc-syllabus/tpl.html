@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HSSC Syllabus Finder</title>
+<meta name="claude:search" content="A searchable finder for the syllabus, exam pattern and selection process of Haryana Staff Selection Commission posts. Search a post or pick an advertisement, then open its group to see the weightage of each part, the full topic-wise syllabus, the exam pattern and the selection steps. Looks like a mobile study tool with cards and filters.">
+<style>
+#hsy{--navy:#0f2b4c;--orange:#f47a1f;--green:#1f9d55;--line:#e3e8ef;--soft:#f5f7fa;--ink:#1d2733;--mute:#5b6b7c;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Nirmala UI","Noto Sans Devanagari",Arial,sans-serif;color:var(--ink);max-width:980px;margin:0 auto;font-size:15px;line-height:1.55;overflow-x:hidden}
+#hsy *{box-sizing:border-box;min-width:0}
+#hsy .hero{background:var(--navy);color:#fff;border-radius:14px;padding:18px 18px 14px;border-top:5px solid var(--orange)}
+#hsy .hero h2{margin:0;font-size:22px;line-height:1.25;color:#fff}
+#hsy .hero .hi{margin:4px 0 0;color:#ffd7b8;font-size:14px}
+#hsy .stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+#hsy .stat{background:rgba(255,255,255,.1);border-radius:10px;padding:6px 12px;font-size:13px}
+#hsy .stat b{display:block;font-size:19px;color:#fff}
+#hsy .filters{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px;margin-top:14px}
+#hsy .filters label{font-size:12px;color:var(--mute);display:block}
+#hsy .filters input,#hsy .filters select{width:100%;padding:9px 10px;border:1px solid #cdd6e1;border-radius:8px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+#hsy .filters .wide{grid-column:1/-1}
+#hsy .bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin:12px 0 6px;font-size:14px}
+#hsy .reset{background:none;border:1px solid var(--navy);color:var(--navy);border-radius:8px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
+#hsy .card{border:1px solid var(--line);border-radius:12px;background:#fff;margin:8px 0;overflow:hidden}
+#hsy .head{padding:12px;cursor:pointer}
+#hsy .tl{display:flex;gap:8px;align-items:flex-start;justify-content:space-between}
+#hsy .gt{font-weight:700;color:var(--navy);font-size:15.5px;line-height:1.3}
+#hsy .adv{flex:0 0 auto;font-size:12px;font-weight:600;background:#fff1e6;color:#b4540c;border-radius:20px;padding:2px 9px;white-space:nowrap}
+#hsy .lv{font-size:13px;color:var(--mute);margin-top:2px}
+#hsy .pp{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}
+#hsy .pc{font-size:12px;background:#eef4fb;color:#24507d;border-radius:6px;padding:2px 7px}
+#hsy .pc.m{background:#fff3c4;color:#7a5200;font-weight:600}
+#hsy .wbar{display:flex;height:8px;border-radius:6px;overflow:hidden;margin-top:8px;background:#eef1f5}
+#hsy .wbar span{display:block;height:100%}
+#hsy .more{font-size:12.5px;color:var(--orange);font-weight:600;margin-top:7px}
+#hsy .body{display:none;border-top:1px solid var(--line);padding:12px;background:#fcfdfe}
+#hsy .card.open .body{display:block}
+#hsy h4{margin:14px 0 8px;font-size:14.5px;color:var(--navy)}
+#hsy h4:first-child{margin-top:0}
+#hsy .steps{list-style:none;margin:0;padding:0;counter-reset:s}
+#hsy .steps li{position:relative;padding:6px 0 6px 34px;border-left:2px solid #f9d9b8;margin-left:12px;font-size:14px}
+#hsy .steps li:before{counter-increment:s;content:counter(s);position:absolute;left:-13px;top:5px;width:24px;height:24px;border-radius:50%;background:var(--orange);color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
+#hsy .steps b{display:block;color:var(--navy)}
+#hsy .kv{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px}
+#hsy .kv div{background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:13.5px}
+#hsy .kv span{display:block;font-size:11.5px;color:var(--mute)}
+#hsy .parts{display:flex;flex-direction:column;gap:6px}
+#hsy .part{background:#fff;border:1px solid var(--line);border-radius:8px;padding:7px 10px;font-size:13.5px}
+#hsy .part .top{display:flex;justify-content:space-between;gap:8px;font-weight:600;color:var(--navy)}
+#hsy .part .top em{font-style:normal;color:#b4540c;white-space:nowrap}
+#hsy .part .tx{font-size:13px;color:var(--ink);margin-top:3px}
+#hsy .part .pb{height:6px;border-radius:4px;background:#eef1f5;margin-top:5px;overflow:hidden}
+#hsy .part .pb i{display:block;height:100%;background:var(--orange)}
+#hsy .syl{background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+#hsy .syl h5{margin:12px 0 4px;font-size:14px;color:#b4540c}
+#hsy .syl h5:first-child{margin-top:0}
+#hsy .syl p{margin:0 0 8px;font-size:14px;word-wrap:break-word}
+#hsy .syl.cut{max-height:520px;overflow:hidden;position:relative}
+#hsy .syl.cut:after{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;background:linear-gradient(rgba(255,255,255,0),#fff)}
+#hsy .tog{margin-top:6px;background:var(--navy);color:#fff;border:0;border-radius:8px;padding:8px 14px;font:inherit;font-size:13.5px;font-weight:600;cursor:pointer}
+#hsy .note{background:#fff8ef;border:1px solid #f9d9b8;border-radius:8px;padding:8px 10px;font-size:13.5px;margin-top:6px}
+#hsy .plist{display:flex;flex-direction:column;gap:4px}
+#hsy .plist div{display:flex;justify-content:space-between;gap:8px;font-size:13.5px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 10px}
+#hsy .plist small{display:block;color:var(--mute);font-size:12px}
+#hsy .plist b{white-space:nowrap;color:var(--navy)}
+#hsy .btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+#hsy .btn{display:inline-block;text-decoration:none;border-radius:8px;padding:8px 14px;font-size:13.5px;font-weight:600;background:var(--navy);color:#fff!important}
+#hsy .btn.o{background:var(--orange)}
+#hsy .btn.g{background:var(--green)}
+#hsy .loadmore{display:block;margin:12px auto;background:var(--orange);color:#fff;border:0;border-radius:10px;padding:10px 22px;font:inherit;font-weight:600;cursor:pointer}
+#hsy .empty{text-align:center;padding:30px 10px;color:var(--mute)}
+#hsy .foot{font-size:12.5px;color:var(--mute);margin-top:16px;border-top:1px solid var(--line);padding-top:10px}
+@media (max-width:480px){#hsy .hero h2{font-size:19px}}
+</style>
+</head>
+<body>
+<div id="hsy">
+  <div class="hero">
+    <h2>HSSC Syllabus Finder</h2>
+    <p class="hi">HSSC सिलेबस, परीक्षा पैटर्न और चयन प्रक्रिया – हर पोस्ट के लिए</p>
+    <div class="stats" id="hsy-stats"></div>
+  </div>
+  <div class="filters">
+    <div class="wide"><label for="hsy-q">Search your post (अपनी पोस्ट खोजें)</label><input id="hsy-q" type="search" placeholder="e.g. Patwari, Clerk, JE Civil, Pharmacist, Forest Guard, TGT Maths"></div>
+    <div><label for="hsy-a">Advertisement</label><select id="hsy-a"></select></div>
+    <div><label for="hsy-s">Syllabus</label><select id="hsy-s"><option value="">All</option><option value="y">Syllabus available</option><option value="n">Syllabus awaited</option></select></div>
+  </div>
+  <div class="bar"><div id="hsy-count"></div><button class="reset" id="hsy-reset" type="button">Reset</button></div>
+  <div id="hsy-list"></div>
+  <button class="loadmore" id="hsy-more" type="button">Show more</button>
+  <div class="foot">Syllabus, exam pattern and selection process are taken from the official HSSC advertisements. The weightage of each part is tentative and may vary, as HSSC says. Hindi portions are shown as printed in the advertisement. For vacancy and qualification, use the <a href="https://quicksarkari.com/hssc-recruitment-finder/">HSSC Recruitment Finder</a>.</div>
+</div>
+<script>
+(function(){
+var D=/*DATA*/null;
+var $=function(id){return document.getElementById(id)};
+var A={};D.advts.forEach(function(a){A[a.k]=a});
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function fmt(n){return Number(n).toLocaleString('en-IN')}
+function pd(s){var p=s.split('-');return new Date(+p[0],p[1]-1,+p[2])}
+var today=new Date();today.setHours(0,0,0,0);
+var COL=['#f47a1f','#1d6fb8','#1f9d55','#8e44ad','#c0392b','#16a085'];
+var G=D.groups,np=0,ns=0;G.forEach(function(g){np+=g.posts.length;if(g.secs.length)ns++});
+var advOrder=D.advts.map(function(a){return a.k});
+$('hsy-stats').innerHTML='<div class="stat"><b>'+D.advts.length+'</b>Advertisements</div><div class="stat"><b>'+fmt(np)+'</b>Post categories</div><div class="stat"><b>'+ns+'</b>Syllabus groups</div>';
+$('hsy-a').innerHTML='<option value="">All advertisements</option>'+D.advts.map(function(a){return '<option value="'+a.k+'">'+esc(a.no+' – '+a.title.replace(/ \(Advt [^)]*\)/,''))+'</option>'}).join('');
+function wbar(parts){var ps=parts.filter(function(p){return p[1]});if(!ps.length)return '';return '<div class="wbar">'+ps.map(function(p,i){return '<span style="width:'+p[1]+'%;background:'+COL[i%COL.length]+'"></span>'}).join('')+'</div>'}
+function match(g,w){if(!w.length)return [];var m=[];g.posts.forEach(function(p,i){var h=(p[1]+' '+p[3]+' cat '+p[0]).toLowerCase();if(w.every(function(x){return h.indexOf(x)>=0}))m.push(i)});return m}
+function head(g,m){var a=A[g.a];var shown=m.length?m.slice(0,6):g.posts.map(function(p,i){return i}).slice(0,6);
+  var rest=(m.length?m.length:g.posts.length)-shown.length;
+  return '<div class="head"><div class="tl"><div class="gt">'+esc(g.t)+'</div><span class="adv">Advt '+a.no+'</span></div>'+(g.lv?'<div class="lv">'+esc(g.lv)+'</div>':'')+
+  '<div class="pp">'+shown.map(function(i){return '<span class="pc'+(m.length?' m':'')+'">'+esc(g.posts[i][1])+'</span>'}).join('')+(rest>0?'<span class="pc">+'+rest+' more</span>':'')+'</div>'+wbar(g.parts)+
+  '<div class="more">'+(g.secs.length?'View syllabus, exam pattern and selection ▾':'View exam pattern and selection ▾')+'</div></div>'}
+function body(g){var a=A[g.a],ad=D.adv[g.pk]||{},h='';
+  var sel=(ad.sel||[]).slice();
+  if(g.phys){sel.splice(Math.min(3,sel.length),0,['Physical test (some posts)','Physical measurement / walking test as per the physical standards in the qualification of: '+g.phys.join(', ')+'.'])}
+  if(sel.length)h+='<h4>Selection process (चयन प्रक्रिया)</h4><ol class="steps">'+sel.map(function(s){return '<li><b>'+esc(s[0])+'</b>'+esc(s[1])+'</li>'}).join('')+'</ol>';
+  if(ad.pat)h+='<h4>Exam pattern (परीक्षा पैटर्न)</h4><div class="kv">'+ad.pat.map(function(s){return '<div><span>'+esc(s[0])+'</span>'+esc(s[1])+'</div>'}).join('')+'</div>';
+  if(g.parts.length){h+='<h4>Parts and weightage</h4><div class="parts">'+g.parts.map(function(p,n){var t=p[0].trim(),hd,tx='';if(t.length<=80){hd=t}else{hd='Part '+(n+1);tx=t}
+    return '<div class="part"><div class="top"><span>'+esc(hd)+'</span>'+(p[1]?'<em>'+p[1]+'%</em>':'')+'</div>'+(tx?'<div class="tx">'+esc(tx)+'</div>':'')+(p[1]?'<div class="pb"><i style="width:'+p[1]+'%"></i></div>':'')+'</div>'}).join('')+'</div>'}
+  if(g.secs.length){var big=g.secs.length>12;h+='<h4>Detailed syllabus (विस्तृत सिलेबस)</h4><div class="syl'+(big?' cut':'')+'">'+g.secs.map(function(s){return s[0]==='h'?'<h5>'+esc(s[1])+'</h5>':'<p>'+esc(s[1])+'</p>'}).join('')+'</div>'+(big?'<button type="button" class="tog">Show full syllabus</button>':'')}
+  if(g.note)h+='<div class="note">'+esc(g.note)+'</div>';
+  h+='<h4>Posts in this group ('+g.posts.length+')</h4><div class="plist">'+g.posts.map(function(p){return '<div><span>'+esc(p[1])+'<small>Cat. '+esc(p[0])+' · '+esc(p[3])+'</small></span><b>'+fmt(p[2])+'</b></div>'}).join('')+'</div>';
+  h+='<div class="btns"><a class="btn" href="'+a.post+'" target="_blank" rel="noopener">Full Details on QuickSarkari</a>'+(a.pdf?'<a class="btn o" href="'+a.pdf+'" target="_blank" rel="noopener">Notification PDF</a>':'')+'<a class="btn g" href="https://quicksarkari.com/hssc-recruitment-finder/" target="_blank" rel="noopener">Vacancy and Qualification</a></div>';
+  return h}
+var res=[],shown=0,STEP=20;
+function apply(){var q=$('hsy-q').value.trim().toLowerCase(),k=$('hsy-a').value,s=$('hsy-s').value;var w=q?q.split(/\s+/):[];
+  res=[];G.forEach(function(g,i){if(k&&g.a!==k)return;if(s==='y'&&!g.secs.length)return;if(s==='n'&&g.secs.length)return;
+    var m=match(g,w);if(w.length){var t=(g.t+' '+g.lv).toLowerCase();if(!m.length&&!w.every(function(x){return t.indexOf(x)>=0}))return}
+    res.push([i,m])});
+  var c=0;res.forEach(function(r){c+=r[1].length||G[r[0]].posts.length});
+  $('hsy-count').innerHTML='<b>'+res.length+'</b> syllabus groups · <b>'+fmt(c)+'</b> post categories';
+  shown=0;$('hsy-list').innerHTML=res.length?'':'<div class="empty">No post found. Try another word or reset.</div>';more()}
+function more(){var h='';res.slice(shown,shown+STEP).forEach(function(r){h+='<div class="card" data-i="'+r[0]+'">'+head(G[r[0]],r[1])+'<div class="body"></div></div>'});$('hsy-list').insertAdjacentHTML('beforeend',h);shown+=STEP;$('hsy-more').style.display=shown<res.length?'block':'none'}
+$('hsy-list').addEventListener('click',function(e){if(e.target.closest('a'))return;
+  var t=e.target.closest('.tog');if(t){var sy=t.previousElementSibling;var cut=sy.classList.toggle('cut');t.textContent=cut?'Show full syllabus':'Show less';return}
+  var hd=e.target.closest('.head');if(!hd)return;var c=hd.parentNode,b=c.querySelector('.body');if(!b.innerHTML)b.innerHTML=body(G[+c.getAttribute('data-i')]);
+  c.classList.toggle('open');var g=G[+c.getAttribute('data-i')];c.querySelector('.more').textContent=c.classList.contains('open')?'Hide ▴':(g.secs.length?'View syllabus, exam pattern and selection ▾':'View exam pattern and selection ▾')});
+$('hsy-more').addEventListener('click',more);
+var tmr;$('hsy-q').addEventListener('input',function(){clearTimeout(tmr);tmr=setTimeout(apply,200)});
+$('hsy-a').addEventListener('change',apply);$('hsy-s').addEventListener('change',apply);
+$('hsy-reset').addEventListener('click',function(){$('hsy-q').value='';$('hsy-a').value='';$('hsy-s').value='';apply()});
+apply();
+})();
+</script>
+</body>
+</html>
