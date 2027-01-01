@@ -1,25 +1,33 @@
-title: गुरेज हिमस्खलन: बर्फबारी से तलाश रोकनी पड़ी, 31 शव निकाले गए, 25 लोग अब भी लापता
-seo_title: गुरेज हिमस्खलन: तलाश रुकी, 31 शव मिले, 25 लापता
-summary: जम्मू-कश्मीर के गुंड गुल शेख गांव से पुलिस के मुताबिक 31 शव निकाले जा चुके हैं और 25 लोग लापता हैं। लगातार बर्फबारी से तलाश फिलहाल रोकनी पड़ी है। प्रधानमंत्री ने मृतकों के परिवारों को 2-2 लाख रुपये की मदद का ऐलान किया है।
+title: गुरेज हिमस्खलन: सेना और वायुसेना ने बर्फ में फंसे 197 लोग निकाले, राहत सामान लेकर विमान करगिल पहुंचा
+seo_title: गुरेज हिमस्खलन: 197 लोग निकाले गए, तलाश जारी
+summary: जम्मू-कश्मीर के गुरेज और द्रास-करगिल से सेना और वायुसेना ने 197 लोगों को सुरक्षित निकाला है। हिमस्खलन में दबे गुंड गुल शेख गांव में 31 दिसंबर की शाम तक 31 शव मिले थे और 25 लोग लापता थे।
 cat: desh
 date: 2026-12-31 17:35
-updated: 2026-12-31 23:36
+updated: 2027-01-01 20:36
 top: 2026-12-31 17:35
-sources: Onmanorama (PTI)|https://www.onmanorama.com/news/india/2026/12/31/gurez-avalanche-deaths-jammu-kashmir.html;;Punjab Kesari (IANS)|https://english.punjabkesari.com/india/jk-cm-omar-abdullah-sats-deaths-toll-in-gurez-avalanche-could-cross-60-ld;;Deccan Chronicle|https://www.deccanchronicle.com/nation/live-gurez-avalanche-28-dead-60-missing-pm-announces-relief-2018879;;Free Press Journal|https://www.freepressjournal.in/india/pm-modi-mourns-gurez-avalanche-deaths-announces-ex-gratia;;The Hawk (IANS)|https://www.thehawk.in/news/states-and-uts/jammu-and-kashmir/gurez-avalanche-tragedy-hm-shah-assures-all-possible-assistance-31-bodies-recovered-25-still-missing;;Punjab Kesari J&K|https://jammukashmir.punjabkesari.in/national/news/gurez-avalanche-31-bodies-recovered-so-far-25-people-still-missing-2414866;;Daily Pioneer|https://dailypioneer.com/india/child-rescued-alive-from-avalanche-buried-gurez-village-toll-hits-31;;Nation Press|https://www.nationpress.com/national/gurez-avalanche-31-dead-pm-modi-assures-aid;;Prabhat Khabar|https://www.prabhatkhabar.com/national/gurez-avalanche-village-buried-snow-phone-networks-down-man-walked-3-km-alert
+sources: UNI|https://www.uniindia.com/national/defence-snowbound-gurez-evacuation/296444;;WebIndia123 (ANI)|https://news.webindia123.com/news/Articles/India/20270101/4539323.html;;Onmanorama (PTI)|https://www.onmanorama.com/news/india/2026/12/31/gurez-avalanche-deaths-jammu-kashmir.html;;Punjab Kesari (IANS)|https://english.punjabkesari.com/india/jk-cm-omar-abdullah-sats-deaths-toll-in-gurez-avalanche-could-cross-60-ld;;Deccan Chronicle|https://www.deccanchronicle.com/nation/live-gurez-avalanche-28-dead-60-missing-pm-announces-relief-2018879;;Free Press Journal|https://www.freepressjournal.in/india/pm-modi-mourns-gurez-avalanche-deaths-announces-ex-gratia;;The Hawk (IANS)|https://www.thehawk.in/news/states-and-uts/jammu-and-kashmir/gurez-avalanche-tragedy-hm-shah-assures-all-possible-assistance-31-bodies-recovered-25-still-missing;;Punjab Kesari J&K|https://jammukashmir.punjabkesari.in/national/news/gurez-avalanche-31-bodies-recovered-so-far-25-people-still-missing-2414866;;Daily Pioneer|https://dailypioneer.com/india/child-rescued-alive-from-avalanche-buried-gurez-village-toll-hits-31;;Nation Press|https://www.nationpress.com/national/gurez-avalanche-31-dead-pm-modi-assures-aid;;Prabhat Khabar|https://www.prabhatkhabar.com/national/gurez-avalanche-village-buried-snow-phone-networks-down-man-walked-3-km-alert
 tags: गुरेज, हिमस्खलन, जम्मू-कश्मीर, बांदीपोरा, बर्फबारी, उमर अब्दुल्ला
 caption: सांकेतिक तस्वीर
 image_alt: भारी बर्फ से ढकी गाड़ियां और मकान
-image: gurez-avalanche-gund-gul-sheikh-village-buried-omar-60-deaths-feared.webp
-photo: gurez-avalanche-gund-gul-sheikh-village-buried-omar-60-deaths-feared-photo.webp
+image: gurez-avalanche-gund-gul-sheikh-village-buried-omar-60-deaths-feared-v2.webp
+photo: gurez-avalanche-gund-gul-sheikh-village-buried-omar-60-deaths-feared-v2-photo.webp
 credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
-जम्मू-कश्मीर के गुरेज इलाके में एक पूरा गांव हिमस्खलन की चपेट में आकर बर्फ के नीचे दब गया है। समाचार एजेंसी IANS ने गुरुवार, 31 दिसंबर की शाम 7 बजे के आसपास पुलिस के हवाले से बताया कि 31 शव निकाले जा चुके हैं और 25 लोग अब भी लापता हैं। एक बच्चे को ज़िंदा निकाला गया है और 30 से ज़्यादा घायलों को इलाज के लिए भेजा गया है। बांदीपोरा ज़िले का यह गांव गुंड गुल शेख है, जो नियंत्रण रेखा के पास और श्रीनगर से करीब 200 किलोमीटर दूर है।
+बर्फ से घिरे गुरेज और द्रास-करगिल इलाके से सेना और वायुसेना ने 197 लोगों को सुरक्षित निकाल लिया है। समाचार एजेंसी UNI ने शुक्रवार, 1 जनवरी की रिपोर्ट में यह जानकारी दी। खराब मौसम के बीच तलाश और बचाव का काम जारी है।
 
-## बर्फबारी से तलाश रुकी
+यह अभियान उस हादसे के बाद चल रहा है जिसमें बांदीपोरा ज़िले का गुंड गुल शेख गांव हिमस्खलन में दब गया। पुलिस के मुताबिक 31 दिसंबर की शाम तक वहां 31 शव मिले थे और 25 लोग लापता थे। एक बच्चे को ज़िंदा निकाला गया था और 30 से ज़्यादा घायलों को इलाज के लिए भेजा गया था। इसके बाद का नया आधिकारिक आंकड़ा हमें नहीं मिला है। गांव नियंत्रण रेखा के पास है और श्रीनगर से करीब 200 किलोमीटर दूर है।
 
-लगातार बर्फबारी और मुश्किल रास्तों की वजह से तलाश फिलहाल रोकनी पड़ी है। पंजाब केसरी की रात 8:49 बजे तक की रिपोर्ट के मुताबिक मौसम और रास्तों की हालत देखकर ही इसे दोबारा शुरू करने का फैसला होगा। डेली पायनियर ने भी तलाश कुछ समय के लिए रुकने की खबर दी है। नेशन प्रेस की रिपोर्ट इससे थोड़ी अलग है: उसके मुताबिक हेलीकॉप्टर से बचाव रोका गया है और ज़मीन पर टीमें तलाश कर रही हैं।
+## किसने कितने लोग निकाले
 
-पुलिस ने बताया कि भारी बर्फबारी में अभी वहां हेलीकॉप्टर उतारना संभव नहीं है। मौसम सुधरते ही NDRF की टीम को हवाई रास्ते से उसंगाम पहुंचाया जाएगा।
+UNI के मुताबिक सेना ने गुरेज घाटी से 120 लोगों को निकाला। इनमें 70 गुरेज के और 41 नीरू के हैं। वायुसेना ने 77 लोगों को चिनूक, ALH और चीता हेलीकॉप्टरों से श्रीनगर पहुंचाया।
+
+इससे पहले ANI ने शुक्रवार दोपहर 1 बजे तक गुरेज घाटी से 84 लोगों के निकलने की जानकारी दी थी। गुंड गुल शेख से छह वयस्क और एक बच्चा श्रीनगर के सेना अस्पताल भेजे गए। दो घायलों को दावर ले जाया गया। नीरू, पुराना तुलैल, बरौब और गुंड गुल शेख के लिए और उड़ानों की योजना है।
+
+शुक्रवार को वायुसेना का AN-32 विमान राहत सामान और खाना लेकर करगिल हवाई पट्टी पर उतरा। रक्षा अधिकारियों के मुताबिक द्रास और करगिल के लिए C-130J और AN-32 की और उड़ानें होंगी।
+
+## गुरुवार को रोकनी पड़ी थी तलाश
+
+लगातार बर्फबारी और मुश्किल रास्तों की वजह से गुरुवार, 31 दिसंबर को गांव में तलाश कुछ समय के लिए रोकनी पड़ी थी। पुलिस ने तब कहा था कि भारी बर्फबारी में वहां हेलीकॉप्टर उतारना संभव नहीं है और मौसम सुधरते ही NDRF की टीम को हवाई रास्ते से भेजा जाएगा।
 
 ## मृतकों के परिवार को 2 लाख रुपये
 
@@ -27,7 +35,7 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 
 ## मौतों का आंकड़ा अभी अंतिम नहीं
 
-सबसे नया आंकड़ा कश्मीर पुलिस का है, जो मौके पर पहुंची उसकी टीम की रिपोर्ट पर आधारित है। इससे पहले शाम करीब 5:20 बजे तक नेताओं ने अलग-अलग संख्याएं बताई थीं। बचाव पूरा होने पर ही अंतिम आंकड़ा साफ होगा।
+नीचे के सभी आंकड़े 31 दिसंबर के हैं। इनमें सबसे बाद का आंकड़ा कश्मीर पुलिस का है, जो मौके पर पहुंची उसकी टीम की रिपोर्ट पर आधारित है। इससे पहले शाम करीब 5:20 बजे तक नेताओं ने अलग-अलग संख्याएं बताई थीं। बचाव पूरा होने पर ही अंतिम आंकड़ा साफ होगा।
 
 | किसने बताया | संख्या |
 |---|---|
@@ -53,6 +61,6 @@ PTI की रिपोर्ट में हिमस्खलन का द�
 
 ## 25 दिसंबर से जारी है बर्फ का कहर
 
-कश्मीर घाटी में 25 दिसंबर से भारी बर्फबारी हुई है। गुरेज के ही तुलैल इलाके में बडोगाम और अंगाईकोट के हिमस्खलनों में 12 लोगों की जान जा चुकी है। कुपवाड़ा में नियंत्रण रेखा के पास चार जवानों की मौत हुई थी। वायुसेना कश्मीर और लद्दाख के प्रभावित इलाकों से 195 लोगों को निकाल चुकी है और गुरेज इलाके में 580 किलो राशन पहुंचा चुकी है। सोनमर्ग से एक हज़ार से ज़्यादा पर्यटक निकाले गए हैं।
+कश्मीर घाटी में 25 दिसंबर से भारी बर्फबारी हुई है। गुरेज के ही तुलैल इलाके में बडोगाम और अंगाईकोट के हिमस्खलनों में 12 लोगों की जान जा चुकी है। कुपवाड़ा में नियंत्रण रेखा के पास चार जवानों की मौत हुई थी। 31 दिसंबर तक वायुसेना कश्मीर और लद्दाख के प्रभावित इलाकों से 195 लोगों को निकाल चुकी थी और गुरेज इलाके में 580 किलो राशन पहुंचा चुकी थी। सोनमर्ग से एक हज़ार से ज़्यादा पर्यटक निकाले गए हैं।
 
 हरियाणा से नए साल पर कश्मीर गए या जाने वाले लोग ऊंचे इलाकों की तरफ निकलने से पहले स्थानीय प्रशासन से रास्ते की स्थिति पूछ लें। [घाटी में बर्फबारी, हाईवे और यात्रा का हाल यहां पढ़ें](/mausam/jammu-kashmir-snowfall-highway-closed-special-trains-27-december/)।
