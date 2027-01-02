@@ -1,12 +1,12 @@
-title: ईरान पर हमले: जवाबी मिसाइलों के बीच दुबई में एक भारतीय की मौत, तेहरान की सभी उड़ानें बंद
+title: ईरान ने हवाई क्षेत्र रविवार दोपहर तक बंद किया, UN सुरक्षा परिषद की आपात बैठक मांगी
 seo_title: ईरान पर हमला: दुबई की उड़ानें अटकीं, भारतीयों को सलाह
-summary: ईरान पर अमेरिका और इज़राइल के नए हमलों के बाद तेहरान के मुख्य एयरपोर्ट की सभी उड़ानें बंद हैं और एमिरेट्स ने दुबई से चेक-इन रोका है। दुबई में मलबा गिरने से एक भारतीय की मौत हुई है।
+summary: अमेरिका और इज़राइल के नए हमलों के बाद ईरान ने हवाई क्षेत्र की पाबंदी रविवार दोपहर तक बढ़ा दी है। दुबई में एक भारतीय की मौत हुई है। भारतीय एयरलाइनों ने खाड़ी की कई उड़ानें रद्द की हैं।
 cat: duniya
 district: 
-sources: Business Today|https://www.businesstoday.in/world/story/us-israel-strikes-iran-4-countries-close-airspace-emirates-air-india-indigo-issue-advisories-576795-2027-01-02;;Business Today (दूतावास)|https://www.businesstoday.in/india/story/exercise-utmost-caution-airspace-closed-india-issues-advisory-for-israel-iran-amid-escalating-west-asia-conflict-576798-2027-01-02;;Siasat|https://www.siasat.com/air-india-indigo-warn-of-flight-disruptions-amid-west-asia-tensions-3612031/;;IANS/TenNews|https://tennews.in/air-india-indigo-flights-face-disruptions-as-us-israel-strikes-resume-on-iran/;;आज तक|https://www.aajtak.in/world/story/us-israel-iran-war-live-updates-trump-launched-air-strikes-airspace-close-ntc-drmt-2736532-2027-01-02;;NDTV|https://feeds.feedburner.com/ndtvnews-top-stories;;ETV भारत लाइव|https://www.etvbharat.com/hi/international/live-blog--trump-calls-irans-irgc-cancer-that-must-be-eradicated-as-us-israel-launch-fresh-strikes-in-iran-hin27010200308;;आज तक (उड़ानें)|https://www.aajtak.in/world/story/us-israel-attacks-on-iran-cause-flight-disruptions-in-west-asia-ntc-pvp-dskc-2736702-2027-01-02;;आज तक (खामेनेई)|https://www.aajtak.in/world/story/us-israel-military-strike-on-iran-targeting-mojtaba-khamenei-ntc-acwi-rptc-2736697-2027-01-02;;Iran International|https://www.iranintl.com/en/202701029854;;Siasat (दूतावास)|https://www.siasat.com/india-urges-citizens-in-iran-uae-israel-to-remain-vigilant-3612049/;;Khaleej Times|https://www.khaleejtimes.com/world/mena/dubai-debris-falling-january-2-2027-indian-killed-us-israel-iran-war;;ABC News|https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110;;Ynet|https://www.ynetnews.com/article/by7pikiz7x;;TBS|https://tbsnews.net/world/50-50-maybe-70-30-chance-khamenei-irgc-chief-killed-us-strikes-trump-1649226;;Times Now Navbharat|https://www.timesnowhindi.com/india/aaj-ki-taza-khabar-2-january-2027-hindi-news-latest-breaking-news-or-mukhya-samachar-us-israel-iran-war-gurez-avalanche-rescue-liveblog-156748838;;आज तक (27 प्रांत)|https://www.aajtak.in/defence-news/story/iran-us-israel-strikes-27-provinces-159-locations-january-2027-dskc-2736739-2027-01-02;;आज तक (सऊदी दूतावास)|https://www.aajtak.in/world/story/saudi-arabia-israel-indian-embassy-security-advisory-dubai-iranian-attack-indian-citizen-death-air-india-indigo-flights-affected-ntc-pvp-dskc-2736783-2027-01-02;;Reuters/Al-Monitor|https://www.al-monitor.com/originals/2027/01/least-10-killed-strikes-iraqs-popular-mobilisation-forces;;Gulf News|https://gulfnews.com/world/mena/key-iran-hardliner-saeed-jalili-killed-report-1.500803007;;Dukagjini|https://www.dukagjini.com/en/2027/1/iranian-confirm-saeed-jalili-killed-joint-israeli-strike/;;The Tribune|https://www.tribuneindia.com/news/india/pm-modi-to-chair-ccs-meeting-today-amid-west-asia-crisis-indian-national-killed-in-dubai
+sources: Business Today|https://www.businesstoday.in/world/story/us-israel-strikes-iran-4-countries-close-airspace-emirates-air-india-indigo-issue-advisories-576795-2027-01-02;;Business Today (दूतावास)|https://www.businesstoday.in/india/story/exercise-utmost-caution-airspace-closed-india-issues-advisory-for-israel-iran-amid-escalating-west-asia-conflict-576798-2027-01-02;;Siasat|https://www.siasat.com/air-india-indigo-warn-of-flight-disruptions-amid-west-asia-tensions-3612031/;;IANS/TenNews|https://tennews.in/air-india-indigo-flights-face-disruptions-as-us-israel-strikes-resume-on-iran/;;आज तक|https://www.aajtak.in/world/story/us-israel-iran-war-live-updates-trump-launched-air-strikes-airspace-close-ntc-drmt-2736532-2027-01-02;;NDTV|https://feeds.feedburner.com/ndtvnews-top-stories;;ETV भारत लाइव|https://www.etvbharat.com/hi/international/live-blog--trump-calls-irans-irgc-cancer-that-must-be-eradicated-as-us-israel-launch-fresh-strikes-in-iran-hin27010200308;;आज तक (उड़ानें)|https://www.aajtak.in/world/story/us-israel-attacks-on-iran-cause-flight-disruptions-in-west-asia-ntc-pvp-dskc-2736702-2027-01-02;;आज तक (खामेनेई)|https://www.aajtak.in/world/story/us-israel-military-strike-on-iran-targeting-mojtaba-khamenei-ntc-acwi-rptc-2736697-2027-01-02;;Iran International|https://www.iranintl.com/en/202701029854;;Siasat (दूतावास)|https://www.siasat.com/india-urges-citizens-in-iran-uae-israel-to-remain-vigilant-3612049/;;Khaleej Times|https://www.khaleejtimes.com/world/mena/dubai-debris-falling-january-2-2027-indian-killed-us-israel-iran-war;;ABC News|https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110;;Ynet|https://www.ynetnews.com/article/by7pikiz7x;;TBS|https://tbsnews.net/world/50-50-maybe-70-30-chance-khamenei-irgc-chief-killed-us-strikes-trump-1649226;;Times Now Navbharat|https://www.timesnowhindi.com/india/aaj-ki-taza-khabar-2-january-2027-hindi-news-latest-breaking-news-or-mukhya-samachar-us-israel-iran-war-gurez-avalanche-rescue-liveblog-156748838;;आज तक (27 प्रांत)|https://www.aajtak.in/defence-news/story/iran-us-israel-strikes-27-provinces-159-locations-january-2027-dskc-2736739-2027-01-02;;आज तक (सऊदी दूतावास)|https://www.aajtak.in/world/story/saudi-arabia-israel-indian-embassy-security-advisory-dubai-iranian-attack-indian-citizen-death-air-india-indigo-flights-affected-ntc-pvp-dskc-2736783-2027-01-02;;Reuters/Al-Monitor|https://www.al-monitor.com/originals/2027/01/least-10-killed-strikes-iraqs-popular-mobilisation-forces;;Gulf News|https://gulfnews.com/world/mena/key-iran-hardliner-saeed-jalili-killed-report-1.500803007;;Dukagjini|https://www.dukagjini.com/en/2027/1/iranian-confirm-saeed-jalili-killed-joint-israeli-strike/;;The Tribune|https://www.tribuneindia.com/news/india/pm-modi-to-chair-ccs-meeting-today-amid-west-asia-crisis-indian-national-killed-in-dubai;;CBS News|https://cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran;;WBTV (AP)|https://www.wbtv.com/2027/01/02/trump-cites-threat-aerosolized-fentanyl-chemical-weapons-justifying-new-iran-strikes/;;Times of Israel|https://www.timesofisrael.com/trump-us-had-duty-to-hit-iran-over-assassination-plots-chemical-weapons-nuke-threat/
 tags: ईरान, इज़राइल, अमेरिका, दुबई, एयर इंडिया, इंडिगो, उड़ानें, भारतीय दूतावास
 date: 2027-01-02 10:01
-updated: 2027-01-02 12:40
+updated: 2027-01-02 13:42
 broke: 2027-01-02 05:56
 top: 2027-01-02 10:01
 image: west-asia-iran-strikes-air-india-indigo-flights-advisory-indians-2-january.webp
@@ -19,8 +19,13 @@ image_alt: दिल्ली एयरपोर्ट पर उड़ान �
 
 एयर इंडिया और इंडिगो ने कहा है कि कुछ अंतरराष्ट्रीय उड़ानें देर से चल सकती हैं, उनका रास्ता बदल सकता है या वे रद्द हो सकती हैं। दोनों कंपनियों ने घर से निकलने से पहले वेबसाइट पर उड़ान की स्थिति देखने को कहा है।
 
-## दोपहर 12:40 बजे तक के नए अपडेट
+## दोपहर 1:40 बजे तक के नए अपडेट
 
+- **ईरान का हवाई क्षेत्र:** सरकारी मीडिया के मुताबिक पाबंदी अब रविवार, 3 जनवरी की दोपहर 12 बजे (भारतीय समय दोपहर 2 बजे) तक बढ़ा दी गई है।
+- **सुरक्षा परिषद:** संयुक्त राष्ट्र में ईरान के मिशन ने सुरक्षा परिषद की आपात बैठक बुलाने की मांग की है। ट्रंप ने कहा है कि वे बातचीत की तलाश में नहीं हैं और हमले अभी खत्म नहीं हुए।
+- **अमेरिका के दस्तावेज़:** व्हाइट हाउस ने हमलों को सही ठहराने के लिए कुछ खुफिया दस्तावेज़ जारी किए। इनमें ईरान पर रासायनिक हथियार और हत्या की साज़िशों के आरोप हैं। AP के मुताबिक बड़ा हिस्सा काला किया हुआ है और यह नहीं बताया गया कि नतीजा कैसे निकाला गया। ईरान रासायनिक हथियार होने से लंबे समय से इनकार करता रहा है।
+- **अमेरिकी संसद में विरोध:** डेमोक्रेट नेता हकीम जेफ्रीज़ ने कहा है कि युद्ध रोकने का बाध्यकारी प्रस्ताव अगले हफ्ते की शुरुआत में लाया जाएगा। कई रिपब्लिकन सांसद हमलों के समर्थन में हैं।
+- **अकासा एयर:** कंपनी ने 2 जनवरी की खाड़ी की सभी उड़ानें रद्द कर दी हैं।
 - **PM मोदी की बैठक:** प्रधानमंत्री नरेंद्र मोदी शनिवार दोपहर सुरक्षा मामलों की कैबिनेट समिति की बैठक करेंगे। इसमें भारतीयों की सुरक्षा और तेल, खाद और अनाज की सप्लाई पर चर्चा होगी। [बैठक की पूरी खबर यहां पढ़ें](/desh/pm-modi-ccs-meeting-west-asia-iran-war-india-2-january/)।
 - **इंडिगो की उड़ानें रद्द:** कुवैत, बहरीन, दोहा और UAE की उड़ानें 3 जनवरी को तड़के 2 बजे तक रद्द हैं। [रिफंड और दूसरी एयरलाइन की स्थिति यहां पढ़ें](/desh/indigo-air-india-express-gulf-flights-cancelled-3-january-2-am-refund/)।
 - **इराक में 10 की मौत:** समाचार एजेंसी रॉयटर्स के मुताबिक इराक के हथियारबंद गुटों के संगठन PMF ने कहा है कि शनिवार तड़के उसके ठिकानों पर हमलों में कम से कम 10 लोग मारे गए और 10 घायल हुए। एक हमला बगदाद के ग्रीन ज़ोन में हुआ। हमला किसने किया, यह संगठन ने नहीं बताया।
@@ -42,9 +47,9 @@ image_alt: दिल्ली एयरपोर्ट पर उड़ान �
 
 ## कहां-कहां हवाई क्षेत्र पर पाबंदी
 
-| देश | सुबह तक की स्थिति |
+| देश | 2 जनवरी की दोपहर तक की स्थिति |
 |---|---|
-| ईरान | तेहरान का हवाई क्षेत्र भारतीय समय के मुताबिक दोपहर करीब 2 बजे तक बंद |
+| ईरान | रविवार दोपहर करीब 2 बजे (भारतीय समय) तक बंद |
 | इज़राइल | यात्री उड़ानों के लिए बंद, खुलने का समय तय नहीं |
 | इराक | बगदाद का हवाई क्षेत्र बंद, शनिवार देर रात तक पाबंदी |
 | सीरिया | दमिश्क की उड़ानें 24 घंटे के लिए रोकी गईं |
@@ -71,4 +76,4 @@ image_alt: दिल्ली एयरपोर्ट पर उड़ान �
 - टिकट में दिया मोबाइल नंबर चालू रखें, ताकि बदलाव की सूचना मिल सके।
 - दुबई होकर दूसरे देश जाने वाले यात्री अगली उड़ान की स्थिति भी अलग से जांच लें।
 
-हालात तेज़ी से बदल रहे हैं। यह जानकारी 2 जनवरी की दोपहर 12:40 बजे तक की है।
+हालात तेज़ी से बदल रहे हैं। यह जानकारी 2 जनवरी की दोपहर 1:40 बजे तक की है।

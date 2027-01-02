@@ -1,11 +1,12 @@
-title: इंडिगो ने कुवैत, बहरीन, दोहा और UAE की उड़ानें 3 जनवरी तड़के 2 बजे तक रद्द कीं, पूरा पैसा वापस मिलेगा
+title: इंडिगो के बाद अकासा एयर ने भी खाड़ी की उड़ानें रद्द कीं, पूरा पैसा वापस मिलेगा
 seo_title: खाड़ी की उड़ानें रद्द: इंडिगो ने 3 जनवरी तड़के 2 बजे तक रोकीं
-summary: ईरान पर नए हमलों के बाद इंडिगो ने कुवैत, बहरीन, दोहा और UAE आने-जाने वाली उड़ानें 3 जनवरी को तड़के 2 बजे तक रद्द कर दी हैं। यात्री पूरा रिफंड या दूसरी तारीख की उड़ान ले सकते हैं।
+summary: ईरान पर नए हमलों के बाद इंडिगो ने कुवैत, बहरीन, दोहा और UAE आने-जाने वाली उड़ानें 3 जनवरी को तड़के 2 बजे तक रद्द कर दी हैं। अकासा एयर ने 2 जनवरी की सभी खाड़ी उड़ानें रद्द की हैं। यात्री पूरा रिफंड या दूसरी तारीख की उड़ान ले सकते हैं।
 cat: desh
 district: 
-sources: The Federal|https://thefederal.com/category/news/us-iran-conflict-disrupts-flights-as-air-india-indigo-cancel-services-268238;;Oman Observer|https://www.omanobserver.om/article/1201949/world/region/except-oman-flights-to-gulf-affected-from-india;;The Kathmandu Post|https://kathmandupost.com/money/2027/01/02/direct-flights-to-gulf-continue-but-indigo-cancellations-hit-nepal-travellers;;Gulf News|https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959;;Outlook|https://www.outlookindia.com/national/breaking-news-india-live-updates-iran-israel-us-war-jammu-kashmir-gurez-avalanche-up-election-2027-january-2;;The National|https://www.thenationalnews.com/news/uae/2027/01/02/uae-wakes-up-to-further-turmoil-as-strikes-on-iran-resume/;;आज तक|https://www.aajtak.in/india/news/story/west-asia-conflict-air-india-flight-delays-travel-advisory-ntc-pvp-dskc-2736576-2027-01-02
+sources: The Federal|https://thefederal.com/category/news/us-iran-conflict-disrupts-flights-as-air-india-indigo-cancel-services-268238;;Oman Observer|https://www.omanobserver.om/article/1201949/world/region/except-oman-flights-to-gulf-affected-from-india;;The Kathmandu Post|https://kathmandupost.com/money/2027/01/02/direct-flights-to-gulf-continue-but-indigo-cancellations-hit-nepal-travellers;;Gulf News|https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959;;Outlook|https://www.outlookindia.com/national/breaking-news-india-live-updates-iran-israel-us-war-jammu-kashmir-gurez-avalanche-up-election-2027-january-2;;The National|https://www.thenationalnews.com/news/uae/2027/01/02/uae-wakes-up-to-further-turmoil-as-strikes-on-iran-resume/;;आज तक|https://www.aajtak.in/india/news/story/west-asia-conflict-air-india-flight-delays-travel-advisory-ntc-pvp-dskc-2736576-2027-01-02;;Newsage|https://www.newsage.in/gulf-flights-indigo-akasa-air-cancel/;;Oneindia|https://www.oneindia.com/new-delhi/delhi-airport-flight-disruptions-air-india-indigo-cancel-services-amid-us-israel-iran-conflict-8306473.html;;Argus|https://argusenglish.in/world/middle-east-airspace-shut-air-india-diverts-10-indigo-cancels-services-to-4-destinations
 tags: इंडिगो, एयर इंडिया, एयर इंडिया एक्सप्रेस, दुबई, कुवैत, दोहा, उड़ान रद्द, रिफंड
 date: 2027-01-02 13:07
+updated: 2027-01-02 13:41
 broke: 2027-01-02 11:26
 top: 2027-01-02 13:07
 image: indigo-air-india-express-gulf-flights-cancelled-3-january-2-am-refund.webp
@@ -23,12 +24,23 @@ image_alt: एयरपोर्ट के टर्मिनल में ग�
 | एयरलाइन | 2 जनवरी की स्थिति |
 |---|---|
 | इंडिगो | कुवैत, बहरीन, दोहा और UAE की उड़ानें 3 जनवरी तड़के 2 बजे तक रद्द |
-| एयर इंडिया एक्सप्रेस | द फेडरल के मुताबिक मध्य पूर्व की सभी उड़ानें रोकी गईं |
+| अकासा एयर | 2 जनवरी की मध्य पूर्व की सभी उड़ानें रद्द |
+| एयर इंडिया एक्सप्रेस | वनइंडिया के मुताबिक कुवैत, बहरीन, दोहा और UAE की उड़ानें 3 जनवरी तड़के 2 बजे तक रद्द |
 | एयर इंडिया | कुछ अंतरराष्ट्रीय उड़ानें देर से, बदले रास्ते से या रद्द हो सकती हैं |
 | सऊदिया | कुवैत, अबू धाबी, दुबई, दोहा और बहरीन की उड़ानें रविवार दोपहर 1:30 बजे (भारतीय समय) तक रद्द |
 | एमिरेट्स | सुबह दुबई से चेक-इन रोका गया था, बाद में कुछ सेवाएं शुरू होने की सूचना |
 
-एयर इंडिया एक्सप्रेस ने उड़ानें दोबारा शुरू करने का पक्का समय नहीं बताया है। ओमान ऑब्ज़र्वर की खबर में कंपनी की उड़ानों के देर से चलने, रास्ता बदलने या रद्द होने की बात है। इसलिए इस एयरलाइन के यात्री अपनी उड़ान की स्थिति अलग से ज़रूर जांचें।
+एयर इंडिया एक्सप्रेस को लेकर खबरें अलग-अलग हैं। ओमान ऑब्ज़र्वर की खबर में कंपनी की उड़ानों के देर से चलने, रास्ता बदलने या रद्द होने की बात है। इसलिए इस एयरलाइन के यात्री अपनी उड़ान की स्थिति अलग से ज़रूर जांचें।
+
+## अकासा एयर की ये 8 उड़ानें रद्द
+
+अकासा एयर ने 2 जनवरी के लिए आठ उड़ानें रद्द की हैं: QP590, QP588, QP584, QP591, QP585, QP579, QP505 और QP506। इनमें छह उड़ानें अबू धाबी को बेंगलुरु, चेन्नई, मुंबई और अहमदाबाद से जोड़ती हैं। बाकी दो कोच्चि और दोहा के बीच चलती हैं।
+
+कंपनी के मुताबिक यात्री बिना शुल्क तारीख बदल सकते हैं या पूरा रिफंड ले सकते हैं, जो सात दिन में उसी खाते में आएगा जिससे भुगतान हुआ था। एजेंट से टिकट लेने वाले एजेंट से संपर्क करें।
+
+## दिल्ली एयरपोर्ट पर असर
+
+वनइंडिया के मुताबिक दिल्ली से एयर इंडिया की लंदन और दुबई की तीन उड़ानें रद्द हुईं। एयर इंडिया एक्सप्रेस की शारजाह और जेद्दा की उड़ानें भी रद्द रहीं। हरियाणा के जो यात्री दिल्ली से खाड़ी जाने वाले हैं, वे घर से चलने से पहले उड़ान की स्थिति देख लें।
 
 ## यूरोप की उड़ानों पर भी असर
 
@@ -48,4 +60,4 @@ UAE में मौजूद भारतीय मदद के लिए [द
 
 ## आगे क्या होगा
 
-इंडिगो की मौजूदा रोक 3 जनवरी तड़के 2 बजे तक है, लेकिन हालात के हिसाब से यह बढ़ भी सकती है। प्रधानमंत्री नरेंद्र मोदी ने भी पश्चिम एशिया के हालात पर [सुरक्षा समिति की बैठक](/desh/pm-modi-ccs-meeting-west-asia-iran-war-india-2-january/) बुलाई है। हमलों से जुड़ी ताज़ा जानकारी [इस खबर में पढ़ें](/duniya/west-asia-iran-strikes-air-india-indigo-flights-advisory-indians-2-january/)। यह जानकारी 2 जनवरी की दोपहर 1 बजे तक की है।
+इंडिगो की मौजूदा रोक 3 जनवरी तड़के 2 बजे तक है, लेकिन हालात के हिसाब से यह बढ़ भी सकती है। प्रधानमंत्री नरेंद्र मोदी ने भी पश्चिम एशिया के हालात पर [सुरक्षा समिति की बैठक](/desh/pm-modi-ccs-meeting-west-asia-iran-war-india-2-january/) बुलाई है। हमलों से जुड़ी ताज़ा जानकारी [इस खबर में पढ़ें](/duniya/west-asia-iran-strikes-air-india-indigo-flights-advisory-indians-2-january/)। यह जानकारी 2 जनवरी की दोपहर 1:40 बजे तक की है।
