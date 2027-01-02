@@ -4,7 +4,6 @@ summary: CBI के मुताबिक बैंक की ही एक म�
 cat: apradh
 district: panchkula
 date: 2027-01-02 09:38
-top: 2027-01-02 09:38
 sources: Hindusthan Samachar|https://english.hindusthansamachar.in/Encyc/2027/1/1/CBI-Arrests-Three-Union-Bank-O.php;;The Weekend Leader (IANS)|https://www.theweekendleader.com/Headlines/81824/chandigarh-three-bank-officials-held-for-demanding-rs-1-crore-bribe-from-colleague.html;;Haryana Bulletin News|https://www.haryanabulletinnews.com/2027/01/10.html
 tags: CBI, यूनियन बैंक ऑफ इंडिया, पंचकूला, चंडीगढ़, जीरकपुर, रिश्वत
 caption: सांकेतिक तस्वीर

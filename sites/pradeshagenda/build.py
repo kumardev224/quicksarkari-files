@@ -22,6 +22,7 @@ def load(f):
     for k in ('title','summary','cat','date','image','image_alt','credit','sources'):
         if not m.get(k): sys.exit(f'{f}: "{k}" missing')
     if m['cat'] not in CATD: sys.exit(f'{f}: bad cat')
+    if m['date']>='2027-01-02 10:00' and not m.get('broke'): sys.exit(f'{f}: "broke" missing (when the news happened or was first reported, YYYY-MM-DD HH:MM)')
     if m.get('district') and m['district'] not in DISTD: sys.exit(f'{f}: bad district')
     slug=f.stem
     if not re.fullmatch(r'[a-z0-9]+(-[a-z0-9]+)*',slug) or slug in DISTD or slug=='page': sys.exit(f'{f}: bad slug')
