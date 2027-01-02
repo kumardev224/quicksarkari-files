@@ -3,10 +3,10 @@ seo_title: ईरान पर हमला: दुबई की उड़ान
 summary: ईरान पर अमेरिका और इज़राइल के नए हमलों के बाद तेहरान के मुख्य एयरपोर्ट की सभी उड़ानें बंद हैं और एमिरेट्स ने दुबई से चेक-इन रोका है। दुबई में मलबा गिरने से एक भारतीय की मौत हुई है।
 cat: duniya
 district: 
-sources: Business Today|https://www.businesstoday.in/world/story/us-israel-strikes-iran-4-countries-close-airspace-emirates-air-india-indigo-issue-advisories-576795-2027-01-02;;Business Today (दूतावास)|https://www.businesstoday.in/india/story/exercise-utmost-caution-airspace-closed-india-issues-advisory-for-israel-iran-amid-escalating-west-asia-conflict-576798-2027-01-02;;Siasat|https://www.siasat.com/air-india-indigo-warn-of-flight-disruptions-amid-west-asia-tensions-3612031/;;IANS/TenNews|https://tennews.in/air-india-indigo-flights-face-disruptions-as-us-israel-strikes-resume-on-iran/;;आज तक|https://www.aajtak.in/world/story/us-israel-iran-war-live-updates-trump-launched-air-strikes-airspace-close-ntc-drmt-2736532-2027-01-02;;NDTV|https://feeds.feedburner.com/ndtvnews-top-stories;;ETV भारत लाइव|https://www.etvbharat.com/hi/international/live-blog--trump-calls-irans-irgc-cancer-that-must-be-eradicated-as-us-israel-launch-fresh-strikes-in-iran-hin27010200308;;आज तक (उड़ानें)|https://www.aajtak.in/world/story/us-israel-attacks-on-iran-cause-flight-disruptions-in-west-asia-ntc-pvp-dskc-2736702-2027-01-02;;आज तक (खामेनेई)|https://www.aajtak.in/world/story/us-israel-military-strike-on-iran-targeting-mojtaba-khamenei-ntc-acwi-rptc-2736697-2027-01-02;;Iran International|https://www.iranintl.com/en/202701029854;;Siasat (दूतावास)|https://www.siasat.com/india-urges-citizens-in-iran-uae-israel-to-remain-vigilant-3612049/;;Khaleej Times|https://www.khaleejtimes.com/world/mena/dubai-debris-falling-january-2-2027-indian-killed-us-israel-iran-war
+sources: Business Today|https://www.businesstoday.in/world/story/us-israel-strikes-iran-4-countries-close-airspace-emirates-air-india-indigo-issue-advisories-576795-2027-01-02;;Business Today (दूतावास)|https://www.businesstoday.in/india/story/exercise-utmost-caution-airspace-closed-india-issues-advisory-for-israel-iran-amid-escalating-west-asia-conflict-576798-2027-01-02;;Siasat|https://www.siasat.com/air-india-indigo-warn-of-flight-disruptions-amid-west-asia-tensions-3612031/;;IANS/TenNews|https://tennews.in/air-india-indigo-flights-face-disruptions-as-us-israel-strikes-resume-on-iran/;;आज तक|https://www.aajtak.in/world/story/us-israel-iran-war-live-updates-trump-launched-air-strikes-airspace-close-ntc-drmt-2736532-2027-01-02;;NDTV|https://feeds.feedburner.com/ndtvnews-top-stories;;ETV भारत लाइव|https://www.etvbharat.com/hi/international/live-blog--trump-calls-irans-irgc-cancer-that-must-be-eradicated-as-us-israel-launch-fresh-strikes-in-iran-hin27010200308;;आज तक (उड़ानें)|https://www.aajtak.in/world/story/us-israel-attacks-on-iran-cause-flight-disruptions-in-west-asia-ntc-pvp-dskc-2736702-2027-01-02;;आज तक (खामेनेई)|https://www.aajtak.in/world/story/us-israel-military-strike-on-iran-targeting-mojtaba-khamenei-ntc-acwi-rptc-2736697-2027-01-02;;Iran International|https://www.iranintl.com/en/202701029854;;Siasat (दूतावास)|https://www.siasat.com/india-urges-citizens-in-iran-uae-israel-to-remain-vigilant-3612049/;;Khaleej Times|https://www.khaleejtimes.com/world/mena/dubai-debris-falling-january-2-2027-indian-killed-us-israel-iran-war;;ABC News|https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110;;Ynet|https://www.ynetnews.com/article/by7pikiz7x;;TBS|https://tbsnews.net/world/50-50-maybe-70-30-chance-khamenei-irgc-chief-killed-us-strikes-trump-1649226
 tags: ईरान, इज़राइल, अमेरिका, दुबई, एयर इंडिया, इंडिगो, उड़ानें, भारतीय दूतावास
 date: 2027-01-02 10:01
-updated: 2027-01-02 11:09
+updated: 2027-01-02 11:42
 broke: 2027-01-02 05:56
 top: 2027-01-02 10:01
 image: west-asia-iran-strikes-air-india-indigo-flights-advisory-indians-2-january.webp
@@ -19,8 +19,12 @@ image_alt: दिल्ली एयरपोर्ट पर उड़ान �
 
 एयर इंडिया और इंडिगो ने कहा है कि कुछ अंतरराष्ट्रीय उड़ानें देर से चल सकती हैं, उनका रास्ता बदल सकता है या वे रद्द हो सकती हैं। दोनों कंपनियों ने घर से निकलने से पहले वेबसाइट पर उड़ान की स्थिति देखने को कहा है।
 
-## सुबह 11 बजे तक के नए अपडेट
+## दोपहर 12 बजे से पहले तक के नए अपडेट
 
+- **तेल टैंकरों पर रोक:** ईरान के रिवोल्यूशनरी गार्ड ने खाड़ी के तेल टर्मिनलों पर टैंकर लगाने पर भारतीय समय से शाम 7 बजे से रोक का ऐलान किया है। [भारत पर इसका असर यहां पढ़ें](/duniya/iran-irgc-oil-tanker-docking-ban-gulf-terminals-7-pm-india-impact/)।
+- **सबसे बड़ा गैर-परमाणु बम:** ट्रंप ने पुष्टि की कि अमेरिकी सेना ने GBU-43 बम गिराया। सेंट्रल कमांड के मुताबिक निशाना ईरान के एक द्वीप पर रिवोल्यूशनरी गार्ड का ठिकाना था।
+- **फोर्दो परमाणु केंद्र:** ईरान के सरकारी मीडिया ने परमाणु ऊर्जा संगठन के हवाले से कहा कि फोर्दो पर हमला हुआ, लेकिन रेडियोधर्मी रिसाव का खतरा नहीं है।
+- **बंदर अब्बास:** ईरान के सरकारी मीडिया के मुताबिक यहां चार लोगों की मौत हुई है।
 - **दुबई में भारतीय की मौत:** दुबई सरकार के मीडिया दफ्तर के मुताबिक नाद अल शेबा में एक इमारत पर मलबा गिरने से एक भारतीय की जान गई और दो लोग घायल हुए। [पूरी खबर और UAE के हेल्पलाइन नंबर यहां देखें](/duniya/dubai-nad-al-sheba-debris-indian-killed-two-injured-helpline/)।
 - **अमेरिकी सेना:** सेंट्रल कमांड ने कहा कि दो विमानवाहक पोतों से लड़ाकू विमान और टॉमहॉक मिसाइलें छोड़ी गईं।
 - **खामेनेई:** इज़राइली अधिकारियों का दावा है कि जिस इमारत पर हमला हुआ, उसमें सर्वोच्च नेता मोजतबा खामेनेई के होने के मज़बूत संकेत थे। अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने कहा कि जवाब 24 से 48 घंटे में मिल सकता है। न्यूयॉर्क टाइम्स से बातचीत में उन्होंने मौत की संभावना 50-50 या 70-30 बताई। उनकी मौत या सुरक्षित होने की कोई पुष्टि नहीं है।
@@ -28,7 +32,7 @@ image_alt: दिल्ली एयरपोर्ट पर उड़ान �
 - **तेहरान एयरपोर्ट:** इमाम खुमैनी एयरपोर्ट की सभी उड़ानें अगली सूचना तक बंद कर दी गई हैं।
 - **ईरान का जवाब:** ईरान के रिवोल्यूशनरी गार्ड ने इज़राइल और खाड़ी के देशों में अमेरिकी ठिकानों पर हमले का दावा किया है। इन दावों की स्वतंत्र पुष्टि नहीं हुई है।
 
-हमलों में कुल कितने लोग मारे गए, इसका कोई आधिकारिक आंकड़ा अभी नहीं आया है।
+पूरे देश में हमलों से कुल कितने लोग मारे गए, इसका कोई आधिकारिक आंकड़ा अभी नहीं आया है।
 
 ## कहां-कहां हवाई क्षेत्र पर पाबंदी
 
@@ -61,4 +65,4 @@ image_alt: दिल्ली एयरपोर्ट पर उड़ान �
 - टिकट में दिया मोबाइल नंबर चालू रखें, ताकि बदलाव की सूचना मिल सके।
 - दुबई होकर दूसरे देश जाने वाले यात्री अगली उड़ान की स्थिति भी अलग से जांच लें।
 
-हालात तेज़ी से बदल रहे हैं। यह जानकारी 2 जनवरी की सुबह 11 बजे तक की है।
+हालात तेज़ी से बदल रहे हैं। यह जानकारी 2 जनवरी की दोपहर 12 बजे से पहले तक की है।
