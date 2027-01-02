@@ -1,12 +1,12 @@
-title: इंडिगो के बाद अकासा एयर ने भी खाड़ी की उड़ानें रद्द कीं, पूरा पैसा वापस मिलेगा
-seo_title: खाड़ी की उड़ानें रद्द: इंडिगो ने 3 जनवरी तड़के 2 बजे तक रोकीं
-summary: ईरान पर नए हमलों के बाद इंडिगो ने कुवैत, बहरीन, दोहा और UAE आने-जाने वाली उड़ानें 3 जनवरी को तड़के 2 बजे तक रद्द कर दी हैं। अकासा एयर ने 2 जनवरी की सभी खाड़ी उड़ानें रद्द की हैं। यात्री पूरा रिफंड या दूसरी तारीख की उड़ान ले सकते हैं।
+title: भारतीय एयरलाइनों की कम से कम 174 उड़ानें आज रद्द, इंडिगो की 67 और एयर इंडिया की 33
+seo_title: खाड़ी की उड़ानें रद्द: 174 उड़ानें बंद, इंडिगो-एयर इंडिया की स्थिति
+summary: ईरान पर नए हमलों के बाद 2 जनवरी को चार भारतीय एयरलाइनों की कम से कम 174 उड़ानें रद्द हुईं। इंडिगो ने कुवैत, बहरीन, दोहा और UAE आने-जाने वाली उड़ानें 3 जनवरी को तड़के 2 बजे तक रद्द कर दी हैं। अकासा एयर ने 2 जनवरी की सभी खाड़ी उड़ानें रद्द की हैं। यात्री पूरा रिफंड या दूसरी तारीख की उड़ान ले सकते हैं।
 cat: desh
 district: 
-sources: The Federal|https://thefederal.com/category/news/us-iran-conflict-disrupts-flights-as-air-india-indigo-cancel-services-268238;;Oman Observer|https://www.omanobserver.om/article/1201949/world/region/except-oman-flights-to-gulf-affected-from-india;;The Kathmandu Post|https://kathmandupost.com/money/2027/01/02/direct-flights-to-gulf-continue-but-indigo-cancellations-hit-nepal-travellers;;Gulf News|https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959;;Outlook|https://www.outlookindia.com/national/breaking-news-india-live-updates-iran-israel-us-war-jammu-kashmir-gurez-avalanche-up-election-2027-january-2;;The National|https://www.thenationalnews.com/news/uae/2027/01/02/uae-wakes-up-to-further-turmoil-as-strikes-on-iran-resume/;;आज तक|https://www.aajtak.in/india/news/story/west-asia-conflict-air-india-flight-delays-travel-advisory-ntc-pvp-dskc-2736576-2027-01-02;;Newsage|https://www.newsage.in/gulf-flights-indigo-akasa-air-cancel/;;Oneindia|https://www.oneindia.com/new-delhi/delhi-airport-flight-disruptions-air-india-indigo-cancel-services-amid-us-israel-iran-conflict-8306473.html;;Argus|https://argusenglish.in/world/middle-east-airspace-shut-air-india-diverts-10-indigo-cancels-services-to-4-destinations
+sources: The Federal|https://thefederal.com/category/news/us-iran-conflict-disrupts-flights-as-air-india-indigo-cancel-services-268238;;Oman Observer|https://www.omanobserver.om/article/1201949/world/region/except-oman-flights-to-gulf-affected-from-india;;The Kathmandu Post|https://kathmandupost.com/money/2027/01/02/direct-flights-to-gulf-continue-but-indigo-cancellations-hit-nepal-travellers;;Gulf News|https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959;;Outlook|https://www.outlookindia.com/national/breaking-news-india-live-updates-iran-israel-us-war-jammu-kashmir-gurez-avalanche-up-election-2027-january-2;;The National|https://www.thenationalnews.com/news/uae/2027/01/02/uae-wakes-up-to-further-turmoil-as-strikes-on-iran-resume/;;आज तक|https://www.aajtak.in/india/news/story/west-asia-conflict-air-india-flight-delays-travel-advisory-ntc-pvp-dskc-2736576-2027-01-02;;Newsage|https://www.newsage.in/gulf-flights-indigo-akasa-air-cancel/;;Oneindia|https://www.oneindia.com/new-delhi/delhi-airport-flight-disruptions-air-india-indigo-cancel-services-amid-us-israel-iran-conflict-8306473.html;;Argus|https://argusenglish.in/world/middle-east-airspace-shut-air-india-diverts-10-indigo-cancels-services-to-4-destinations;;The Hans India/PTI|https://www.thehansindia.com/news/cities/new-delhi/indigo-air-india-ai-express-akasa-air-cancel-174-flights-amid-west-asia-turmoil-1158714;;Sunday Guardian|https://sundayguardianlive.com/world/us-israel-iran-war-latest-live-news-194-flights-cancelled-air-india-diverts-19-as-middle-east-conflict-disrupts-global-air-travel-heres-what-we-know-344227/
 tags: इंडिगो, एयर इंडिया, एयर इंडिया एक्सप्रेस, दुबई, कुवैत, दोहा, उड़ान रद्द, रिफंड
 date: 2027-01-02 13:07
-updated: 2027-01-02 13:41
+updated: 2027-01-02 14:40
 broke: 2027-01-02 11:26
 top: 2027-01-02 13:07
 image: indigo-air-india-express-gulf-flights-cancelled-3-january-2-am-refund.webp
@@ -15,6 +15,10 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 caption: दिल्ली एयरपोर्ट का टर्मिनल (फ़ाइल फोटो)
 image_alt: एयरपोर्ट के टर्मिनल में गेट के पास खड़े यात्री
 ---
+ईरान पर नए हमलों के बाद शनिवार, 2 जनवरी को भारतीय एयरलाइनों की कम से कम 174 उड़ानें रद्द हुई हैं। समाचार एजेंसी PTI के मुताबिक इनमें इंडिगो की कम से कम 67, एयर इंडिया एक्सप्रेस की 66, एयर इंडिया की 33 और अकासा एयर की 8 उड़ानें हैं। कुछ दूसरी रिपोर्टों में कुल संख्या 194 बताई गई है, यानी आंकड़ा अभी बदल रहा है।
+
+इंडिगो ने रविवार की भी 35 विदेशी उड़ानें रद्द कर दी हैं। एयर इंडिया की 19 उड़ानों को रास्ते में मोड़ना पड़ा। वे रोम, वियना, लंदन गैटविक और फ्रैंकफर्ट ले जाई गईं। कोच्चि एयरपोर्ट पर कम से कम 10 अंतरराष्ट्रीय सेवाएं रद्द रहीं।
+
 इंडिगो ने कुवैत, बहरीन, दोहा और संयुक्त अरब अमीरात (UAE) आने-जाने वाली अपनी उड़ानें रविवार, 3 जनवरी को तड़के 2 बजे तक रद्द कर दी हैं। ईरान पर अमेरिका और इज़राइल के नए हमलों के बाद इलाके के कई देशों ने अपने हवाई क्षेत्र पर पाबंदी लगाई है। यह फैसला शनिवार, 2 जनवरी को सामने आया।
 
 जिन यात्रियों की उड़ान रद्द हुई है, वे पूरा पैसा वापस ले सकते हैं या बाद की तारीख की दूसरी उड़ान चुन सकते हैं। दोनों काम इंडिगो की वेबसाइट या मोबाइल ऐप से होंगे। कंपनी टिकट में दर्ज संपर्क पर सूचना भी भेज रही है।
@@ -25,8 +29,8 @@ image_alt: एयरपोर्ट के टर्मिनल में ग�
 |---|---|
 | इंडिगो | कुवैत, बहरीन, दोहा और UAE की उड़ानें 3 जनवरी तड़के 2 बजे तक रद्द |
 | अकासा एयर | 2 जनवरी की मध्य पूर्व की सभी उड़ानें रद्द |
-| एयर इंडिया एक्सप्रेस | वनइंडिया के मुताबिक कुवैत, बहरीन, दोहा और UAE की उड़ानें 3 जनवरी तड़के 2 बजे तक रद्द |
-| एयर इंडिया | कुछ अंतरराष्ट्रीय उड़ानें देर से, बदले रास्ते से या रद्द हो सकती हैं |
+| एयर इंडिया एक्सप्रेस | 66 उड़ानें रद्द; वनइंडिया के मुताबिक कुवैत, बहरीन, दोहा और UAE की सेवाएं 3 जनवरी तड़के 2 बजे तक बंद |
+| एयर इंडिया | 33 उड़ानें रद्द, 19 का रास्ता बदला; इनमें दिल्ली-लंदन और यूरोप की दूसरी उड़ानें भी हैं |
 | सऊदिया | कुवैत, अबू धाबी, दुबई, दोहा और बहरीन की उड़ानें रविवार दोपहर 1:30 बजे (भारतीय समय) तक रद्द |
 | एमिरेट्स | सुबह दुबई से चेक-इन रोका गया था, बाद में कुछ सेवाएं शुरू होने की सूचना |
 
@@ -40,11 +44,11 @@ image_alt: एयरपोर्ट के टर्मिनल में ग�
 
 ## दिल्ली एयरपोर्ट पर असर
 
-वनइंडिया के मुताबिक दिल्ली से एयर इंडिया की लंदन और दुबई की तीन उड़ानें रद्द हुईं। एयर इंडिया एक्सप्रेस की शारजाह और जेद्दा की उड़ानें भी रद्द रहीं। हरियाणा के जो यात्री दिल्ली से खाड़ी जाने वाले हैं, वे घर से चलने से पहले उड़ान की स्थिति देख लें।
+वनइंडिया की दोपहर की खबर के मुताबिक दिल्ली से एयर इंडिया की लंदन और दुबई की तीन उड़ानें रद्द हुईं। एयर इंडिया एक्सप्रेस की शारजाह और जेद्दा की उड़ानें भी रद्द रहीं। हरियाणा के जो यात्री दिल्ली से खाड़ी जाने वाले हैं, वे घर से चलने से पहले उड़ान की स्थिति देख लें।
 
 ## यूरोप की उड़ानों पर भी असर
 
-असर सिर्फ खाड़ी जाने वालों तक नहीं है। द फेडरल के मुताबिक एयर इंडिया की कम से कम 10 अंतरराष्ट्रीय उड़ानों का रास्ता बदला गया। इनमें लंदन, वियना, रोम और फ्रैंकफर्ट की उड़ानें शामिल हैं। एयर इंडिया ने कहा है कि यात्रियों और कर्मचारियों की सुरक्षा उसके लिए सबसे पहले है।
+असर सिर्फ खाड़ी जाने वालों तक नहीं है। एयर इंडिया की रद्द उड़ानों में दिल्ली-लंदन और यूरोप की दूसरी उड़ानें शामिल हैं। एयर इंडिया ने कहा है कि यात्रियों और कर्मचारियों की सुरक्षा उसके लिए सबसे पहले है।
 
 इराक ने अपना हवाई क्षेत्र 24 घंटे के लिए बंद किया है। इज़राइल में यात्री उड़ानें रुकी हैं और दमिश्क एयरपोर्ट भी 24 घंटे के लिए बंद है। जॉर्डन ने कहा है कि उसका हवाई क्षेत्र खुला है।
 
@@ -60,4 +64,4 @@ UAE में मौजूद भारतीय मदद के लिए [द
 
 ## आगे क्या होगा
 
-इंडिगो की मौजूदा रोक 3 जनवरी तड़के 2 बजे तक है, लेकिन हालात के हिसाब से यह बढ़ भी सकती है। प्रधानमंत्री नरेंद्र मोदी ने भी पश्चिम एशिया के हालात पर [सुरक्षा समिति की बैठक](/desh/pm-modi-ccs-meeting-west-asia-iran-war-india-2-january/) बुलाई है। हमलों से जुड़ी ताज़ा जानकारी [इस खबर में पढ़ें](/duniya/west-asia-iran-strikes-air-india-indigo-flights-advisory-indians-2-january/)। यह जानकारी 2 जनवरी की दोपहर 1:40 बजे तक की है।
+इंडिगो की मौजूदा रोक 3 जनवरी तड़के 2 बजे तक है, लेकिन हालात के हिसाब से यह बढ़ भी सकती है। प्रधानमंत्री नरेंद्र मोदी ने भी पश्चिम एशिया के हालात पर [सुरक्षा समिति की बैठक](/desh/pm-modi-ccs-meeting-west-asia-iran-war-india-2-january/) बुलाई है। हमलों से जुड़ी ताज़ा जानकारी [इस खबर में पढ़ें](/duniya/west-asia-iran-strikes-air-india-indigo-flights-advisory-indians-2-january/)। यह जानकारी 2 जनवरी की दोपहर 2:40 बजे तक की है।
