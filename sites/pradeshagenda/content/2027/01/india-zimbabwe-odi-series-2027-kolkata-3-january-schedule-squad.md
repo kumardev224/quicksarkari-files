@@ -1,11 +1,12 @@
-title: भारत-ज़िम्बाब्वे वनडे सीरीज़ 3 जनवरी से कोलकाता में, कोहली पहुंचे, श्रेयस अय्यर संभालेंगे कप्तानी
-seo_title: भारत-ज़िम्बाब्वे वनडे सीरीज़ 2027: तारीख, समय और टीम
-summary: तीन वनडे मैच 3, 6 और 9 जनवरी को कोलकाता, हैदराबाद और मुंबई में दोपहर 2 बजे से होंगे। शुभमन गिल टीम में नहीं हैं, रोहित और कोहली खेलेंगे। तीसरे मैच में दो गेंदबाज़ बदलेंगे।
+title: भारत-ज़िम्बाब्वे पहला वनडे कल: रोहित के साथ ईशान किशन करेंगे ओपनिंग, कप्तान श्रेयस ने बताया
+seo_title: भारत-ज़िम्बाब्वे वनडे: रोहित के साथ ईशान की ओपनिंग, समय, टीम
+summary: कोलकाता में 3 जनवरी के पहले वनडे में ईशान किशन रोहित शर्मा के साथ पारी शुरू करेंगे। तीन वनडे मैच 3, 6 और 9 जनवरी को कोलकाता, हैदराबाद और मुंबई में दोपहर 2 बजे से होंगे। शुभमन गिल टीम में नहीं हैं, रोहित और कोहली खेलेंगे।
 cat: khel
 district: 
 date: 2027-01-01 17:34
+updated: 2027-01-02 15:40
 top: 2027-01-01 17:34
-sources: The Tribune (ANI)|https://www.tribuneindia.com/news/cricket/virat-kohli-arrives-in-kolkata-ahead-of-indias-first-odi-against-zimbabwe;;Sentinel Assam|https://www.sentinelassam.com/breakingnews/bcci-announces-15-member-squad-for-zimbabwe-odis-shreyas-iyer-to-lead;;CricInnings|https://cricinnings.in/news/india-vs-zimbabwe-odi-series-2027-schedule-squads-live-streaming
+sources: NewsBytes|https://www.newsbytesapp.com/news/sports/ishan-kishan-to-open-for-india-in-zimbabwe-odi-series/story;;Crex|https://crex.com/cricket-news/ishan-kishan-to-open-shreyas-iyer-at-number-4-in-ind-vs-zim-6b38c0fc92e79dc8241572c6;;Khel Now|https://khelnow.com/cricket/shreyas-iyer-on-ishan-kishan-position-202701;;The Tribune (ANI)|https://www.tribuneindia.com/news/cricket/virat-kohli-arrives-in-kolkata-ahead-of-indias-first-odi-against-zimbabwe;;Sentinel Assam|https://www.sentinelassam.com/breakingnews/bcci-announces-15-member-squad-for-zimbabwe-odis-shreyas-iyer-to-lead;;CricInnings|https://cricinnings.in/news/india-vs-zimbabwe-odi-series-2027-schedule-squads-live-streaming
 tags: भारत बनाम ज़िम्बाब्वे, वनडे सीरीज़, विराट कोहली, श्रेयस अय्यर, ईडन गार्डन्स, क्रिकेट
 caption: सांकेतिक तस्वीर
 image_alt: रात में रोशनी से जगमगाता क्रिकेट स्टेडियम
@@ -16,6 +17,14 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 भारत और ज़िम्बाब्वे के बीच तीन वनडे मैचों की सीरीज़ रविवार 3 जनवरी से कोलकाता के ईडन गार्डन्स में शुरू होगी। समाचार एजेंसी ANI के मुताबिक विराट कोहली टीम से जुड़ने के लिए कोलकाता पहुंच गए हैं। शुभमन गिल इस सीरीज़ में नहीं हैं, इसलिए कप्तानी श्रेयस अय्यर करेंगे और ईशान किशन उपकप्तान होंगे।
 
 ज़िम्बाब्वे 2002 के बाद पहली बार भारत में दो देशों की वनडे सीरीज़ खेलेगा। इसी साल वनडे विश्व कप भी होना है, इसलिए दोनों टीमों के लिए ये मैच तैयारी का मौका हैं।
+
+## रोहित के साथ ईशान, गायकवाड़ नहीं
+
+कप्तान श्रेयस अय्यर ने शनिवार, 2 जनवरी को मैच से पहले की प्रेस कॉन्फ्रेंस में बताया कि पहले वनडे में ईशान किशन ओपनिंग करेंगे। उनके साथ रोहित शर्मा होंगे। श्रीलंका के खिलाफ पिछली सीरीज़ में ईशान नंबर 4 पर खेले थे और बेंगलुरु में अर्धशतक लगाया था।
+
+न्यूज़बाइट्स के आंकड़ों के मुताबिक ओपनर के तौर पर ईशान का वनडे औसत 61.87 है। इस जगह पर उन्होंने 495 रन बनाए हैं, जिनमें बांग्लादेश के खिलाफ दोहरा शतक भी है। नंबर 4 पर उनका औसत 31 है।
+
+श्रेयस खुद बीच के क्रम में उतरेंगे। Crex ने उनके हवाले से नंबर 4 लिखा है, जबकि खेल नाउ ने नंबर 5। श्रीलंका सीरीज़ में वे अंतिम 11 से बाहर थे।
 
 ## तीनों मैच कब और कहां
 

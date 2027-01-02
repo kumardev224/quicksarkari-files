@@ -1,11 +1,12 @@
-title: दुबई में इमारत पर गिरा मिसाइल रोकने का मलबा, एक भारतीय की मौत, दूतावास ने जारी किए नंबर
+title: दुबई में इमारत पर गिरा मिसाइल रोकने का मलबा, एक भारतीय की मौत, घायलों की संख्या 12 हुई
 seo_title: दुबई में भारतीय की मौत, UAE में भारतीयों के लिए हेल्पलाइन
-summary: दुबई के नाद अल शेबा इलाके में हवाई हमले को रोकने के दौरान गिरे मलबे से एक भारतीय की जान गई और दो लोग घायल हुए। भारतीय दूतावास ने UAE में रहने वालों के लिए हेल्पलाइन और सलाह जारी की है।
+summary: दुबई के नाद अल शेबा इलाके में हवाई हमले को रोकने के दौरान गिरे मलबे से एक भारतीय की जान गई और 12 लोग घायल हुए। घायलों में भारतीय भी हैं। भारतीय दूतावास ने UAE में रहने वालों के लिए हेल्पलाइन और सलाह जारी की है।
 cat: duniya
 district: 
-sources: Khaleej Times|https://www.khaleejtimes.com/world/mena/dubai-debris-falling-january-2-2027-indian-killed-us-israel-iran-war;;Gulf Business|https://gulfbusiness.com/en/2027/dubai/dubai-indian-national-killed-two-injured-after-air-defence-interception-debris-hits-building/;;The Week|https://www.theweek.in/news/middle-east/2027/01/02/indian-man-killed-in-dubai-after-missile-debris-falls-on-building-two-injured.html;;Siasat|https://www.siasat.com/indian-killed-after-debris-falls-on-building-in-dubai-3612066/;;Siasat (दूतावास)|https://www.siasat.com/india-urges-citizens-in-iran-uae-israel-to-remain-vigilant-3612049/;;Chitralekha|https://chitralekha.com/news/dubai-incident-amid-us-iran-war-one-indian-dead-indian-embassy-issues-safety-advisory/;;CGI Dubai|https://www.cgidubai.gov.in/page/advisory-pop-up/;;NewsDrum|https://www.newsdrum.in/business/iran-attack-petrol-price-india-dubai-flights-indians-in-gulf-12977965;;Kashmir Life|https://kashmirlife.net/indian-national-killed-two-injured-as-air-defence-debris-hits-dubai-building-468369/
+sources: The Hans India/PTI|https://www.thehansindia.com/news/international/indian-national-killed-12-injured-after-missile-debris-fall-on-building-in-dubai-1158710;;Al Arabiya/Reuters|https://english.alarabiya.net/News/gulf/2027/01/02/one-killed-12-injured-by-debris-from-air-defense-interception-in-dubai;;ABC News Australia|https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110;;Khaleej Times|https://www.khaleejtimes.com/world/mena/dubai-debris-falling-january-2-2027-indian-killed-us-israel-iran-war;;Gulf Business|https://gulfbusiness.com/en/2027/dubai/dubai-indian-national-killed-two-injured-after-air-defence-interception-debris-hits-building/;;The Week|https://www.theweek.in/news/middle-east/2027/01/02/indian-man-killed-in-dubai-after-missile-debris-falls-on-building-two-injured.html;;Siasat|https://www.siasat.com/indian-killed-after-debris-falls-on-building-in-dubai-3612066/;;Siasat (दूतावास)|https://www.siasat.com/india-urges-citizens-in-iran-uae-israel-to-remain-vigilant-3612049/;;Chitralekha|https://chitralekha.com/news/dubai-incident-amid-us-iran-war-one-indian-dead-indian-embassy-issues-safety-advisory/;;CGI Dubai|https://www.cgidubai.gov.in/page/advisory-pop-up/;;NewsDrum|https://www.newsdrum.in/business/iran-attack-petrol-price-india-dubai-flights-indians-in-gulf-12977965;;Kashmir Life|https://kashmirlife.net/indian-national-killed-two-injured-as-air-defence-debris-hits-dubai-building-468369/
 tags: दुबई, UAE, भारतीय दूतावास, हेल्पलाइन, ईरान, नाद अल शेबा, प्रवासी भारतीय
 date: 2027-01-02 11:09
+updated: 2027-01-02 15:40
 broke: 2027-01-02 10:38
 top: 2027-01-02 11:09
 image: dubai-nad-al-sheba-debris-indian-killed-two-injured-helpline.webp
@@ -14,9 +15,9 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 caption: दुबई की ऊंची इमारतें (फ़ाइल फोटो)
 image_alt: नीले आसमान के नीचे दुबई की ऊंची इमारतें
 ---
-दुबई के नाद अल शेबा इलाके में शनिवार, 2 जनवरी को एक इमारत पर मलबा गिरने से एक भारतीय नागरिक की मौत हो गई और दो लोग घायल हुए। दुबई सरकार के मीडिया दफ्तर के मुताबिक यह मलबा हवाई हमले को हवा में ही रोकने की कार्रवाई के दौरान गिरा।
+दुबई के नाद अल शेबा इलाके में शनिवार, 2 जनवरी को एक इमारत पर मलबा गिरने से एक भारतीय नागरिक की मौत हो गई और 12 लोग घायल हुए। पहले घायलों की संख्या दो बताई गई थी। दुबई सरकार के मीडिया दफ्तर के मुताबिक यह मलबा हवाई हमले को हवा में ही रोकने की कार्रवाई के दौरान गिरा।
 
-मीडिया दफ्तर ने बताया कि दोनों घायलों को ज़रूरी इलाज दिया गया है। मृतक का नाम अभी नहीं बताया गया है। घायल किस देश के हैं और उनकी हालत कैसी है, यह भी साफ नहीं है।
+मीडिया दफ्तर ने बताया कि घायलों में भारत, नेपाल और पाकिस्तान के नागरिक हैं और उन्हें ज़रूरी इलाज दिया गया है। इनमें कितने भारतीय हैं, यह नहीं बताया गया। मृतक का नाम भी जारी नहीं हुआ है। ABC न्यूज़ के मुताबिक UAE के विदेश मंत्रालय ने पूरे देश में घायलों की संख्या 13 बताई है।
 
 यह घटना उस दिन हुई जब [ईरान पर अमेरिका और इज़राइल के नए हमलों](/duniya/west-asia-iran-strikes-air-india-indigo-flights-advisory-indians-2-january/) के जवाब में ईरान ने इज़राइल और खाड़ी के देशों की तरफ मिसाइलें दागीं।
 
@@ -54,4 +55,4 @@ image_alt: नीले आसमान के नीचे दुबई की 
 
 द वीक के मुताबिक इस संघर्ष में भारतीयों की जान पहले भी गई है। 26 दिसंबर 2026 को सऊदी अरब में हूती मिसाइल हमले में दो महिलाओं की मौत हुई थी।
 
-मृतक की पहचान और परिवार को मदद के बारे में जानकारी का इंतज़ार है। यह खबर 2 जनवरी की सुबह 11 बजे तक मिली जानकारी पर आधारित है।
+मृतक की पहचान और परिवार को मदद के बारे में जानकारी का इंतज़ार है। यह खबर 2 जनवरी की दोपहर साढ़े 3 बजे तक मिली जानकारी पर आधारित है।
