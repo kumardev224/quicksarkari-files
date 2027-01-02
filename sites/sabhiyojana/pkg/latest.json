@@ -53,6 +53,14 @@
 "up-vidhwa-pension:publish",
 "up-vridhavastha-pension:publish"
 ]
+},
+{
+"seq": 7,
+"file": "p00007.zip",
+"sha256": "67db06344dc02bfe5933501825761e6190ef1318d9e1a02ff3bb4cfc08751187",
+"posts": [
+"pm-vidyalaxmi:publish"
+]
 }
 ]
 }
