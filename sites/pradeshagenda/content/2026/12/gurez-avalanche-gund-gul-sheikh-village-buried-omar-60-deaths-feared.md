@@ -1,21 +1,23 @@
-title: गुरेज में हिमस्खलनों से मौतें बढ़कर 73, 10 लापता, 2,164 लोगों को बांदीपोरा लाने की तैयारी
-seo_title: गुरेज हिमस्खलन: मौतें 73 हुईं, 10 लापता, 2,164 लोग निकाले जाएंगे
-summary: गुरेज के हिमस्खलनों में मरने वालों की संख्या 73 हो गई है और 10 लोग लापता हैं। वायुसेना 1,160 लोगों को निकाल चुकी है। सेना अब 2,164 लोगों को बांदीपोरा पहुंचाने की तैयारी में है।
+title: गुरेज में 6 दिन बाद बर्फ के नीचे से महिला ज़िंदा निकली, हिमस्खलनों में मौतें 76 हुईं
+seo_title: गुरेज हिमस्खलन: 6 दिन बाद महिला ज़िंदा मिली, मौतें 76, 5 लापता
+summary: गुरेज के गुंड गुल शेख गांव में हिमस्खलन के छह दिन बाद शनिवार को एक महिला बर्फ के नीचे से ज़िंदा निकाली गई। दो और शव मिलने से मौतें 76 हो गई हैं और 5 लोग लापता हैं।
 cat: desh
 date: 2026-12-31 17:35
-updated: 2027-01-02 14:09
+updated: 2027-01-02 16:09
 top: 2026-12-31 17:35
-sources: UNI|https://www.uniindia.com/national/defence-snowbound-gurez-evacuation/296444;;WebIndia123 (ANI)|https://news.webindia123.com/news/Articles/India/20270101/4539323.html;;Onmanorama (PTI)|https://www.onmanorama.com/news/india/2026/12/31/gurez-avalanche-deaths-jammu-kashmir.html;;Punjab Kesari (IANS)|https://english.punjabkesari.com/india/jk-cm-omar-abdullah-sats-deaths-toll-in-gurez-avalanche-could-cross-60-ld;;Deccan Chronicle|https://www.deccanchronicle.com/nation/live-gurez-avalanche-28-dead-60-missing-pm-announces-relief-2018879;;Free Press Journal|https://www.freepressjournal.in/india/pm-modi-mourns-gurez-avalanche-deaths-announces-ex-gratia;;The Hawk (IANS)|https://www.thehawk.in/news/states-and-uts/jammu-and-kashmir/gurez-avalanche-tragedy-hm-shah-assures-all-possible-assistance-31-bodies-recovered-25-still-missing;;Punjab Kesari J&K|https://jammukashmir.punjabkesari.in/national/news/gurez-avalanche-31-bodies-recovered-so-far-25-people-still-missing-2414866;;Daily Pioneer|https://dailypioneer.com/india/child-rescued-alive-from-avalanche-buried-gurez-village-toll-hits-31;;Nation Press|https://www.nationpress.com/national/gurez-avalanche-31-dead-pm-modi-assures-aid;;Prabhat Khabar|https://www.prabhatkhabar.com/national/gurez-avalanche-village-buried-snow-phone-networks-down-man-walked-3-km-alert;;Millat Times (J&K Police)|https://millattimes.com/kashmir-death-toll-in-gurez-avalanches-rises-to-72-as-10-remain-missing-fresh-bodies-recovered/;;National Herald|https://www.nationalheraldindia.com/national/gurez-avalanche-another-village-buried-death-toll-crosses-60;;NationPress|https://www.nationpress.com/all/gurez-avalanche-13-bodies-found-in-loc-village;;The Week|https://www.theweek.in/news/india/2027/01/01/gurez-avalanche-death-toll-rises.html;;The Watchers|https://watchers.news/2027/01/01/gurez-valley-avalanche-kashmir/;;Millennium Post|https://www.millenniumpost.in/big-stories/gurez-avalanche-death-toll-rises-to-73-10-missing-army-plans-evacuation-of-over-2100-people-689263;;National Herald (2 जनवरी)|https://www.nationalheraldindia.com/national/gurez-avalanche-army-iaf-rescue-operations-1160-evacuated;;Open|https://openthemagazine.com/india/kashmir-avalanches-iaf-deploys-chinooks-and-transport-aircraft-as-10-remain-missing-in-gurez;;Delhi News Live (2 जनवरी)|https://www.delhinewslive.com/national/gurez-avalanche-heavy-snow-forecast-bandipora-ganderbal-army-recovers-another-body/
+sources: UNI|https://www.uniindia.com/national/defence-snowbound-gurez-evacuation/296444;;WebIndia123 (ANI)|https://news.webindia123.com/news/Articles/India/20270101/4539323.html;;Onmanorama (PTI)|https://www.onmanorama.com/news/india/2026/12/31/gurez-avalanche-deaths-jammu-kashmir.html;;Punjab Kesari (IANS)|https://english.punjabkesari.com/india/jk-cm-omar-abdullah-sats-deaths-toll-in-gurez-avalanche-could-cross-60-ld;;Deccan Chronicle|https://www.deccanchronicle.com/nation/live-gurez-avalanche-28-dead-60-missing-pm-announces-relief-2018879;;Free Press Journal|https://www.freepressjournal.in/india/pm-modi-mourns-gurez-avalanche-deaths-announces-ex-gratia;;The Hawk (IANS)|https://www.thehawk.in/news/states-and-uts/jammu-and-kashmir/gurez-avalanche-tragedy-hm-shah-assures-all-possible-assistance-31-bodies-recovered-25-still-missing;;Punjab Kesari J&K|https://jammukashmir.punjabkesari.in/national/news/gurez-avalanche-31-bodies-recovered-so-far-25-people-still-missing-2414866;;Daily Pioneer|https://dailypioneer.com/india/child-rescued-alive-from-avalanche-buried-gurez-village-toll-hits-31;;Nation Press|https://www.nationpress.com/national/gurez-avalanche-31-dead-pm-modi-assures-aid;;Prabhat Khabar|https://www.prabhatkhabar.com/national/gurez-avalanche-village-buried-snow-phone-networks-down-man-walked-3-km-alert;;Millat Times (J&K Police)|https://millattimes.com/kashmir-death-toll-in-gurez-avalanches-rises-to-72-as-10-remain-missing-fresh-bodies-recovered/;;National Herald|https://www.nationalheraldindia.com/national/gurez-avalanche-another-village-buried-death-toll-crosses-60;;NationPress|https://www.nationpress.com/all/gurez-avalanche-13-bodies-found-in-loc-village;;The Week|https://www.theweek.in/news/india/2027/01/01/gurez-avalanche-death-toll-rises.html;;The Watchers|https://watchers.news/2027/01/01/gurez-valley-avalanche-kashmir/;;Millennium Post|https://www.millenniumpost.in/big-stories/gurez-avalanche-death-toll-rises-to-73-10-missing-army-plans-evacuation-of-over-2100-people-689263;;National Herald (2 जनवरी)|https://www.nationalheraldindia.com/national/gurez-avalanche-army-iaf-rescue-operations-1160-evacuated;;Open|https://openthemagazine.com/india/kashmir-avalanches-iaf-deploys-chinooks-and-transport-aircraft-as-10-remain-missing-in-gurez;;Delhi News Live (2 जनवरी)|https://www.delhinewslive.com/national/gurez-avalanche-heavy-snow-forecast-bandipora-ganderbal-army-recovers-another-body/;;Greater Kashmir|https://www.greaterkashmir.com/kashmir/woman-rescued-alive-after-six-days-in-gg-sheikh-village-two-more-bodies-recovered-toll-rises-to-76-12979320;;Tribune (2 जनवरी)|https://www.tribuneindia.com/news/j-k/6-days-under-snow-woman-rescued-alive-from-avalanche-hit-gg-sheikh-village-in-gurez/;;Rising Kashmir|https://risingkashmir.com/breaking/womanrescuedgurezabalanche-12979486
 tags: गुरेज, हिमस्खलन, जम्मू-कश्मीर, बांदीपोरा, बर्फबारी, उमर अब्दुल्ला
 caption: सांकेतिक तस्वीर
 image_alt: भारी बर्फ से ढकी गाड़ियां और मकान
-image: gurez-avalanche-gund-gul-sheikh-village-buried-omar-60-deaths-feared-v3.webp
-photo: gurez-avalanche-gund-gul-sheikh-village-buried-omar-60-deaths-feared-v3-photo.webp
+image: gurez-avalanche-gund-gul-sheikh-village-buried-omar-60-deaths-feared-v4.webp
+photo: gurez-avalanche-gund-gul-sheikh-village-buried-omar-60-deaths-feared-v4-photo.webp
 credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
-जम्मू-कश्मीर के गुरेज इलाके में हिमस्खलनों से मरने वालों की संख्या 73 हो गई है और 10 लोग अब भी लापता हैं। ये आंकड़े अधिकारियों ने शुक्रवार देर शाम तक के बताए हैं और शनिवार, 2 जनवरी की दोपहर की रिपोर्टों में यही संख्या है। 31 दिसंबर की शाम तक 31 शव मिले थे।
+जम्मू-कश्मीर के गुरेज में शनिवार, 2 जनवरी को गुंड गुल शेख गांव में बर्फ के नीचे से एक महिला ज़िंदा निकाली गई। गांव पर हिमस्खलन 27 दिसंबर को गिरा था, यानी वह छह दिन बाद मिली। ट्रिब्यून के मुताबिक महिला करीब 35 साल की है और पूरी तरह होश में थी।
 
-शनिवार को सेना ने रडार की मदद से एक और शव निकाला। समाचार एजेंसी ANI के वीडियो के हवाले से यह खबर दिल्ली न्यूज़ लाइव ने दी। इसके बाद का कुल आंकड़ा अभी जारी नहीं हुआ है।
+इसी दौरान दो और शव मिले। इससे गुरेज और तुलैल में मरने वालों की संख्या 76 हो गई है और 5 लोग अब भी लापता हैं। ये आंकड़े ग्रेटर कश्मीर और राइज़िंग कश्मीर ने शनिवार दोपहर की रिपोर्टों में दिए हैं।
+
+ट्रिब्यून के मुताबिक इस गांव से अब तक तीन लोग ज़िंदा निकाले जा चुके हैं। शुक्रवार को भी एक किशोर को बचाया गया था। सेना, वायुसेना, NDRF, SDRF, पुलिस और स्थानीय लोग तलाश में लगे हैं।
 
 ## रविवार को फिर भारी बर्फबारी का अनुमान
 
@@ -35,14 +37,14 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 
 | गांव | शव मिले | लापता |
 |---|---|---|
-| गुंड गुल शेख | 47 | 8 |
+| गुंड गुल शेख | 51 | 3 |
 | अब्दुलाहन | 13 | 1 |
 | बडोगाम | 6 | जानकारी नहीं |
 | अंगाईकोट | 4 | जानकारी नहीं |
 | मज़गुंड | 2 | जानकारी नहीं |
-| कुटरिनटाल | 1 | 1 |
+| कुटरिनटाल | 0 | 1 |
 
-नेशनल हेराल्ड ने भी गुंड गुल शेख में 47 और अब्दुलाहन में 13 शव मिलने की खबर दी है। मुख्यमंत्री उमर अब्दुल्ला ने शुक्रवार को इससे कम, करीब 36 शव मिलने और 20 से 25 लोगों के लापता होने की बात कही थी। दिन में आंकड़े लगातार बदलते रहे, इसलिए अंतिम संख्या तलाश पूरी होने पर ही साफ होगी।
+ये आंकड़े शनिवार दोपहर तक के हैं। ट्रिब्यून ने गुंड गुल शेख में 48 शव मिलने की खबर दी है, इसलिए इस गांव का आंकड़ा अभी अंतिम नहीं है। मुख्यमंत्री उमर अब्दुल्ला ने शुक्रवार को इससे कम, करीब 36 शव मिलने और 20 से 25 लोगों के लापता होने की बात कही थी। दिन में आंकड़े लगातार बदलते रहे, इसलिए अंतिम संख्या तलाश पूरी होने पर ही साफ होगी।
 
 ## अब्दुलाहन तक एक हफ्ते बाद पहुंची मदद
 
