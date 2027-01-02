@@ -1,0 +1,7 @@
+# Only cli.php is meant to run, and only from the cron (PHP CLI). Block web access to every file here.
+<IfModule mod_authz_core.c>
+Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+Deny from all
+</IfModule>

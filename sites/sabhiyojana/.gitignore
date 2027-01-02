@@ -1,0 +1,9 @@
+tmpdata/
+tools/poster/page.html
+__pycache__/
+# working data stays in the private workspace, not in the public repo
+data/
+tools/sy-toolkit.js
+tools/snippet-*.php
+out/
+media/
