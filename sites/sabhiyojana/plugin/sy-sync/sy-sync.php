@@ -11,7 +11,7 @@ if (!defined('ABSPATH')) exit;
 add_action('admin_menu', function () {
     add_management_page('SY Sync', 'SY Sync', 'manage_options', 'sy-sync', function () {
         require_once __DIR__ . '/lib.php';
-        $d = sy_priv_dir();
+        $d = sysync_priv_dir();
         $seq = (int) @file_get_contents($d . '/seq');
         $log = @file($d . '/sync.log') ?: [];
         $tg = is_file($d . '/telegram.txt') ? 'yes' : 'no (add telegram.txt, see README)';
