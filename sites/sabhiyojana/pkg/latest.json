@@ -80,6 +80,14 @@
 "haryana-ganna-subsidy-yojana:publish",
 "haryana-vermicompost-subsidy-yojana:publish"
 ]
+},
+{
+"seq": 10,
+"file": "p00010.zip",
+"sha256": "79e738607af134aa2cd77816be4ffb0416978453dedeab6f47eaefb9a68a02ba",
+"posts": [
+"rajasthan-uttar-matric-scholarship-scheme:publish"
+]
 }
 ]
 }
