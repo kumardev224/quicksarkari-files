@@ -9,8 +9,8 @@ sources: UNI|https://www.uniindia.com/national/defence-snowbound-gurez-evacuatio
 tags: गुरेज, हिमस्खलन, जम्मू-कश्मीर, बांदीपोरा, बर्फबारी, उमर अब्दुल्ला
 caption: सांकेतिक तस्वीर
 image_alt: भारी बर्फ से ढकी गाड़ियां और मकान
-image: gurez-avalanche-gund-gul-sheikh-village-buried-omar-60-deaths-feared-v4.webp
-photo: gurez-avalanche-gund-gul-sheikh-village-buried-omar-60-deaths-feared-v4-photo.webp
+image: gurez-avalanche-gund-gul-sheikh-village-buried-omar-60-deaths-feared-v5.webp
+photo: gurez-avalanche-gund-gul-sheikh-village-buried-omar-60-deaths-feared-v5-photo.webp
 credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
 जम्मू-कश्मीर के गुरेज में शनिवार, 2 जनवरी को गुंड गुल शेख गांव में बर्फ के नीचे से एक महिला ज़िंदा निकाली गई। गांव पर हिमस्खलन 27 दिसंबर को गिरा था, यानी वह छह दिन बाद मिली। ट्रिब्यून के मुताबिक महिला करीब 35 साल की है और पूरी तरह होश में थी।
