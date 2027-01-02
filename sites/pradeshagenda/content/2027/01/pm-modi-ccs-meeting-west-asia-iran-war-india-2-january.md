@@ -3,7 +3,7 @@ seo_title: ईरान युद्ध पर PM मोदी की CCS बै
 summary: ईरान पर अमेरिका और इज़राइल के नए हमलों के बाद प्रधानमंत्री नरेंद्र मोदी शनिवार दोपहर सुरक्षा मामलों की कैबिनेट समिति की बैठक करेंगे। इसमें खाड़ी में रह रहे भारतीयों और तेल, खाद, अनाज की सप्लाई पर चर्चा होगी।
 cat: desh
 district: 
-sources: The Tribune|https://www.tribuneindia.com/news/india/pm-modi-to-chair-ccs-meeting-today-amid-west-asia-crisis-indian-national-killed-in-dubai;;The News Mill/ANI|https://thenewsmill.com/2027/01/pm-modi-to-chair-ccs-meeting-on-west-asia-conflict-impact/;;Outlook|https://www.outlookindia.com/national/breaking-news-india-live-updates-iran-israel-us-war-jammu-kashmir-gurez-avalanche-up-election-2027-january-2;;आकाशवाणी (22 मार्च 2026)|https://www.newsonair.gov.in/pm-modi-chairs-ccs-meeting-to-review-situation-and-mitigating-measures-amid-west-asia-conflict
+sources: The Tribune|https://www.tribuneindia.com/news/india/pm-modi-to-chair-ccs-meeting-today-amid-west-asia-crisis-indian-national-killed-in-dubai;;The News Mill/ANI|https://thenewsmill.com/2027/01/pm-modi-to-chair-ccs-meeting-on-west-asia-conflict-impact/;;Outlook|https://www.outlookindia.com/national/breaking-news-india-live-updates-iran-israel-us-war-jammu-kashmir-gurez-avalanche-up-election-2027-january-2;;आकाशवाणी (22 मार्च 2026)|https://www.newsonair.gov.in/pm-modi-chairs-ccs-meeting-to-review-situation-and-mitigating-measures-amid-west-asia-conflict;;NationPress|https://www.nationpress.com/national/jaishankar-reviews-west-asia-crisis-with-envoys
 tags: नरेंद्र मोदी, CCS, सुरक्षा समिति, ईरान, पश्चिम एशिया, कच्चा तेल, खाद, भारतीय
 date: 2027-01-02 12:37
 broke: 2027-01-02 12:11
@@ -32,6 +32,8 @@ image_alt: नई दिल्ली में रायसीना हिल �
 प्रधानमंत्री मोदी ने शनिवार को X पर लिखा कि वे पश्चिम एशिया के ताज़ा घटनाक्रम से बहुत चिंतित हैं। उनके मुताबिक नए हमलों से इलाके की शांति खतरे में पड़ी है और दुनिया की ऊर्जा सुरक्षा और व्यापार पर भी असर पड़ सकता है।
 
 उन्होंने कहा कि इलाके में मौजूद भारतीयों की सुरक्षा सबसे पहले है और इसमें जहाज़ों पर काम करने वाले नाविक भी शामिल हैं। प्रधानमंत्री ने सभी पक्षों से संयम रखने, तनाव न बढ़ाने और आम लोगों को बचाने की अपील की। उन्होंने कहा कि रास्ता बातचीत और कूटनीति से ही निकलेगा और भारत शांति में मदद को तैयार है।
+
+विदेश मंत्री एस जयशंकर ने शनिवार सुबह दिल्ली में मंत्रालय के अधिकारियों और पश्चिम एशिया में तैनात भारतीय राजदूतों के साथ हालात की समीक्षा की। विदेश मंत्रालय ने कहा कि वह भारतीयों की सुरक्षा पर खास नज़र रख रहा है।
 
 ## भारत के लिए चिंता क्यों
 
