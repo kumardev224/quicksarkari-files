@@ -1,10 +1,11 @@
-title: PM मोदी 2 जनवरी को 71 हज़ार युवाओं को देंगे नियुक्ति पत्र, 3,900 करोड़ की प्रोत्साहन राशि भी
+title: रोज़गार मेला: 71 हज़ार से ज़्यादा युवाओं को मिले नियुक्ति पत्र, PM मोदी ने वीडियो कॉन्फ्रेंस से दी बधाई
 seo_title: रोज़गार मेला 2 जनवरी 2027: 71 हज़ार नियुक्ति पत्र
-summary: 21वां रोज़गार मेला शनिवार, 2 जनवरी को देश में 250 से ज़्यादा जगहों पर होगा। प्रधानमंत्री वीडियो कॉन्फ्रेंसिंग से जुड़ेंगे और विकसित भारत रोज़गार योजना के करीब 3,900 करोड़ रुपये भी जारी करेंगे।
+summary: 21वें रोज़गार मेले में शनिवार, 2 जनवरी को 71 हज़ार से ज़्यादा नए कर्मचारियों को केंद्र सरकार की नौकरी के नियुक्ति पत्र मिले। प्रधानमंत्री नरेंद्र मोदी ने उन्हें वीडियो कॉन्फ्रेंसिंग से संबोधित किया।
 cat: desh
 date: 2027-01-01 20:36
+updated: 2027-01-02 11:46
 top: 2027-01-01 20:36
-sources: Free Press Journal (PTI)|https://www.freepressjournal.in/india/pm-narendra-modi-to-disburse-3900-crore-employment-incentives-distribute-71000-appointment-letters-at-rozgar-mela-on-january-2;;The Hans India (PTI)|https://www.thehansindia.com/news/cities/new-delhi/pm-modi-to-distribute-more-than-71000-appointment-letters-to-new-recruits-on-saturday-1158392
+sources: Free Press Journal (PTI)|https://www.freepressjournal.in/india/pm-narendra-modi-to-disburse-3900-crore-employment-incentives-distribute-71000-appointment-letters-at-rozgar-mela-on-january-2;;The Hans India (PTI)|https://www.thehansindia.com/news/cities/new-delhi/pm-modi-to-distribute-more-than-71000-appointment-letters-to-new-recruits-on-saturday-1158392;;Delhi News Live|https://www.delhinewslive.com/national/rozgar-mela-71000-appointment-letters-pm-modi-new-delhi-national-media-centre/;;Devdiscourse (ANI)|https://www.devdiscourse.com/article/headlines/4027656-law-minister-arjun-ram-meghwal-attends-21st-rozgar-mela-in-jaipur-pm-modi-to-distribute-over-71000-appointment-letters;;Times Now Navbharat|https://www.timesnowhindi.com/india/aaj-ki-taza-khabar-2-january-2027-hindi-news-latest-breaking-news-or-mukhya-samachar-us-israel-iran-war-gurez-avalanche-rescue-liveblog-156748838
 tags: रोज़गार मेला, नियुक्ति पत्र, नरेंद्र मोदी, विकसित भारत रोज़गार योजना, EPFO, मनसुख मांडविया
 caption: सांकेतिक तस्वीर
 image_alt: एक कक्ष में बैठे कोट पहने युवक-युवतियां
@@ -12,9 +13,9 @@ image: rozgar-mela-2-january-2027-71000-appointment-letters-pm-vbry-3900-crore.w
 photo: rozgar-mela-2-january-2027-71000-appointment-letters-pm-vbry-3900-crore-photo.webp
 credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 ---
-प्रधानमंत्री नरेंद्र मोदी शनिवार, 2 जनवरी को 71 हज़ार से ज़्यादा नए कर्मचारियों को केंद्र सरकार की नौकरी के नियुक्ति पत्र देंगे। यह 21वां रोज़गार मेला होगा। प्रधानमंत्री वीडियो कॉन्फ्रेंसिंग से जुड़ेंगे और युवाओं को संबोधित भी करेंगे।
+देश में 71 हज़ार से ज़्यादा नए कर्मचारियों को शनिवार, 2 जनवरी को केंद्र सरकार की नौकरी के नियुक्ति पत्र मिले। यह 21वां रोज़गार मेला था। प्रधानमंत्री नरेंद्र मोदी ने युवाओं को वीडियो कॉन्फ्रेंसिंग से संबोधित किया और सभी को बधाई दी। उनके मुताबिक नियुक्ति पत्र पाने वालों में 20 हज़ार से ज़्यादा महिलाएं हैं। दिल्ली में नेशनल मीडिया सेंटर और जयपुर में राजस्थान पुलिस अकादमी का सभागार भी कार्यक्रम की जगहों में थे।
 
-समाचार एजेंसी PTI के मुताबिक इसी कार्यक्रम में प्रधानमंत्री विकसित भारत रोज़गार योजना (PM-VBRY) की करीब 3,900 करोड़ रुपये की प्रोत्साहन राशि भी जारी होगी। यह पैसा कर्मचारी भविष्य निधि संगठन (EPFO) के ज़रिए दिया जाएगा।
+सरकार ने पहले बताया था कि इसी कार्यक्रम में विकसित भारत रोज़गार योजना (PM-VBRY) की करीब 3,900 करोड़ रुपये की प्रोत्साहन राशि भी जारी होगी। यह पैसा कर्मचारी भविष्य निधि संगठन (EPFO) के ज़रिए दिया जाएगा।
 
 ## किन विभागों में मिली नौकरी
 
@@ -27,9 +28,9 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 - स्कूल शिक्षा और साक्षरता विभाग
 - वित्तीय सेवा विभाग
 
-कार्यक्रम देश में 250 से ज़्यादा जगहों पर एक साथ होगा। इस मेले को मिलाकर अब तक दिए गए नियुक्ति पत्रों की संख्या करीब 13.45 लाख हो जाएगी।
+कार्यक्रम के लिए देश में 250 से ज़्यादा जगहें तय थीं। सरकार के मुताबिक इस मेले को मिलाकर अब तक दिए गए नियुक्ति पत्रों की संख्या करीब 13.45 लाख हो जाती है।
 
-## 3,900 करोड़ रुपये किसे मिलेंगे
+## 3,900 करोड़ रुपये किसके लिए हैं
 
 यह रकम उन लोगों के लिए है जो पहली बार संगठित क्षेत्र की नौकरी में आए हैं, और उन कंपनियों के लिए जिन्होंने नए लोगों को काम दिया है।
 
