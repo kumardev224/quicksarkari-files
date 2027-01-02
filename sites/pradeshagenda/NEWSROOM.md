@@ -55,7 +55,7 @@ python3 -c "from assets import posters; posters([('fog-highway-sonipat',['घन
 - Look at the finished image with Read before publishing.
 
 ## 6. Publish
-- Reread the story against the sources, then log (`python3 newsroom.py log "what was done"`) and `python3 release.py` once per run. If the push fails, pull and retry; do not change release.py, hosting/ or the server.
+- Reread the story against the sources, then log (`python3 newsroom.py log "what was done"`) and `python3 release.py` after every one or two stories. If the push fails, pull and retry; do not change release.py, hosting/ or the server.
 - Published mistake: correct it at once, add `correction:` with what changed.
 
 Push notifications: the last lines of `static/site.js`, marked "QS Push ... (keep this line)", load the owner's own push tool (dkmalik.in) and show the subscribe box. NEVER remove or change them, also when rewriting site.js. Files named by that tool on the server are not ours; leave them alone.
