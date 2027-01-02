@@ -13,6 +13,10 @@ $todo = array_values(array_filter($L['packs'], fn($p) => (int) $p['seq'] > $have
 if (!$todo) exit;                                // nothing new: done, WordPress never loaded
 
 define('WP_USE_THEMES', false);
+// WordPress and some plugins expect a web request: give them the site's own host
+$_SERVER += ['HTTP_HOST' => 'sabhiyojana.com', 'SERVER_NAME' => 'sabhiyojana.com', 'REQUEST_URI' => '/', 'REQUEST_METHOD' => 'GET', 'SERVER_PORT' => '443', 'REMOTE_ADDR' => '127.0.0.1'];
+$_SERVER['HTTPS'] = 'on';
+register_shutdown_function(function () { $e = error_get_last(); if ($e && in_array($e['type'], [E_ERROR, E_PARSE, E_CORE_ERROR, E_COMPILE_ERROR], true)) sy_log('FATAL ' . $e['message'] . ' @ ' . $e['file'] . ':' . $e['line']); });
 require sy_web_dir() . '/wp-load.php';
 require_once ABSPATH . 'wp-admin/includes/media.php';
 require_once ABSPATH . 'wp-admin/includes/file.php';
