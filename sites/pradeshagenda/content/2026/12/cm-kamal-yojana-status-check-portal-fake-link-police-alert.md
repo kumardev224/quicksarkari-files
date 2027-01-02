@@ -3,17 +3,24 @@ seo_title: CM कमल योजना स्टेटस: मोबाइल �
 summary: सीएम कमल योजना के सरकारी पोर्टल पर अब आवेदन संख्या या मोबाइल नंबर से स्थिति देखी जा सकती है। इसी बीच आगरा पुलिस ने 10 हजार रुपये दिलाने वाले फर्जी मैसेज और लिंक से सावधान किया है।
 cat: desh
 date: 2026-12-28 07:22
+updated: 2027-01-02 12:18
 tags: सीएम कमल योजना, CM Kamal Yojana Status, उत्तर प्रदेश, साइबर ठगी
 image: cm-kamal-yojana-status-check-portal-fake-link-police-alert.webp
 photo: cm-kamal-yojana-status-check-portal-fake-link-police-alert-photo.webp
 image_alt: सिलाई मशीन पर काम करती महिला
 caption: सांकेतिक तस्वीर
 credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
-sources: सीएम कमल पोर्टल|https://cmkamal.up.gov.in/Status.aspx;;Oneindia|https://hindi.oneindia.com/news/uttar-pradesh/cm-kamal-yojana-cyber-fraud-alert-status-check-update-1712997.html;;Lalluram|https://lalluram.com/cm-kamal-yojana-cyber-fraud-police-advisory/;;Amar Ujala|https://www.amarujala.com/uttar-pradesh/agra/cm-kamal-yojana-check-list-your-name-status-for-10k-rupees-2026-12-26;;Sarkari Yojana|https://sarkariyojana.com/cm-kamal-yojana-form/
+sources: सीएम कमल पोर्टल|https://cmkamal.up.gov.in/Status.aspx;;Oneindia|https://hindi.oneindia.com/news/uttar-pradesh/cm-kamal-yojana-cyber-fraud-alert-status-check-update-1712997.html;;Lalluram|https://lalluram.com/cm-kamal-yojana-cyber-fraud-police-advisory/;;Amar Ujala|https://www.amarujala.com/uttar-pradesh/agra/cm-kamal-yojana-check-list-your-name-status-for-10k-rupees-2026-12-26;;Sarkari Yojana|https://sarkariyojana.com/cm-kamal-yojana-form/;;UP Tak (गिरफ्तारी)|https://www.uptak.in/apna-up/story/cm-kamal-yojana-ai-deepfake-fake-video-10-accused-arrested-lucknow-stf-3574724-2027-01-02;;Tarun Mitra|https://www.tarunmitra.in/state/uttar-pradesh/10-arrested-for-spreading-confusion-on-cm-kamal-yojana/article-179521;;Jantantra TV|https://www.jantantratv.com/10-arrested-ai-deepfake-videos-cm-kamal-yojana/
 ---
 उत्तर प्रदेश की सीएम कमल योजना में फॉर्म भर चुकी महिलाएं अब सरकारी पोर्टल पर खुद देख सकती हैं कि उनका आवेदन कहां तक पहुंचा। इसके लिए आवेदन संख्या या पंजीकृत मोबाइल नंबर डालना होता है। पहले यही विकल्प खोलने पर सिर्फ इतना लिखा आता था कि जानकारी SMS से भेजी जाएगी।
 
 यह सुविधा ऐसे समय शुरू हुई है जब योजना के नाम पर ठगी की कोशिशें भी बढ़ी हैं। आगरा के बमरौली कटारा थाने के इंस्पेक्टर डीसी शुक्ला ने लोगों को 10 हजार रुपये दिलाने वाले मैसेज और लिंक से सावधान रहने को कहा है।
+
+## नया अपडेट: फर्जी वीडियो के मामले में 10 गिरफ्तार
+
+लखनऊ की हज़रतगंज पुलिस और STF ने योजना पर AI से बने फर्जी वीडियो फैलाने के आरोप में 10 लोगों को गिरफ्तार किया है। पुलिस के मुताबिक फेसबुक और X पर चले इन वीडियो में दावा था कि अदालत के आदेश पर महिलाओं को योजना का पैसा ब्याज समेत लौटाना होगा। पुलिस ने इसे भ्रामक बताया है।
+
+मुकदमा 31 दिसंबर को दर्ज हुआ था और 10 मोबाइल फोन बरामद हुए हैं। आरोपी उत्तर प्रदेश के अलग-अलग ज़िलों के हैं। आरोपों पर फैसला अदालत करेगी। मुख्यमंत्री भी 31 दिसंबर को कह चुके हैं कि [यह रकम वापस नहीं ली जाएगी](/desh/cm-kamal-yojana-50-lakh-women-sitapur-rajnath-31-december/)।
 
 ## स्थिति ऐसे देखें
 
