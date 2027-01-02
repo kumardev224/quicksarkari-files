@@ -1,1 +1,12 @@
-{"packs":[]}
+{
+"packs": [
+{
+"seq": 1,
+"file": "p00001.zip",
+"sha256": "55979f80647034b14f774756883b28255a9250ea57ad857a6587bc3f2ab3abf7",
+"posts": [
+"mp-scooty-yojana:draft"
+]
+}
+]
+}
