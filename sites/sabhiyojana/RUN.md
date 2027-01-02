@@ -25,7 +25,7 @@ Read this file fully at the start of every run. Work only inside `sites/sabhiyoj
 - Slugs never contain a year; the year goes only in title/SEO title/text (first week of January: update titles to the new year after checking facts).
 - Categories: central-govt-yojana haryana-yojana kisan-yojana mahila-yojana online-services other-state-yojana pension-yojana rajasthan-yojana student-yojana.
 - Simple Hindi, no separator lines, internal links `[[slug|text]]`, category links `/category/<slug>/`. Trust box, author box and WhatsApp box are added by the site itself.
-- Open application last date: pass `last_date='YYYY-MM-DD|योजना का नाम'` (the last-date page lists it); `last_date=''` removes it when the window closes.
+- Open application last date: pass `last_date='YYYY-MM-DD|योजना का नाम'`; the site merges these into sy_last_dates() (snippet 7, since 2 Jan 2027) for the sidebar and /yojana-last-date-list/; `last_date=''` removes it when the window closes. Old rows that are written directly in snippet 7 can only be changed with the PC (BACKUP.md); if one of those needs changing and the PC is off, set `last_date` on the post instead and add `pending('remove old snippet-7 row <slug>')`.
 
 ## 4. Poster (Style A, new posts only)
 - `lib('cat')` gives unused Pexels ids; `show(ids)` makes a contact sheet: LOOK at it with Read. Or find a new photo: WebSearch `pexels photo india <scene>`, take the number from a pexels.com/photo/... link.
@@ -44,8 +44,11 @@ Read this file fully at the start of every run. Work only inside `sites/sabhiyoj
 🔗 {{url}}
 ```
 `{{url}}` is filled in by the site. No hashtags, no other links. New posts always get one; updates only when facts changed.
+- Check `status()` first. If `status()['telegram']` is True: always pass `tg=` in the pack (the site sends it once, after the post is live).
+- If it is False (the owner has not created telegram.txt yet): if the PC is reachable (built-in browser tools work), send the message the old way after the post is live (BACKUP.md: quicksarkari.com tab, POST /wp-json/qs/v1/tg-notify {text, plain:1}, with the real URL) and do NOT pass `tg=`; if the PC is not reachable, pass `tg=` anyway (it waits on the site and goes out when telegram.txt is added). Never both, or the alert is doubled.
 
 ## 6. Publish
+- New posts go out as `status='publish'` directly (the owner approved the method on 2 Jan 2027 after the test draft); drafts only when the owner must see something first.
 - `python3 release.py` once per run (packs everything in `out/`, pushes). The site applies it within 5 minutes, purges the cache and sends the Telegram messages.
 - Save the tracker first (`save_tracker(T)`; add one `T['log']` line: date time, slugs, new/improved/update; keep the last 40). release.py commits the tracker and photo library too.
 - Search Console "Request indexing" needs the owner's browser: if the PC is reachable do it (old method, see BACKUP.md), else `pending('gsc index <url>')`. Rank Math Instant Indexing and the sitemap still run on the site by themselves.
