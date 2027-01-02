@@ -3,9 +3,10 @@ seo_title: ईरान ने खाड़ी में तेल टैंक�
 summary: ईरान के रिवोल्यूशनरी गार्ड ने फारस और ओमान की खाड़ी के तेल टर्मिनलों पर टैंकर लगाने पर रोक का ऐलान किया है। रोक भारतीय समय से शाम 7 बजे से है। भारत अपनी ज़रूरत का 88.7% कच्चा तेल आयात करता है।
 cat: duniya
 district: 
-sources: Middle East Eye|https://www.middleeasteye.net/live-blog/live-blog-update/irgc-bans-oil-tankers-docking-gulf-gulf-oman-terminals;;Marketcalls|https://www.marketcalls.in/commodities/irgc-tanker-ban-bars-gulf-oil-terminals-from-7-pm-ist.html;;APA|https://en.apa.az/asia/irgc-bans-tankers-from-docking-at-oil-terminals-in-persian-gulf-and-gulf-of-oman-545768;;Clash Report|https://clashreport.com/world/articles/iran-s-irgc-bans-oil-tankers-from-gulf-terminals-starting-at-5-pm-sdjkdat4r9;;The Week|https://www.theweek.in/news/middle-east/2027/01/01/two-indian-seafarers-missing-after-projectile-strikes-oil-tanker-in-strait-of-hormuz.html;;The National|https://www.thenationalnews.com/news/uae/2027/01/01/indian-consulate-in-dubai-focuses-on-safety-of-sailors-after-tanker-attack-in-strait-of-hormuz/;;IANS/ap7am|https://www.ap7am.com/en/142643/two-indian-seafarers-missing-after-liberia-flagged-oil-tanker-attacked-in-hormuz-strait
+sources: Middle East Eye|https://www.middleeasteye.net/live-blog/live-blog-update/irgc-bans-oil-tankers-docking-gulf-gulf-oman-terminals;;Marketcalls|https://www.marketcalls.in/commodities/irgc-tanker-ban-bars-gulf-oil-terminals-from-7-pm-ist.html;;APA|https://en.apa.az/asia/irgc-bans-tankers-from-docking-at-oil-terminals-in-persian-gulf-and-gulf-of-oman-545768;;Clash Report|https://clashreport.com/world/articles/iran-s-irgc-bans-oil-tankers-from-gulf-terminals-starting-at-5-pm-sdjkdat4r9;;The Week|https://www.theweek.in/news/middle-east/2027/01/01/two-indian-seafarers-missing-after-projectile-strikes-oil-tanker-in-strait-of-hormuz.html;;The National|https://www.thenationalnews.com/news/uae/2027/01/01/indian-consulate-in-dubai-focuses-on-safety-of-sailors-after-tanker-attack-in-strait-of-hormuz/;;IANS/ap7am|https://www.ap7am.com/en/142643/two-indian-seafarers-missing-after-liberia-flagged-oil-tanker-attacked-in-hormuz-strait;;Reuters/WHBL|https://whbl.com/2027/01/02/us-military-suspends-hormuz-transit-support-for-shipping-companies-bloomberg-news-reports/;;Iran International|https://iranintl.com/en/liveblog/202701023937
 tags: ईरान, तेल टैंकर, होर्मुज़, कच्चा तेल, रिवोल्यूशनरी गार्ड, भारतीय नाविक, एलपीजी
 date: 2027-01-02 11:42
+updated: 2027-01-02 16:07
 broke: 2027-01-02 10:27
 top: 2027-01-02 11:42
 image: iran-irgc-oil-tanker-docking-ban-gulf-terminals-7-pm-india-impact.webp
@@ -27,7 +28,9 @@ image_alt: समुद्र में खड़ा मालवाहक ज�
 
 गार्ड की नौसेना ने अलग बयान में कहा कि अब उसे नियम तोड़ने वाले जहाज़ों को ढूंढने की ज़रूरत नहीं होगी, वह उनमें तेल भरने की जगहों पर हमला करेगी। दूसरे बयान में चेतावनी दी गई कि नागरिक ठिकानों पर हमले जारी रहे तो ईरान का अगला जवाब बुनियादी ढांचे पर होगा।
 
-यह ईरान की घोषणा है। अब तक मिली रिपोर्टों में किसी टर्मिनल पर तेल भरना रुकने की पुष्टि नहीं है। क्लैश रिपोर्ट के मुताबिक अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप चेता चुके हैं कि ईरान ने क्षेत्र के ऊर्जा ठिकानों पर हमला किया तो उसके अपने ऊर्जा ठिकाने तबाह कर दिए जाएंगे।
+**शाम 4 बजे तक का अपडेट:** ऐलान के बाद खाड़ी के बंदरगाह खाली होने लगे हैं। [क़तर एनर्जी ने रास लफ़्फ़ान और मेसाईद बंदरगाहों पर सारा काम रोक दिया](/business/qatarenergy-ras-laffan-mesaieed-ports-suspended-india-lng-impact/) और जहाज़ों को निकलने को कहा। ओमान के सोहार बंदरगाह ने भी जहाज़ों को बाहर जाने को कहा है। रॉयटर्स ने ब्लूमबर्ग के हवाले से बताया कि अमेरिकी सेना ने होर्मुज़ पार करने वाले जहाज़ों को सुरक्षा मदद देना रोक दिया है।
+
+क्लैश रिपोर्ट के मुताबिक अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप चेता चुके हैं कि ईरान ने क्षेत्र के ऊर्जा ठिकानों पर हमला किया तो उसके अपने ऊर्जा ठिकाने तबाह कर दिए जाएंगे।
 
 ## भारत के लिए यह खबर बड़ी क्यों है
 
@@ -50,4 +53,4 @@ image_alt: समुद्र में खड़ा मालवाहक ज�
 
 ## आगे क्या
 
-नज़र इस पर रहेगी कि शाम 7 बजे के बाद खाड़ी के देश टैंकरों में तेल भरना जारी रखते हैं या नहीं। इस रोक पर भारत सरकार का कोई बयान हमें अभी नहीं मिला है। यह जानकारी 2 जनवरी की दोपहर 12 बजे से पहले तक मिली रिपोर्टों पर आधारित है। हरियाणा के वाहन चालक और किसान दाम के लिए तेल कंपनियों की रोज़ की सूची देखें और अफवाह पर भरोसा न करें।
+नज़र इस पर रहेगी कि शाम 7 बजे के बाद खाड़ी के देश टैंकरों में तेल भरना जारी रखते हैं या नहीं। इस रोक पर भारत सरकार का कोई बयान हमें अभी नहीं मिला है। यह जानकारी 2 जनवरी की शाम 4 बजे तक मिली रिपोर्टों पर आधारित है। हरियाणा के वाहन चालक और किसान दाम के लिए तेल कंपनियों की रोज़ की सूची देखें और अफवाह पर भरोसा न करें।
