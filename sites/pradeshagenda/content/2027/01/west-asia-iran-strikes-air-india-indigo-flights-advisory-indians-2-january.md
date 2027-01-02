@@ -1,12 +1,12 @@
-title: ईरान पर हमले: खामेनेई की स्थिति साफ नहीं, तेहरान की सभी उड़ानें बंद, दुबई का चेक-इन रुका
+title: ईरान पर हमले: जवाबी मिसाइलों के बीच दुबई में एक भारतीय की मौत, तेहरान की सभी उड़ानें बंद
 seo_title: ईरान पर हमला: दुबई की उड़ानें अटकीं, भारतीयों को सलाह
-summary: ईरान पर अमेरिका और इज़राइल के नए हमलों के बाद तेहरान के मुख्य एयरपोर्ट की सभी उड़ानें बंद हैं और एमिरेट्स ने दुबई से चेक-इन रोका है। सर्वोच्च नेता मोजतबा खामेनेई की स्थिति की पुष्टि नहीं हुई है।
+summary: ईरान पर अमेरिका और इज़राइल के नए हमलों के बाद तेहरान के मुख्य एयरपोर्ट की सभी उड़ानें बंद हैं और एमिरेट्स ने दुबई से चेक-इन रोका है। दुबई में मलबा गिरने से एक भारतीय की मौत हुई है।
 cat: duniya
 district: 
-sources: Business Today|https://www.businesstoday.in/world/story/us-israel-strikes-iran-4-countries-close-airspace-emirates-air-india-indigo-issue-advisories-576795-2027-01-02;;Business Today (दूतावास)|https://www.businesstoday.in/india/story/exercise-utmost-caution-airspace-closed-india-issues-advisory-for-israel-iran-amid-escalating-west-asia-conflict-576798-2027-01-02;;Siasat|https://www.siasat.com/air-india-indigo-warn-of-flight-disruptions-amid-west-asia-tensions-3612031/;;IANS/TenNews|https://tennews.in/air-india-indigo-flights-face-disruptions-as-us-israel-strikes-resume-on-iran/;;आज तक|https://www.aajtak.in/world/story/us-israel-iran-war-live-updates-trump-launched-air-strikes-airspace-close-ntc-drmt-2736532-2027-01-02;;NDTV|https://feeds.feedburner.com/ndtvnews-top-stories;;ETV भारत लाइव|https://www.etvbharat.com/hi/international/live-blog--trump-calls-irans-irgc-cancer-that-must-be-eradicated-as-us-israel-launch-fresh-strikes-in-iran-hin27010200308;;आज तक (उड़ानें)|https://www.aajtak.in/world/story/us-israel-attacks-on-iran-cause-flight-disruptions-in-west-asia-ntc-pvp-dskc-2736702-2027-01-02;;आज तक (खामेनेई)|https://www.aajtak.in/world/story/us-israel-military-strike-on-iran-targeting-mojtaba-khamenei-ntc-acwi-rptc-2736697-2027-01-02;;Iran International|https://www.iranintl.com/en/202701029854
+sources: Business Today|https://www.businesstoday.in/world/story/us-israel-strikes-iran-4-countries-close-airspace-emirates-air-india-indigo-issue-advisories-576795-2027-01-02;;Business Today (दूतावास)|https://www.businesstoday.in/india/story/exercise-utmost-caution-airspace-closed-india-issues-advisory-for-israel-iran-amid-escalating-west-asia-conflict-576798-2027-01-02;;Siasat|https://www.siasat.com/air-india-indigo-warn-of-flight-disruptions-amid-west-asia-tensions-3612031/;;IANS/TenNews|https://tennews.in/air-india-indigo-flights-face-disruptions-as-us-israel-strikes-resume-on-iran/;;आज तक|https://www.aajtak.in/world/story/us-israel-iran-war-live-updates-trump-launched-air-strikes-airspace-close-ntc-drmt-2736532-2027-01-02;;NDTV|https://feeds.feedburner.com/ndtvnews-top-stories;;ETV भारत लाइव|https://www.etvbharat.com/hi/international/live-blog--trump-calls-irans-irgc-cancer-that-must-be-eradicated-as-us-israel-launch-fresh-strikes-in-iran-hin27010200308;;आज तक (उड़ानें)|https://www.aajtak.in/world/story/us-israel-attacks-on-iran-cause-flight-disruptions-in-west-asia-ntc-pvp-dskc-2736702-2027-01-02;;आज तक (खामेनेई)|https://www.aajtak.in/world/story/us-israel-military-strike-on-iran-targeting-mojtaba-khamenei-ntc-acwi-rptc-2736697-2027-01-02;;Iran International|https://www.iranintl.com/en/202701029854;;Siasat (दूतावास)|https://www.siasat.com/india-urges-citizens-in-iran-uae-israel-to-remain-vigilant-3612049/;;Khaleej Times|https://www.khaleejtimes.com/world/mena/dubai-debris-falling-january-2-2027-indian-killed-us-israel-iran-war
 tags: ईरान, इज़राइल, अमेरिका, दुबई, एयर इंडिया, इंडिगो, उड़ानें, भारतीय दूतावास
 date: 2027-01-02 10:01
-updated: 2027-01-02 10:39
+updated: 2027-01-02 11:09
 broke: 2027-01-02 05:56
 top: 2027-01-02 10:01
 image: west-asia-iran-strikes-air-india-indigo-flights-advisory-indians-2-january.webp
@@ -19,9 +19,11 @@ image_alt: दिल्ली एयरपोर्ट पर उड़ान �
 
 एयर इंडिया और इंडिगो ने कहा है कि कुछ अंतरराष्ट्रीय उड़ानें देर से चल सकती हैं, उनका रास्ता बदल सकता है या वे रद्द हो सकती हैं। दोनों कंपनियों ने घर से निकलने से पहले वेबसाइट पर उड़ान की स्थिति देखने को कहा है।
 
-## सुबह 10:30 बजे तक के नए अपडेट
+## सुबह 11 बजे तक के नए अपडेट
 
-- **खामेनेई:** इज़राइली अधिकारियों का दावा है कि जिस इमारत पर हमला हुआ, उसमें सर्वोच्च नेता मोजतबा खामेनेई के होने के मज़बूत संकेत थे। अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने कहा कि जवाब 24 से 48 घंटे में मिल सकता है। उनकी मौत या सुरक्षित होने की कोई पुष्टि नहीं है।
+- **दुबई में भारतीय की मौत:** दुबई सरकार के मीडिया दफ्तर के मुताबिक नाद अल शेबा में एक इमारत पर मलबा गिरने से एक भारतीय की जान गई और दो लोग घायल हुए। [पूरी खबर और UAE के हेल्पलाइन नंबर यहां देखें](/duniya/dubai-nad-al-sheba-debris-indian-killed-two-injured-helpline/)।
+- **अमेरिकी सेना:** सेंट्रल कमांड ने कहा कि दो विमानवाहक पोतों से लड़ाकू विमान और टॉमहॉक मिसाइलें छोड़ी गईं।
+- **खामेनेई:** इज़राइली अधिकारियों का दावा है कि जिस इमारत पर हमला हुआ, उसमें सर्वोच्च नेता मोजतबा खामेनेई के होने के मज़बूत संकेत थे। अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने कहा कि जवाब 24 से 48 घंटे में मिल सकता है। न्यूयॉर्क टाइम्स से बातचीत में उन्होंने मौत की संभावना 50-50 या 70-30 बताई। उनकी मौत या सुरक्षित होने की कोई पुष्टि नहीं है।
 - **सईद जलीली:** ईरान के सरकारी चैनल प्रेस टीवी के हवाले से खामेनेई के सलाहकार सईद जलीली के मारे जाने की खबर है। सुबह 10:19 बजे तक ईरान सरकार की औपचारिक घोषणा नहीं आई थी।
 - **तेहरान एयरपोर्ट:** इमाम खुमैनी एयरपोर्ट की सभी उड़ानें अगली सूचना तक बंद कर दी गई हैं।
 - **ईरान का जवाब:** ईरान के रिवोल्यूशनरी गार्ड ने इज़राइल और खाड़ी के देशों में अमेरिकी ठिकानों पर हमले का दावा किया है। इन दावों की स्वतंत्र पुष्टि नहीं हुई है।
@@ -45,7 +47,7 @@ image_alt: दिल्ली एयरपोर्ट पर उड़ान �
 
 तेल अवीव में भारतीय दूतावास ने कहा है कि लोग पूरी सावधानी बरतें, सुरक्षित शेल्टर के पास रहें और बेन गुरियन एयरपोर्ट की तरफ न जाएं। इज़राइल की गैर-ज़रूरी यात्रा टालने को भी कहा गया है। दूतावास के 24 घंटे चलने वाले नंबर +972-54-7520711 और +972-54-4397194 हैं।
 
-तेहरान में भारतीय दूतावास ने भारतीयों को ज़्यादा से ज़्यादा घर के अंदर रहने, बेवजह बाहर न निकलने और दूतावास की अगली सूचना का इंतज़ार करने को कहा है।
+तेहरान में भारतीय दूतावास ने भारतीयों को ज़्यादा से ज़्यादा घर के अंदर रहने, बेवजह बाहर न निकलने और दूतावास की अगली सूचना का इंतज़ार करने को कहा है। वहां के हेल्पलाइन नंबर +989128109115, +989128109109, +989128109102 और +989932179359 हैं।
 
 ## अब तक क्या हुआ
 
@@ -59,4 +61,4 @@ image_alt: दिल्ली एयरपोर्ट पर उड़ान �
 - टिकट में दिया मोबाइल नंबर चालू रखें, ताकि बदलाव की सूचना मिल सके।
 - दुबई होकर दूसरे देश जाने वाले यात्री अगली उड़ान की स्थिति भी अलग से जांच लें।
 
-हालात तेज़ी से बदल रहे हैं। यह जानकारी 2 जनवरी की सुबह 10:30 बजे तक की है।
+हालात तेज़ी से बदल रहे हैं। यह जानकारी 2 जनवरी की सुबह 11 बजे तक की है।
