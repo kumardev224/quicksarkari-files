@@ -1,11 +1,12 @@
-title: ईरान पर अमेरिका-इज़राइल के नए हमले: दुबई की उड़ानें अटकीं, एयर इंडिया और इंडिगो ने चेताया
+title: ईरान पर हमले: खामेनेई की स्थिति साफ नहीं, तेहरान की सभी उड़ानें बंद, दुबई का चेक-इन रुका
 seo_title: ईरान पर हमला: दुबई की उड़ानें अटकीं, भारतीयों को सलाह
-summary: शनिवार तड़के ईरान पर नए हमलों के बाद ईरान, इज़राइल, इराक और सीरिया ने हवाई क्षेत्र में पाबंदी लगा दी। एमिरेट्स ने दुबई से चेक-इन रोका। भारतीय दूतावासों ने सावधानी बरतने को कहा है।
+summary: ईरान पर अमेरिका और इज़राइल के नए हमलों के बाद तेहरान के मुख्य एयरपोर्ट की सभी उड़ानें बंद हैं और एमिरेट्स ने दुबई से चेक-इन रोका है। सर्वोच्च नेता मोजतबा खामेनेई की स्थिति की पुष्टि नहीं हुई है।
 cat: duniya
 district: 
-sources: Business Today|https://www.businesstoday.in/world/story/us-israel-strikes-iran-4-countries-close-airspace-emirates-air-india-indigo-issue-advisories-576795-2027-01-02;;Business Today (दूतावास)|https://www.businesstoday.in/india/story/exercise-utmost-caution-airspace-closed-india-issues-advisory-for-israel-iran-amid-escalating-west-asia-conflict-576798-2027-01-02;;Siasat|https://www.siasat.com/air-india-indigo-warn-of-flight-disruptions-amid-west-asia-tensions-3612031/;;IANS/TenNews|https://tennews.in/air-india-indigo-flights-face-disruptions-as-us-israel-strikes-resume-on-iran/;;आज तक|https://www.aajtak.in/world/story/us-israel-iran-war-live-updates-trump-launched-air-strikes-airspace-close-ntc-drmt-2736532-2027-01-02;;NDTV|https://feeds.feedburner.com/ndtvnews-top-stories
+sources: Business Today|https://www.businesstoday.in/world/story/us-israel-strikes-iran-4-countries-close-airspace-emirates-air-india-indigo-issue-advisories-576795-2027-01-02;;Business Today (दूतावास)|https://www.businesstoday.in/india/story/exercise-utmost-caution-airspace-closed-india-issues-advisory-for-israel-iran-amid-escalating-west-asia-conflict-576798-2027-01-02;;Siasat|https://www.siasat.com/air-india-indigo-warn-of-flight-disruptions-amid-west-asia-tensions-3612031/;;IANS/TenNews|https://tennews.in/air-india-indigo-flights-face-disruptions-as-us-israel-strikes-resume-on-iran/;;आज तक|https://www.aajtak.in/world/story/us-israel-iran-war-live-updates-trump-launched-air-strikes-airspace-close-ntc-drmt-2736532-2027-01-02;;NDTV|https://feeds.feedburner.com/ndtvnews-top-stories;;ETV भारत लाइव|https://www.etvbharat.com/hi/international/live-blog--trump-calls-irans-irgc-cancer-that-must-be-eradicated-as-us-israel-launch-fresh-strikes-in-iran-hin27010200308;;आज तक (उड़ानें)|https://www.aajtak.in/world/story/us-israel-attacks-on-iran-cause-flight-disruptions-in-west-asia-ntc-pvp-dskc-2736702-2027-01-02;;आज तक (खामेनेई)|https://www.aajtak.in/world/story/us-israel-military-strike-on-iran-targeting-mojtaba-khamenei-ntc-acwi-rptc-2736697-2027-01-02;;Iran International|https://www.iranintl.com/en/202701029854
 tags: ईरान, इज़राइल, अमेरिका, दुबई, एयर इंडिया, इंडिगो, उड़ानें, भारतीय दूतावास
 date: 2027-01-02 10:01
+updated: 2027-01-02 10:39
 broke: 2027-01-02 05:56
 top: 2027-01-02 10:01
 image: west-asia-iran-strikes-air-india-indigo-flights-advisory-indians-2-january.webp
@@ -17,6 +18,15 @@ image_alt: दिल्ली एयरपोर्ट पर उड़ान �
 अमेरिका और इज़राइल ने शनिवार, 2 जनवरी की सुबह ईरान के कई ठिकानों पर नए हमले किए। इसके बाद पश्चिम एशिया में हवाई यातायात गड़बड़ा गया है। दुबई, शारजाह और खाड़ी के दूसरे शहरों को जाने वाले भारतीय यात्रियों पर इसका सीधा असर पड़ा है।
 
 एयर इंडिया और इंडिगो ने कहा है कि कुछ अंतरराष्ट्रीय उड़ानें देर से चल सकती हैं, उनका रास्ता बदल सकता है या वे रद्द हो सकती हैं। दोनों कंपनियों ने घर से निकलने से पहले वेबसाइट पर उड़ान की स्थिति देखने को कहा है।
+
+## सुबह 10:30 बजे तक के नए अपडेट
+
+- **खामेनेई:** इज़राइली अधिकारियों का दावा है कि जिस इमारत पर हमला हुआ, उसमें सर्वोच्च नेता मोजतबा खामेनेई के होने के मज़बूत संकेत थे। अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने कहा कि जवाब 24 से 48 घंटे में मिल सकता है। उनकी मौत या सुरक्षित होने की कोई पुष्टि नहीं है।
+- **सईद जलीली:** ईरान के सरकारी चैनल प्रेस टीवी के हवाले से खामेनेई के सलाहकार सईद जलीली के मारे जाने की खबर है। सुबह 10:19 बजे तक ईरान सरकार की औपचारिक घोषणा नहीं आई थी।
+- **तेहरान एयरपोर्ट:** इमाम खुमैनी एयरपोर्ट की सभी उड़ानें अगली सूचना तक बंद कर दी गई हैं।
+- **ईरान का जवाब:** ईरान के रिवोल्यूशनरी गार्ड ने इज़राइल और खाड़ी के देशों में अमेरिकी ठिकानों पर हमले का दावा किया है। इन दावों की स्वतंत्र पुष्टि नहीं हुई है।
+
+हमलों में कुल कितने लोग मारे गए, इसका कोई आधिकारिक आंकड़ा अभी नहीं आया है।
 
 ## कहां-कहां हवाई क्षेत्र पर पाबंदी
 
@@ -41,7 +51,7 @@ image_alt: दिल्ली एयरपोर्ट पर उड़ान �
 
 तेहरान, मशहद और करज में धमाकों की खबर है। इज़राइली सेना का कहना है कि मिसाइल ठिकानों और वायु रक्षा प्रणाली को निशाना बनाया गया। अमेरिका और इज़राइल ने परमाणु और सैन्य ठिकानों पर हमले की बात कही है।
 
-ईरान के सर्वोच्च नेता मोजतबा खामेनेई को भी निशाना बनाए जाने की खबरें हैं, लेकिन उनकी स्थिति साफ नहीं है। ईरान ने जवाब में इज़राइल की तरफ मिसाइलें दागीं। सऊदी अरब के मुताबिक उसने अल-खर्ज की तरफ आ रही पांच बैलिस्टिक मिसाइलें मार गिराईं।
+ईरान ने जवाब में इज़राइल की तरफ मिसाइलें दागीं। सऊदी अरब के मुताबिक उसने अल-खर्ज की तरफ आ रही पांच बैलिस्टिक मिसाइलें मार गिराईं।
 
 ## यात्री क्या करें
 
@@ -49,4 +59,4 @@ image_alt: दिल्ली एयरपोर्ट पर उड़ान �
 - टिकट में दिया मोबाइल नंबर चालू रखें, ताकि बदलाव की सूचना मिल सके।
 - दुबई होकर दूसरे देश जाने वाले यात्री अगली उड़ान की स्थिति भी अलग से जांच लें।
 
-हालात तेज़ी से बदल रहे हैं। यह जानकारी 2 जनवरी की सुबह 10 बजे तक की है।
+हालात तेज़ी से बदल रहे हैं। यह जानकारी 2 जनवरी की सुबह 10:30 बजे तक की है।
