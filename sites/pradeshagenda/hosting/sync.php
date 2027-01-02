@@ -64,3 +64,20 @@ if($tok && $tg){
     sleep(2);
   }
 }
+// Headline desk for the newsroom: title, link and time from the public feeds listed in pkg/feeds.json, newest first -> /desk.json. No article text.
+$F=json_decode((string)get($raw.'feeds.json'),true)['feeds']??[]; $sf=$dir.'/desk-seen.json'; $S=json_decode((string)@file_get_contents($sf),true)?:[]; $first=!$S; $now=time(); $mh=curl_multi_init(); $H=[]; $st=[];
+foreach(array_slice($F,0,30) as [$n,$u]) if(strpos($u,'https://')===0){ $c=curl_init($u); curl_setopt_array($c,[CURLOPT_RETURNTRANSFER=>1,CURLOPT_TIMEOUT=>20,CURLOPT_FOLLOWLOCATION=>1,CURLOPT_MAXREDIRS=>4,CURLOPT_PROTOCOLS=>CURLPROTO_HTTPS|CURLPROTO_HTTP,CURLOPT_ENCODING=>'',CURLOPT_USERAGENT=>'PradeshAgendaFeedReader/1.0 (+https://pradeshagenda.com/)']); curl_multi_add_handle($mh,$c); $H[$n]=$c; }
+do{ curl_multi_exec($mh,$run); if($run) curl_multi_select($mh,1); }while($run);
+libxml_use_internal_errors(true);
+foreach($H as $n=>$c){ $k=curl_getinfo($c,CURLINFO_HTTP_CODE); $x=$k===200?@simplexml_load_string((string)curl_multi_getcontent($c),'SimpleXMLElement',LIBXML_NOCDATA|LIBXML_NONET):false; $m=0; $newest=0;
+  if($x) foreach(array_slice($x->xpath('//*[local-name()="item" or local-name()="entry" or local-name()="url"]')?:[],0,60) as $i){
+    $g=fn($q)=>trim((string)(($i->xpath($q)?:[''])[0]));
+    $t=$g('.//*[local-name()="title"]'); $l=$g('./*[local-name()="link" or local-name()="loc"]')?:$g('./*[local-name()="link"]/@href'); $d=strtotime($g('./*[local-name()="pubDate" or local-name()="published" or local-name()="updated"]')?:$g('.//*[local-name()="publication_date"]'))?:0;
+    $t=mb_substr(trim(html_entity_decode(strip_tags($t),ENT_QUOTES|ENT_HTML5,'UTF-8')),0,220); if($t===''||strpos($l,'http')!==0) continue; $m++; $newest=max($newest,$d<=$now?$d:0);
+    $id=md5($l); if(!isset($S[$id])) $S[$id]=['t'=>$t,'l'=>$l,'s'=>$n,'p'=>$d,'f'=>$first?0:$now]; else $S[$id]['t']=$t;   // f = first seen by us; 0 = was there at the very first run
+  }
+  $st[$n]=[$k,$m,$newest?gmdate('Y-m-d H:i',$newest+19800):'']; curl_multi_remove_handle($mh,$c); }
+if($H){ $age=fn($i)=>$i['f']?:($i['p']&&$i['p']<=$now?$i['p']:0); foreach($S as $id=>$i) if($i['f']?$i['f']<$now-172800:($i['p']<$now-172800)) { if($i['f']||$i['p']) unset($S[$id]); }
+  file_put_contents($sf,json_encode($S,JSON_UNESCAPED_UNICODE)); $o=[];
+  foreach($S as $i){ $a=$age($i); $old=$i['p']&&$i['p']<$now-43200&&$i['p']<=$now; if($a>$now-43200&&!$old) $o[]=['seen'=>gmdate('Y-m-d H:i',$a+19800),'pub'=>$i['p']?gmdate('Y-m-d H:i',$i['p']+19800):'','src'=>$i['s'],'title'=>$i['t'],'link'=>$i['l']]; }
+  usort($o,fn($a,$b)=>strcmp($b['seen'],$a['seen'])); file_put_contents($web.'/desk.tmp',json_encode(['updated'=>gmdate('Y-m-d H:i',$now+19800).' IST','feeds'=>$st,'items'=>array_slice($o,0,600)],JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES)); rename($web.'/desk.tmp',$web.'/desk.json'); }
