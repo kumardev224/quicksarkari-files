@@ -96,6 +96,15 @@
 "posts": [
 "apaar-id:publish"
 ]
+},
+{
+"seq": 12,
+"file": "p00012.zip",
+"sha256": "c4f5e555b076424e4568b01fac227efece0c4369cafa24e69add39d86e5993c2",
+"posts": [
+"soil-health-card-scheme:publish",
+"udid-card-unique-disability-card:publish"
+]
 }
 ]
 }
