@@ -1,12 +1,12 @@
-title: ईरान पर हमलों के बाद PM मोदी आज करेंगे सुरक्षा समिति की बैठक, तेल, खाद और भारतीयों पर चर्चा
-seo_title: ईरान युद्ध पर PM मोदी की CCS बैठक आज, तेल और खाद पर नज़र
-summary: ईरान पर अमेरिका और इज़राइल के नए हमलों के बाद प्रधानमंत्री नरेंद्र मोदी शनिवार दोपहर सुरक्षा मामलों की कैबिनेट समिति की बैठक करेंगे। इसमें खाड़ी में रह रहे भारतीयों और तेल, खाद, अनाज की सप्लाई पर चर्चा होगी।
+title: ईरान युद्ध पर PM मोदी की अध्यक्षता में हुई सुरक्षा समिति की बैठक, शाह, राजनाथ और डोभाल शामिल
+seo_title: ईरान युद्ध पर PM मोदी की CCS बैठक, शाह, राजनाथ और डोभाल शामिल
+summary: ईरान पर अमेरिका और इज़राइल के नए हमलों के बाद प्रधानमंत्री नरेंद्र मोदी ने शनिवार को सुरक्षा मामलों की कैबिनेट समिति की बैठक की। इसमें खाड़ी में रह रहे भारतीयों की सुरक्षा और भारत पर असर की समीक्षा हुई। किसी फैसले की घोषणा अभी नहीं हुई है।
 cat: desh
 district: 
-sources: The Tribune|https://www.tribuneindia.com/news/india/pm-modi-to-chair-ccs-meeting-today-amid-west-asia-crisis-indian-national-killed-in-dubai;;The News Mill/ANI|https://thenewsmill.com/2027/01/pm-modi-to-chair-ccs-meeting-on-west-asia-conflict-impact/;;Outlook|https://www.outlookindia.com/national/breaking-news-india-live-updates-iran-israel-us-war-jammu-kashmir-gurez-avalanche-up-election-2027-january-2;;आकाशवाणी (22 मार्च 2026)|https://www.newsonair.gov.in/pm-modi-chairs-ccs-meeting-to-review-situation-and-mitigating-measures-amid-west-asia-conflict;;NationPress|https://www.nationpress.com/national/jaishankar-reviews-west-asia-crisis-with-envoys;;The Tribune (राज्यपाल)|https://tribuneindia.com/news/india/amid-west-asia-escalation-key-meeting-of-governors-l-gs-called-today;;Delhi News Live|https://www.delhinewslive.com/national/pm-modi-ccs-meeting-west-asia-fta-video-conference-chief-ministers-rescheduled/;;पंजाब केसरी|https://haryana.punjabkesari.in/haryana/news/chief-minister-saini-s-2-day-schedule-has-been-released-he-will-attend-a-meetin-2415153
+sources: News24|https://news24online.com/india/iran-us-war-pm-modi-chairs-high-level-security-meet-with-amit-shah-rajnath-singh-and-ajit-doval/967997;;Ten News/IANS|https://tennews.in/pm-modi-chairs-cabinet-committee-on-security-meet-on-west-asia-conflict/;;Daily Jagran|https://www.thedailyjagran.com/india/news/pm-modi-to-chair-cabinet-committee-on-security-meeting-today-to-review-us-iran-war-calls-for-restraint-10342203;;The Tribune|https://www.tribuneindia.com/news/india/pm-modi-to-chair-ccs-meeting-today-amid-west-asia-crisis-indian-national-killed-in-dubai;;The News Mill/ANI|https://thenewsmill.com/2027/01/pm-modi-to-chair-ccs-meeting-on-west-asia-conflict-impact/;;Outlook|https://www.outlookindia.com/national/breaking-news-india-live-updates-iran-israel-us-war-jammu-kashmir-gurez-avalanche-up-election-2027-january-2;;आकाशवाणी (22 मार्च 2026)|https://www.newsonair.gov.in/pm-modi-chairs-ccs-meeting-to-review-situation-and-mitigating-measures-amid-west-asia-conflict;;NationPress|https://www.nationpress.com/national/jaishankar-reviews-west-asia-crisis-with-envoys;;The Tribune (राज्यपाल)|https://tribuneindia.com/news/india/amid-west-asia-escalation-key-meeting-of-governors-l-gs-called-today;;Delhi News Live|https://www.delhinewslive.com/national/pm-modi-ccs-meeting-west-asia-fta-video-conference-chief-ministers-rescheduled/;;पंजाब केसरी|https://haryana.punjabkesari.in/haryana/news/chief-minister-saini-s-2-day-schedule-has-been-released-he-will-attend-a-meetin-2415153
 tags: नरेंद्र मोदी, CCS, सुरक्षा समिति, ईरान, पश्चिम एशिया, कच्चा तेल, खाद, भारतीय
 date: 2027-01-02 12:37
-updated: 2027-01-02 14:09
+updated: 2027-01-02 15:34
 broke: 2027-01-02 12:11
 top: 2027-01-02 12:37
 image: pm-modi-ccs-meeting-west-asia-iran-war-india-2-january.webp
@@ -15,18 +15,30 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 caption: नई दिल्ली का रायसीना हिल इलाका (फ़ाइल फोटो)
 image_alt: नई दिल्ली में रायसीना हिल का चौड़ा दृश्य
 ---
-प्रधानमंत्री नरेंद्र मोदी शनिवार, 2 जनवरी की दोपहर सुरक्षा मामलों की कैबिनेट समिति (CCS) की बैठक करेंगे। अंग्रेज़ी अखबार द ट्रिब्यून ने आधिकारिक सूत्रों के हवाले से बताया कि बैठक में पश्चिम एशिया के संघर्ष और भारत पर उसके असर की समीक्षा होगी।
+प्रधानमंत्री नरेंद्र मोदी ने शनिवार, 2 जनवरी को सुरक्षा मामलों की कैबिनेट समिति (CCS) की बैठक की अध्यक्षता की। समाचार एजेंसी IANS के मुताबिक बैठक में पश्चिम एशिया के हालात, भारत पर उनके असर और खाड़ी देशों में रह रहे भारतीयों की सुरक्षा पर बात हुई। दोपहर साढ़े 3 बजे तक की खबरों में किसी फैसले की घोषणा नहीं है।
+
+## बैठक में कौन-कौन रहा
+
+IANS के मुताबिक बैठक में ये लोग मौजूद थे:
+
+- रक्षा मंत्री राजनाथ सिंह और गृह मंत्री अमित शाह
+- विदेश मंत्री एस जयशंकर और पेट्रोलियम मंत्री हरदीप सिंह पुरी
+- राष्ट्रीय सुरक्षा सलाहकार अजीत डोभाल
+- विदेश सचिव पवन कपूर और पूर्व विदेश सचिव विक्रम मिसरी
+- प्रधानमंत्री के प्रधान सचिव पी के मिश्रा और शक्तिकांत दास
 
 यह बैठक [ईरान पर अमेरिका और इज़राइल के नए हमलों](/duniya/west-asia-iran-strikes-air-india-indigo-flights-advisory-indians-2-january/) के कुछ घंटे बाद बुलाई गई है। CCS देश की सुरक्षा पर फैसला लेने वाली सबसे बड़ी सरकारी समिति है। प्रधानमंत्री इसके अध्यक्ष होते हैं और रक्षा, गृह, वित्त और विदेश मंत्री इसके सदस्य।
 
-## बैठक में किन बातों पर नज़र
+## किन बातों पर नज़र थी
+
+बैठक से पहले द ट्रिब्यून ने आधिकारिक सूत्रों के हवाले से ये मुद्दे बताए थे:
 
 - **विदेश में रह रहे भारतीय:** खाड़ी और पश्चिम एशिया के देशों में रहने वाले भारतीयों की सुरक्षा।
 - **ईंधन:** देश में ईंधन की सप्लाई पर असर।
 - **खाद:** किसानों के लिए उर्वरक की उपलब्धता।
 - **अनाज और खाने का सामान:** सप्लाई में रुकावट का खतरा।
 
-बैठक का ठीक समय, जगह और उसमें बुलाए गए लोगों की सूची सामने नहीं आई है। कोई फैसला भी अभी घोषित नहीं हुआ है।
+न्यूज़ 24 के मुताबिक बैठक में ऊर्जा की सप्लाई और व्यापार के रास्तों की भी समीक्षा हुई। सरकार ने भारतीयों को वापस लाने की किसी योजना का ऐलान इन खबरों के आने तक नहीं किया था।
 
 ## राज्यपालों की भी बैठक, मुख्यमंत्रियों वाली बैठक टली
 
@@ -46,7 +58,7 @@ image_alt: नई दिल्ली में रायसीना हिल �
 
 शनिवार को दुबई के नाद अल शेबा में हवाई हमला रोकने के दौरान गिरे मलबे से [एक भारतीय की मौत हुई](/duniya/dubai-nad-al-sheba-debris-indian-killed-two-injured-helpline/) और दो लोग घायल हुए। यह जानकारी दुबई सरकार के मीडिया दफ्तर ने दी। दुबई में भारत के वाणिज्य दूतावास ने शोक जताया है और कहा है कि वह स्थानीय अधिकारियों के संपर्क में है।
 
-ईरान, इज़राइल और UAE में भारतीय मिशन लोगों को सतर्क रहने की सलाह दे चुके हैं। दूसरी चिंता तेल की है। ईरान के रिवोल्यूशनरी गार्ड ने [खाड़ी के तेल टर्मिनलों पर शाम 7 बजे से टैंकर लगाने पर रोक](/duniya/iran-irgc-oil-tanker-docking-ban-gulf-terminals-7-pm-india-impact/) का ऐलान किया है। भारत अपनी ज़रूरत का 88.7% कच्चा तेल बाहर से मंगाता है।
+ईरान, इज़राइल और UAE में भारतीय मिशन लोगों को सतर्क रहने की सलाह दे चुके हैं। UAE में मदद के लिए टोल फ्री नंबर 800 46342 और WhatsApp नंबर +971 54 309 0571 है। दूसरी चिंता तेल की है। ईरान के रिवोल्यूशनरी गार्ड ने [खाड़ी के तेल टर्मिनलों पर शाम 7 बजे से टैंकर लगाने पर रोक](/duniya/iran-irgc-oil-tanker-docking-ban-gulf-terminals-7-pm-india-impact/) का ऐलान किया है। भारत अपनी ज़रूरत का 88.7% कच्चा तेल बाहर से मंगाता है।
 
 ## मार्च 2026 में क्या तय हुआ था
 
@@ -56,4 +68,4 @@ image_alt: नई दिल्ली में रायसीना हिल �
 
 ## हरियाणा के लोगों के लिए
 
-पेट्रोल, डीज़ल, रसोई गैस या खाद की बिक्री पर किसी नई रोक की घोषणा हमें दोपहर साढ़े 12 बजे तक नहीं मिली है। किसी अफवाह पर ज़्यादा ईंधन या खाद जमा करने से बचें। जिनके परिवार के लोग खाड़ी में हैं, वे वहां के भारतीय दूतावास की सलाह मानने को कहें। बैठक के फैसले आते ही यह खबर अपडेट होगी।
+पेट्रोल, डीज़ल, रसोई गैस या खाद की बिक्री पर किसी नई रोक की घोषणा हमें दोपहर साढ़े 3 बजे तक नहीं मिली है। किसी अफवाह पर ज़्यादा ईंधन या खाद जमा करने से बचें। जिनके परिवार के लोग खाड़ी में हैं, वे वहां के भारतीय दूतावास की सलाह मानने को कहें। बैठक के फैसले सामने आते ही यह खबर अपडेट होगी।
