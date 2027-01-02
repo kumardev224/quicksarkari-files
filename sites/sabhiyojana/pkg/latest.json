@@ -88,6 +88,14 @@
 "posts": [
 "rajasthan-uttar-matric-scholarship-scheme:publish"
 ]
+},
+{
+"seq": 11,
+"file": "p00011.zip",
+"sha256": "865937ec99a1bdd5faffdd760f1aa673661cea3ffc5e7bfbc1d60b2c87b1fa1c",
+"posts": [
+"apaar-id:publish"
+]
 }
 ]
 }
