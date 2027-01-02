@@ -7,6 +7,14 @@
 "posts": [
 "mp-scooty-yojana:draft"
 ]
+},
+{
+"seq": 2,
+"file": "p00002.zip",
+"sha256": "28f91f3e2ddc10bb69f77a51a4b21171a3ddc35db218487af81b2bf31f0f28b1",
+"posts": [
+"mp-scooty-yojana:publish"
+]
 }
 ]
 }
