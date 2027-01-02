@@ -3,28 +3,32 @@ district:
 date: 2026-12-27 16:22
 tags: चिनाकुड़ी खदान, कोयला खदान हादसा, पश्चिम बंगाल, NDRF
 caption: झारखंड के धनबाद की एक कोयला खदान (फ़ाइल फोटो)
-title: चिनाकुड़ी खदान हादसा: मीथेन जमा होने से पानी निकालना रुका, 42 मौतें, 19 मज़दूर लापता
-seo_title: चिनाकुड़ी खदान हादसा: 42 मौतें, 19 लापता, पंपिंग रुकी
-summary: पश्चिम बंगाल की चिनाकुड़ी कोयला खदान में मीथेन गैस मिलने के बाद 31 दिसंबर की रात पानी निकालने का काम रोक दिया गया। ECL के मुताबिक हादसे में 42 मौतें हुई हैं और 36 शव निकाले गए हैं।
-updated: 2027-01-01 01:38
+title: चिनाकुड़ी खदान हादसा: चारों पंप फिर चालू, पानी घटना शुरू, 19 मज़दूर अब भी फंसे होने की आशंका
+seo_title: चिनाकुड़ी खदान हादसा: चारों पंप चालू, 19 लापता
+summary: पश्चिम बंगाल की चिनाकुड़ी कोयला खदान में चारों पंप काम कर रहे हैं और पानी धीरे-धीरे घट रहा है। 19 मज़दूरों के फंसे होने की आशंका है। ECL के मुताबिक हादसे में 42 मौतें हुई हैं और 36 शव निकाले गए हैं।
+updated: 2027-01-02 11:10
 correction: 27 दिसंबर की खबर में मौतों का पुष्ट आंकड़ा 50 लिखा गया था। खदान कंपनी ECL के मुताबिक 31 दिसंबर तक यह आंकड़ा 42 है। इसे ठीक किया गया है।
-sources: Asianet Newsable (ANI)|https://newsable.asianetnews.com/india/chinakuri-mine-rescue-operation-continues-amidst-pumping-efforts-articleshow-7fte5fa;;Down To Earth|https://www.downtoearth.org.in/amp/story/mining/chinakuri-coal-mine-explosion-death-toll-rises-to-50-as-rescue-operations-continue;;Khaleej Times (AFP)|https://www.khaleejtimes.com/asia/india-chinakuri-coal-mine-families-clash-police-compensation-cuts-rescue-delays;;पत्रिका|https://www.patrika.com/national-news/west-bengal-chinakuri-coal-mine-blast-ecl-jobs-21275581;;Business Standard (PTI)|https://www.business-standard.com/amp/india-news/bengal-coal-mine-blast-rescuers-struggle-to-progress-on-last-day-of-2026-126123100145_1.html;;Nation Press|https://www.nationpress.com/national/methane-stalls-chinakuri-mine-rescue;;KhanList (Hindustan Times)|https://khanlist.com/story/bengals-chinakuri-coal-mine-blast-rescue-enters-day-19-36-171db5ba
+sources: Asianet Newsable (ANI)|https://newsable.asianetnews.com/india/chinakuri-mine-rescue-operation-continues-amidst-pumping-efforts-articleshow-7fte5fa;;Down To Earth|https://www.downtoearth.org.in/amp/story/mining/chinakuri-coal-mine-explosion-death-toll-rises-to-50-as-rescue-operations-continue;;Khaleej Times (AFP)|https://www.khaleejtimes.com/asia/india-chinakuri-coal-mine-families-clash-police-compensation-cuts-rescue-delays;;पत्रिका|https://www.patrika.com/national-news/west-bengal-chinakuri-coal-mine-blast-ecl-jobs-21275581;;Business Standard (PTI)|https://www.business-standard.com/amp/india-news/bengal-coal-mine-blast-rescuers-struggle-to-progress-on-last-day-of-2026-126123100145_1.html;;Nation Press|https://www.nationpress.com/national/methane-stalls-chinakuri-mine-rescue;;KhanList (Hindustan Times)|https://khanlist.com/story/bengals-chinakuri-coal-mine-blast-rescue-enters-day-19-36-171db5ba;;Deccan Herald|https://www.deccanherald.com/india/bengal-mine-blast-19-feared-trapped-as-dewatering-continues-4275137;;ETV भारत|https://www.etvbharat.com/hi/bharat/west-bengal-chinakuri-coal-mine-blast-dewatering-underway-as-19-miners-remain-trapped-hin27010201033
 image: chinakuri-coal-mine-blast-36-bodies-recovered-v4.webp
 photo: chinakuri-coal-mine-blast-36-bodies-recovered-v4-photo.webp
 credit: फोटो: Pexels, ग्राफ़िक: प्रदेश एजेंडा
 image_alt: झारखंड की एक कोयला खदान की फ़ाइल फोटो
 ---
-पश्चिम बंगाल के आसनसोल के पास चिनाकुड़ी कोयला खदान में फंसे मज़दूरों की तलाश को 31 दिसंबर की रात एक और झटका लगा। हवा की जांच में पानी के ऊपर मीथेन गैस जमा मिली, जिसके बाद खदान से पानी निकालने का काम रोक दिया गया। नेशन प्रेस ने ईस्टर्न कोलफील्ड्स लिमिटेड (ECL) के रात 10:50 बजे के बुलेटिन के हवाले से यह जानकारी दी है।
+पश्चिम बंगाल के आसनसोल के पास चिनाकुड़ी कोयला खदान से पानी निकालने का काम फिर चल रहा है। खदान कंपनी ईस्टर्न कोलफील्ड्स लिमिटेड (ECL) के ताज़ा बुलेटिन के मुताबिक शनिवार, 2 जनवरी को अंदर लगे चारों पंप चालू हैं और पानी का स्तर धीरे-धीरे घट रहा है। कम से कम 19 मज़दूरों के अब भी अंदर फंसे होने की आशंका है।
 
-ECL के मुताबिक हादसे में 42 लोगों की मौत हुई है और 36 शव निकालकर परिवारों को सौंपे जा चुके हैं। बाकी छह शव अभी खदान से निकाले जाने हैं। 19 मज़दूर अब भी लापता हैं। समाचार एजेंसी PTI ने ECL के प्रमुख सतीश झा के हवाले से फंसे लोगों की संख्या 20 बताई है।
+तीन बचाव टीमें खदान के भीतर काम कर रही हैं और दो टीमें तैयार रखी गई हैं। मीथेन के स्तर पर लगातार नज़र रखी जा रही है। पानी पूरी तरह निकलने में कितना समय लगेगा, यह नहीं बताया गया है।
+
+इससे पहले 31 दिसंबर की रात तलाश को झटका लगा था। हवा की जांच में पानी के ऊपर मीथेन गैस जमा मिली, जिसके बाद खदान से पानी निकालने का काम रोक दिया गया। नेशन प्रेस ने ECL के रात 10:50 बजे के बुलेटिन के हवाले से यह जानकारी दी है।
+
+ECL के मुताबिक हादसे में 42 लोगों की मौत हुई है और 36 शव निकालकर परिवारों को सौंपे जा चुके हैं। बाकी छह शव खदान में दिख चुके हैं, पर पानी और मलबे की वजह से अभी निकाले नहीं जा सके हैं। 19 मज़दूर अब भी लापता हैं। समाचार एजेंसी PTI ने ECL के प्रमुख सतीश झा के हवाले से फंसे लोगों की संख्या 20 बताई है।
 
 धमाका 13 दिसंबर को ECL की चिनाकुड़ी नंबर 3 भूमिगत खदान में हुआ था। यह खदान पश्चिम बर्धमान ज़िले के कुल्टी इलाके में है।
 
-## पंप दोबारा कब चलेंगे
+## बचाव में सबसे बड़ी रुकावट पानी
 
-काम एहतियात के तौर पर रोका गया है, ताकि जमा गैस का असर कम हो जाए। हालात सुरक्षित होने पर ही पंप दोबारा चलाए जाएंगे। इसके लिए कोई समय नहीं बताया गया है।
+31 दिसंबर को काम एहतियात के तौर पर रोका गया था, ताकि जमा गैस का असर कम हो जाए।
 
-पानी इस बचाव की सबसे बड़ी रुकावट बना हुआ है। खदान का आखिरी हिस्सा पूरी तरह डूबा है और पानी घटे बिना टीमें आगे नहीं जा सकतीं। अब तक बचाव टीमों को 320 बार लगाया जा चुका है। सेना और NDRF के जवान भी इस काम में शामिल हैं।
+खदान का आखिरी हिस्सा पानी में डूबा था और पानी घटे बिना टीमें आगे नहीं जा सकतीं। अब तक बचाव टीमों को 326 बार लगाया जा चुका है। सेना और NDRF के जवान भी इस काम में शामिल हैं।
 
 PTI के मुताबिक पंप और गैस पर काबू का तरीका नाकाम रहा तो ज़मीन की सतह से ड्रिलिंग की जाएगी। रिलायंस, एस्सार, ऑयल इंडिया और ONGC के विशेषज्ञ इसकी योजना दे चुके हैं। ड्रिलिंग मशीन मौके पर है, पर गुरुवार तक खुदाई शुरू नहीं हुई थी।
 
