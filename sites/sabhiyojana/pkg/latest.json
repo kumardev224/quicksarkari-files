@@ -43,6 +43,16 @@
 "posts": [
 "pm-matru-vandana-yojana:publish"
 ]
+},
+{
+"seq": 6,
+"file": "p00006.zip",
+"sha256": "28a56f853cc0ca1cd9910a17417633204b27855f8223f0dad1095460d449eca8",
+"posts": [
+"mukhyamantri-uchch-shiksha-chhatravritti-yojana:publish",
+"up-vidhwa-pension:publish",
+"up-vridhavastha-pension:publish"
+]
 }
 ]
 }
