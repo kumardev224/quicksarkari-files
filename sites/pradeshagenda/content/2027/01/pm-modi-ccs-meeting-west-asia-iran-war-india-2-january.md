@@ -1,12 +1,12 @@
-title: ईरान युद्ध पर PM मोदी की अध्यक्षता में हुई सुरक्षा समिति की बैठक, शाह, राजनाथ और डोभाल शामिल
-seo_title: ईरान युद्ध पर PM मोदी की CCS बैठक, शाह, राजनाथ और डोभाल शामिल
-summary: ईरान पर अमेरिका और इज़राइल के नए हमलों के बाद प्रधानमंत्री नरेंद्र मोदी ने शनिवार को सुरक्षा मामलों की कैबिनेट समिति की बैठक की। इसमें खाड़ी में रह रहे भारतीयों की सुरक्षा और भारत पर असर की समीक्षा हुई। किसी फैसले की घोषणा अभी नहीं हुई है।
+title: ईरान युद्ध पर CCS बैठक: PM मोदी ने भारतीयों की सुरक्षा और ऊर्जा की तैयारी पहले करने को कहा
+seo_title: CCS बैठक में PM मोदी: भारतीयों की सुरक्षा, ऊर्जा की तैयारी पहले
+summary: प्रधानमंत्री नरेंद्र मोदी ने शनिवार को सुरक्षा मामलों की कैबिनेट समिति की बैठक में खाड़ी के भारतीयों और नाविकों की सुरक्षा को सबसे ऊपर रखा। उन्होंने तेल-गैस की सप्लाई में रुकावट के लिए पहले से तैयारी करने को कहा।
 cat: desh
 district: 
-sources: News24|https://news24online.com/india/iran-us-war-pm-modi-chairs-high-level-security-meet-with-amit-shah-rajnath-singh-and-ajit-doval/967997;;Ten News/IANS|https://tennews.in/pm-modi-chairs-cabinet-committee-on-security-meet-on-west-asia-conflict/;;Daily Jagran|https://www.thedailyjagran.com/india/news/pm-modi-to-chair-cabinet-committee-on-security-meeting-today-to-review-us-iran-war-calls-for-restraint-10342203;;The Tribune|https://www.tribuneindia.com/news/india/pm-modi-to-chair-ccs-meeting-today-amid-west-asia-crisis-indian-national-killed-in-dubai;;The News Mill/ANI|https://thenewsmill.com/2027/01/pm-modi-to-chair-ccs-meeting-on-west-asia-conflict-impact/;;Outlook|https://www.outlookindia.com/national/breaking-news-india-live-updates-iran-israel-us-war-jammu-kashmir-gurez-avalanche-up-election-2027-january-2;;आकाशवाणी (22 मार्च 2026)|https://www.newsonair.gov.in/pm-modi-chairs-ccs-meeting-to-review-situation-and-mitigating-measures-amid-west-asia-conflict;;NationPress|https://www.nationpress.com/national/jaishankar-reviews-west-asia-crisis-with-envoys;;The Tribune (राज्यपाल)|https://tribuneindia.com/news/india/amid-west-asia-escalation-key-meeting-of-governors-l-gs-called-today;;Delhi News Live|https://www.delhinewslive.com/national/pm-modi-ccs-meeting-west-asia-fta-video-conference-chief-ministers-rescheduled/;;पंजाब केसरी|https://haryana.punjabkesari.in/haryana/news/chief-minister-saini-s-2-day-schedule-has-been-released-he-will-attend-a-meetin-2415153
+sources: IANS|https://ianslive.in/ccs-meet-pm-modi-stresses-safety-of-indians-in-gulf-nations-measures-to-ensure-energy-security-lead--20270102152718;;Business Today|https://www.businesstoday.in/india/story/safety-of-indians-remains-top-priority-pm-modi-reviews-west-asia-situation-lays-down-the-riot-act-for-ccs-576823-2027-01-02;;News24|https://news24online.com/india/iran-us-war-pm-modi-chairs-high-level-security-meet-with-amit-shah-rajnath-singh-and-ajit-doval/967997;;Ten News/IANS|https://tennews.in/pm-modi-chairs-cabinet-committee-on-security-meet-on-west-asia-conflict/;;Daily Jagran|https://www.thedailyjagran.com/india/news/pm-modi-to-chair-cabinet-committee-on-security-meeting-today-to-review-us-iran-war-calls-for-restraint-10342203;;The Tribune|https://www.tribuneindia.com/news/india/pm-modi-to-chair-ccs-meeting-today-amid-west-asia-crisis-indian-national-killed-in-dubai;;The News Mill/ANI|https://thenewsmill.com/2027/01/pm-modi-to-chair-ccs-meeting-on-west-asia-conflict-impact/;;Outlook|https://www.outlookindia.com/national/breaking-news-india-live-updates-iran-israel-us-war-jammu-kashmir-gurez-avalanche-up-election-2027-january-2;;आकाशवाणी (22 मार्च 2026)|https://www.newsonair.gov.in/pm-modi-chairs-ccs-meeting-to-review-situation-and-mitigating-measures-amid-west-asia-conflict;;NationPress|https://www.nationpress.com/national/jaishankar-reviews-west-asia-crisis-with-envoys;;The Tribune (राज्यपाल)|https://tribuneindia.com/news/india/amid-west-asia-escalation-key-meeting-of-governors-l-gs-called-today;;Delhi News Live|https://www.delhinewslive.com/national/pm-modi-ccs-meeting-west-asia-fta-video-conference-chief-ministers-rescheduled/;;पंजाब केसरी|https://haryana.punjabkesari.in/haryana/news/chief-minister-saini-s-2-day-schedule-has-been-released-he-will-attend-a-meetin-2415153
 tags: नरेंद्र मोदी, CCS, सुरक्षा समिति, ईरान, पश्चिम एशिया, कच्चा तेल, खाद, भारतीय
 date: 2027-01-02 12:37
-updated: 2027-01-02 15:34
+updated: 2027-01-02 16:37
 broke: 2027-01-02 12:11
 top: 2027-01-02 12:37
 image: pm-modi-ccs-meeting-west-asia-iran-war-india-2-january.webp
@@ -15,7 +15,18 @@ credit: फोटो: Pexels, ग्राफ़िक: प्रदेश ए�
 caption: नई दिल्ली का रायसीना हिल इलाका (फ़ाइल फोटो)
 image_alt: नई दिल्ली में रायसीना हिल का चौड़ा दृश्य
 ---
-प्रधानमंत्री नरेंद्र मोदी ने शनिवार, 2 जनवरी को सुरक्षा मामलों की कैबिनेट समिति (CCS) की बैठक की अध्यक्षता की। समाचार एजेंसी IANS के मुताबिक बैठक में पश्चिम एशिया के हालात, भारत पर उनके असर और खाड़ी देशों में रह रहे भारतीयों की सुरक्षा पर बात हुई। दोपहर साढ़े 3 बजे तक की खबरों में किसी फैसले की घोषणा नहीं है।
+प्रधानमंत्री नरेंद्र मोदी ने शनिवार, 2 जनवरी को सुरक्षा मामलों की कैबिनेट समिति (CCS) की बैठक की अध्यक्षता की। समाचार एजेंसी IANS के मुताबिक बैठक में पश्चिम एशिया के हालात, भारत पर उनके असर और खाड़ी देशों में रह रहे भारतीयों की सुरक्षा पर बात हुई। बैठक प्रधानमंत्री आवास, 7 लोक कल्याण मार्ग पर हुई।
+
+## बैठक में क्या कहा गया
+
+बैठक के बाद आए सरकारी बयान के मुताबिक प्रधानमंत्री ने इन बातों पर ज़ोर दिया:
+
+- **भारतीयों की सुरक्षा:** पश्चिम एशिया में रह रहे भारतीयों और जहाज़ों पर काम करने वाले नाविकों को सबसे ऊपर रखा जाए। भारतीय दूतावास वहां के भारतीयों और स्थानीय अधिकारियों से लगातार संपर्क रखें।
+- **24 घंटे मदद:** समिति को बताया गया कि दूतावासों ने संकट में फंसे भारतीयों के लिए चौबीसों घंटे मदद की व्यवस्था शुरू कर दी है।
+- **ऊर्जा:** तेल-गैस की सप्लाई, समुद्री रास्तों और व्यापार में रुकावट आ सकती है, इसलिए तैयारी पहले से हो।
+- **पिछला अनुभव:** अलग-अलग देशों से खरीद और सप्लाई का मज़बूत नेटवर्क, इस बार भी इसी अनुभव से काम लिया जाए।
+
+बयान की खबरों में तेल के भंडार का कोई आंकड़ा, नया आदेश या भारतीयों को वापस लाने की योजना नहीं बताई गई है।
 
 ## बैठक में कौन-कौन रहा
 
@@ -24,7 +35,7 @@ IANS के मुताबिक बैठक में ये लोग मौ
 - रक्षा मंत्री राजनाथ सिंह और गृह मंत्री अमित शाह
 - विदेश मंत्री एस जयशंकर और पेट्रोलियम मंत्री हरदीप सिंह पुरी
 - राष्ट्रीय सुरक्षा सलाहकार अजीत डोभाल
-- विदेश सचिव पवन कपूर और पूर्व विदेश सचिव विक्रम मिसरी
+- विदेश सचिव पवन कपूर और [नए एडिशनल NSA विक्रम मिसरी](/desh/vikram-misri-additional-nsa-two-years-appointment/)
 - प्रधानमंत्री के प्रधान सचिव पी के मिश्रा और शक्तिकांत दास
 
 यह बैठक [ईरान पर अमेरिका और इज़राइल के नए हमलों](/duniya/west-asia-iran-strikes-air-india-indigo-flights-advisory-indians-2-january/) के कुछ घंटे बाद बुलाई गई है। CCS देश की सुरक्षा पर फैसला लेने वाली सबसे बड़ी सरकारी समिति है। प्रधानमंत्री इसके अध्यक्ष होते हैं और रक्षा, गृह, वित्त और विदेश मंत्री इसके सदस्य।
@@ -38,7 +49,7 @@ IANS के मुताबिक बैठक में ये लोग मौ
 - **खाद:** किसानों के लिए उर्वरक की उपलब्धता।
 - **अनाज और खाने का सामान:** सप्लाई में रुकावट का खतरा।
 
-न्यूज़ 24 के मुताबिक बैठक में ऊर्जा की सप्लाई और व्यापार के रास्तों की भी समीक्षा हुई। सरकार ने भारतीयों को वापस लाने की किसी योजना का ऐलान इन खबरों के आने तक नहीं किया था।
+IANS के मुताबिक बैठक में दुनिया के ऊर्जा बाज़ार, व्यापार और समुद्री संपर्क पर युद्ध के असर का ब्योरा भी रखा गया।
 
 ## राज्यपालों की भी बैठक, मुख्यमंत्रियों वाली बैठक टली
 
@@ -68,4 +79,4 @@ IANS के मुताबिक बैठक में ये लोग मौ
 
 ## हरियाणा के लोगों के लिए
 
-पेट्रोल, डीज़ल, रसोई गैस या खाद की बिक्री पर किसी नई रोक की घोषणा हमें दोपहर साढ़े 3 बजे तक नहीं मिली है। किसी अफवाह पर ज़्यादा ईंधन या खाद जमा करने से बचें। जिनके परिवार के लोग खाड़ी में हैं, वे वहां के भारतीय दूतावास की सलाह मानने को कहें। बैठक के फैसले सामने आते ही यह खबर अपडेट होगी।
+पेट्रोल, डीज़ल, रसोई गैस या खाद की बिक्री पर किसी नई रोक की घोषणा हमें शाम साढ़े 4 बजे तक नहीं मिली है। किसी अफवाह पर ज़्यादा ईंधन या खाद जमा करने से बचें। जिनके परिवार के लोग खाड़ी में हैं, वे वहां के भारतीय दूतावास की सलाह मानने को कहें। सरकार कोई नया आदेश जारी करेगी तो यह खबर अपडेट होगी।
