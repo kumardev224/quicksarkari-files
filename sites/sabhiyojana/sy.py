@@ -163,6 +163,9 @@ def update_post(slug, **kw):
     if 'tg' in kw: _tg_ok(kw['tg'])
     f = OUT/f'{slug}.json'; op = json.loads(f.read_text()) if f.exists() else {'op': 'post', 'slug': slug}
     op.update(kw); op.setdefault('status', 'publish'); f.write_text(json.dumps(op, ensure_ascii=False, indent=0)); return f
+def status():
+    """Site side: {'seq': last pack applied, 'telegram': True once telegram.txt is set, 'tg_waiting': n}."""
+    return _get(f'{SITE}/wp-json/sy-sync/v1/status')
 def live(slug):
     """Live post as stored on the site (block markup, title, excerpt, cats, SEO) via the plugin's read-only endpoint."""
     return _get(f'{SITE}/wp-json/sy-sync/v1/raw?slug={slug}')

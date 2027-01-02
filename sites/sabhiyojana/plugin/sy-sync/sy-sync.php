@@ -45,3 +45,11 @@ add_action('rest_api_init', function () {
             'cats' => wp_get_post_categories($p->ID, ['fields' => 'slugs']), 'seo_title' => get_post_meta($p->ID, 'rank_math_title', true), 'seo_desc' => get_post_meta($p->ID, 'rank_math_description', true)];
     }]);
 });
+
+/** Read-only status for the cloud runs: last pack applied, whether Telegram is set up, and how many alerts wait. No secrets. */
+add_action('rest_api_init', function () {
+    register_rest_route('sy-sync/v1', '/status', ['methods' => 'GET', 'permission_callback' => '__return_true', 'callback' => function () {
+        require_once __DIR__ . '/lib.php'; $d = sysync_priv_dir(); $q = json_decode((string) @file_get_contents($d . '/tgqueue.json'), true) ?: [];
+        return ['seq' => (int) @file_get_contents($d . '/seq'), 'telegram' => (bool) sysync_tg_conf(), 'tg_waiting' => count($q)];
+    }]);
+});
