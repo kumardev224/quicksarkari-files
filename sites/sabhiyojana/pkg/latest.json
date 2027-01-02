@@ -105,6 +105,16 @@
 "soil-health-card-scheme:publish",
 "udid-card-unique-disability-card:publish"
 ]
+},
+{
+"seq": 13,
+"file": "p00013.zip",
+"sha256": "8f084b3341d76ce8171a82de0ab71402aeaa445b74c28db1db3f1e1f7fd935ea",
+"posts": [
+"janani-shishu-suraksha-karyakram:publish",
+"pm-viksit-bharat-rozgar-yojana:publish",
+"pm-vishwakarma-toolkit-scheme:publish"
+]
 }
 ]
 }
