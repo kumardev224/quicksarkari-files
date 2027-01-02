@@ -115,6 +115,16 @@
 "pm-viksit-bharat-rozgar-yojana:publish",
 "pm-vishwakarma-toolkit-scheme:publish"
 ]
+},
+{
+"seq": 14,
+"file": "p00014.zip",
+"sha256": "140f142515c9e9bdcb66b7e68885322b1088285d590f54cf5838d1493452a765",
+"posts": [
+"himachal-sukhi-parivar-yojana:publish",
+"mp-sambal-yojana:publish",
+"mukhyamantri-chikitsa-rahat-kosh-yojana:publish"
+]
 }
 ]
 }
