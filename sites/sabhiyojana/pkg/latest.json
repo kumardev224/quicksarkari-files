@@ -61,6 +61,15 @@
 "posts": [
 "pm-vidyalaxmi:publish"
 ]
+},
+{
+"seq": 8,
+"file": "p00008.zip",
+"sha256": "153ce0be03d1c8f978e105fd86302ed019b4ed75976554571aef07483b228aa1",
+"posts": [
+"mp-gaon-ki-beti-yojana:publish",
+"mp-pratibha-kiran-yojana:publish"
+]
 }
 ]
 }
