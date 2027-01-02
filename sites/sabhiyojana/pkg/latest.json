@@ -35,6 +35,14 @@
 "up-vidhwa-pension:publish",
 "up-vridhavastha-pension:publish"
 ]
+},
+{
+"seq": 5,
+"file": "p00005.zip",
+"sha256": "341497a7ff635c61d14cededf0fcf623ebb41e55816dad16b6e8e0c05fc304b6",
+"posts": [
+"pm-matru-vandana-yojana:publish"
+]
 }
 ]
 }
