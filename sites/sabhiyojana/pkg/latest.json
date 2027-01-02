@@ -125,6 +125,16 @@
 "mp-sambal-yojana:publish",
 "mukhyamantri-chikitsa-rahat-kosh-yojana:publish"
 ]
+},
+{
+"seq": 15,
+"file": "p00015.zip",
+"sha256": "4b2540f7ed4ba77e1bdf85e1a6f4b227c99531e0a64297955343ccf7136c7d93",
+"posts": [
+"new-driving-licence:publish",
+"online-e-challan-check:publish",
+"rashtriya-vayoshri-yojana:publish"
+]
 }
 ]
 }
