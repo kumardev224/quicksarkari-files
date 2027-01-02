@@ -25,6 +25,16 @@
 "up-vidhwa-pension:publish",
 "up-vridhavastha-pension:publish"
 ]
+},
+{
+"seq": 4,
+"file": "p00004.zip",
+"sha256": "37cf4269b346040897dea6bad4b54de4dae05798da5e12143ca2f4fb5d89bfb8",
+"posts": [
+"up-divyang-pension:publish",
+"up-vidhwa-pension:publish",
+"up-vridhavastha-pension:publish"
+]
 }
 ]
 }
