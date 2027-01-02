@@ -70,6 +70,16 @@
 "mp-gaon-ki-beti-yojana:publish",
 "mp-pratibha-kiran-yojana:publish"
 ]
+},
+{
+"seq": 9,
+"file": "p00009.zip",
+"sha256": "ad882584f682a2d87c558385a7ae744b7724541b326f702165fcfd3dbf2b1548",
+"posts": [
+"bihar-krishi-yantrikaran-yojana:publish",
+"haryana-ganna-subsidy-yojana:publish",
+"haryana-vermicompost-subsidy-yojana:publish"
+]
 }
 ]
 }
