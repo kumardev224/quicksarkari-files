@@ -3,9 +3,10 @@ seo_title: ईरान युद्ध पर PM मोदी की CCS बै
 summary: ईरान पर अमेरिका और इज़राइल के नए हमलों के बाद प्रधानमंत्री नरेंद्र मोदी शनिवार दोपहर सुरक्षा मामलों की कैबिनेट समिति की बैठक करेंगे। इसमें खाड़ी में रह रहे भारतीयों और तेल, खाद, अनाज की सप्लाई पर चर्चा होगी।
 cat: desh
 district: 
-sources: The Tribune|https://www.tribuneindia.com/news/india/pm-modi-to-chair-ccs-meeting-today-amid-west-asia-crisis-indian-national-killed-in-dubai;;The News Mill/ANI|https://thenewsmill.com/2027/01/pm-modi-to-chair-ccs-meeting-on-west-asia-conflict-impact/;;Outlook|https://www.outlookindia.com/national/breaking-news-india-live-updates-iran-israel-us-war-jammu-kashmir-gurez-avalanche-up-election-2027-january-2;;आकाशवाणी (22 मार्च 2026)|https://www.newsonair.gov.in/pm-modi-chairs-ccs-meeting-to-review-situation-and-mitigating-measures-amid-west-asia-conflict;;NationPress|https://www.nationpress.com/national/jaishankar-reviews-west-asia-crisis-with-envoys
+sources: The Tribune|https://www.tribuneindia.com/news/india/pm-modi-to-chair-ccs-meeting-today-amid-west-asia-crisis-indian-national-killed-in-dubai;;The News Mill/ANI|https://thenewsmill.com/2027/01/pm-modi-to-chair-ccs-meeting-on-west-asia-conflict-impact/;;Outlook|https://www.outlookindia.com/national/breaking-news-india-live-updates-iran-israel-us-war-jammu-kashmir-gurez-avalanche-up-election-2027-january-2;;आकाशवाणी (22 मार्च 2026)|https://www.newsonair.gov.in/pm-modi-chairs-ccs-meeting-to-review-situation-and-mitigating-measures-amid-west-asia-conflict;;NationPress|https://www.nationpress.com/national/jaishankar-reviews-west-asia-crisis-with-envoys;;The Tribune (राज्यपाल)|https://tribuneindia.com/news/india/amid-west-asia-escalation-key-meeting-of-governors-l-gs-called-today;;Delhi News Live|https://www.delhinewslive.com/national/pm-modi-ccs-meeting-west-asia-fta-video-conference-chief-ministers-rescheduled/;;पंजाब केसरी|https://haryana.punjabkesari.in/haryana/news/chief-minister-saini-s-2-day-schedule-has-been-released-he-will-attend-a-meetin-2415153
 tags: नरेंद्र मोदी, CCS, सुरक्षा समिति, ईरान, पश्चिम एशिया, कच्चा तेल, खाद, भारतीय
 date: 2027-01-02 12:37
+updated: 2027-01-02 14:09
 broke: 2027-01-02 12:11
 top: 2027-01-02 12:37
 image: pm-modi-ccs-meeting-west-asia-iran-war-india-2-january.webp
@@ -26,6 +27,12 @@ image_alt: नई दिल्ली में रायसीना हिल �
 - **अनाज और खाने का सामान:** सप्लाई में रुकावट का खतरा।
 
 बैठक का ठीक समय, जगह और उसमें बुलाए गए लोगों की सूची सामने नहीं आई है। कोई फैसला भी अभी घोषित नहीं हुआ है।
+
+## राज्यपालों की भी बैठक, मुख्यमंत्रियों वाली बैठक टली
+
+द ट्रिब्यून के मुताबिक सभी राज्यों के राज्यपाल और केंद्र शासित प्रदेशों के उपराज्यपाल शनिवार दोपहर एक ऑनलाइन बैठक में जुड़ेंगे। यह बैठक CCS बुलाने के फैसले के बाद तय हुई। इसका एजेंडा सार्वजनिक नहीं किया गया है।
+
+दिल्ली न्यूज़ लाइव की खबर है कि मुक्त व्यापार समझौतों (FTA) और निर्यात पर मुख्यमंत्रियों के साथ प्रधानमंत्री की शनिवार की वीडियो बैठक का समय बदल दिया गया है। नई तारीख नहीं बताई गई है। पंजाब केसरी के मुताबिक हरियाणा के मुख्यमंत्री नायब सिंह सैनी के शनिवार के कार्यक्रम में भी यह बैठक थी।
 
 ## प्रधानमंत्री ने क्या कहा
 
