@@ -15,6 +15,16 @@
 "posts": [
 "mp-scooty-yojana:publish"
 ]
+},
+{
+"seq": 3,
+"file": "p00003.zip",
+"sha256": "8ab66c3d5768cab27548bf370863a7b7f3ba5c9151a8f010827756c8e4ff6980",
+"posts": [
+"up-divyang-pension:publish",
+"up-vidhwa-pension:publish",
+"up-vridhavastha-pension:publish"
+]
 }
 ]
 }
